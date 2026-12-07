@@ -81,7 +81,7 @@ struct PanelView: View {
             .background(GeometryReader { proxy in
                 Color.clear.onChange(of: proxy.size.height, initial: true) { _, height in
                     naturalHeight = ceil(height)
-                    onHeight(ceil(height), !model.isRunning)
+                    onHeight(ceil(height), !model.isRunning || model.awaitingText)
                 }
             })
     }
@@ -282,6 +282,17 @@ private struct VoiceColumn: View {
                     .foregroundStyle(Color.ink)
                     .opacity(0.38)
                     .fixedSize(horizontal: false, vertical: true)
+                    .mask {
+                        // A cut-down ghost fades out over its last line instead of stopping mid-thought.
+                        if model.trimmedGhosts.contains(voice) {
+                            VStack(spacing: 0) {
+                                Color.black
+                                LinearGradient(colors: [.black, .clear], startPoint: .top, endPoint: .bottom).frame(height: 22)
+                            }
+                        } else {
+                            Color.black
+                        }
+                    }
             } else if !output.body.isEmpty || output.error == nil {
                 Text(highlighted)
                     .font(.system(size: Theme.textSize))

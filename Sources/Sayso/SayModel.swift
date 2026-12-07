@@ -63,6 +63,9 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     /// While a new run streams in, each column keeps showing its previous answer (faded) until new text arrives,
     /// so nothing collapses and re-grows.
     @Published private(set) var ghosts: [Voice: String] = [:]
+    /// Ghosts cut down to about the length the new answer is expected to have (they fade out at the cut), so a much
+    /// shorter answer doesn't keep the panel at the previous answer's height while it waits.
+    @Published private(set) var trimmedGhosts: Set<Voice> = []
     @Published var inputHeight: CGFloat = 26
     /// Pinned: stays open when the user clicks elsewhere or switches apps.
     @Published var pinned = false
@@ -109,6 +112,9 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
 
     var hasResults: Bool { !outputs.isEmpty }
     var isRunning: Bool { outputs.values.contains { $0.streaming } || grammarStreaming }
+    /// A run has started but no answer text has arrived yet: only the ghosts are showing, so the panel may still
+    /// shrink to them without anything jumping under the text being read.
+    var awaitingText: Bool { isRunning && outputs.values.allSatisfy { $0.raw.isEmpty } }
     var marksAreCurrent: Bool { input == resultsFor && mode == .polish }
     /// The text or the note was edited after these results were made.
     var isStale: Bool {
@@ -264,7 +270,9 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         outputs = [.sharp: VoiceOutput(streaming: true), .chill: VoiceOutput(streaming: true)]
         runStarted = Date()
         timings = [:]
-        ghosts = previous
+        let expected = Self.expectedLength(mode: mode, text: text, note: note)
+        ghosts = previous.mapValues { Self.trim($0, to: expected) }
+        trimmedGhosts = Set(previous.filter { ghosts[$0.key] != $0.value }.keys)
         recordedRun = false
         for voice in Voice.allCases {
             tasks.append(Task { [weak self] in
@@ -318,6 +326,25 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
             })
         }
         onLayoutChange?(false)
+    }
+
+    /// Roughly how many characters the answer will have. Polish and 中→En answers are about as long as the input
+    /// (a Chinese character becomes about three English ones); a reply is usually shorter than the message.
+    static func expectedLength(mode: Mode, text: String, note: String) -> Int {
+        func english(_ s: String) -> Double {
+            let cjk = s.unicodeScalars.filter { (0x4E00...0x9FFF).contains($0.value) || (0x3400...0x4DBF).contains($0.value) }.count
+            return Double(s.count - cjk) + Double(cjk) * 3
+        }
+        let estimate = mode == .reply ? english(text) * 0.8 + english(note) * 2 : english(text) * 1.15
+        return max(60, Int(estimate))
+    }
+
+    /// The start of a previous answer, cut at a word near `length`; unchanged unless it is clearly longer.
+    static func trim(_ ghost: String, to length: Int) -> String {
+        guard ghost.count > Int(Double(length) * 1.25) + 20 else { return ghost }
+        let prefix = ghost.prefix(length)
+        let cut = prefix.lastIndex(where: { $0 == " " || $0 == "\n" }) ?? prefix.endIndex
+        return String(prefix[..<cut]).trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     private static func hasEnglishLine(_ text: String) -> Bool {
@@ -393,6 +420,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     func cancel() {
         generation += 1
         ghosts = [:]
+        trimmedGhosts = []
         tasks.forEach { $0.cancel() }
         tasks = []
         for voice in Voice.allCases where outputs[voice]?.streaming == true { outputs[voice]?.streaming = false }

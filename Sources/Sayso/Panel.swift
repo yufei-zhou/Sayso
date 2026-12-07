@@ -113,8 +113,8 @@ final class PanelController: NSObject, NSWindowDelegate {
         panel.orderOut(nil)
     }
 
-    /// Keeps the top edge fixed and makes the window as tall as its content. While answers stream in it only grows,
-    /// so nothing jumps; once they finish it may shrink.
+    /// Keeps the top edge fixed and makes the window as tall as its content. Once answer text is streaming in it only
+    /// grows, so nothing jumps under the reader; before the first text arrives, and once the answers finish, it may shrink.
     private var lastContentHeight: CGFloat = 0
     private func fit(contentHeight: CGFloat, allowShrink: Bool) {
         lastContentHeight = contentHeight
@@ -122,13 +122,23 @@ final class PanelController: NSObject, NSWindowDelegate {
         let visible = panel.screen?.visibleFrame ?? NSScreen.main?.visibleFrame ?? panel.frame
         let height = min(contentHeight, min(Self.maxHeight, visible.height * 0.85)).rounded()
         var frame = panel.frame
-        let shrinkOK = allowShrink && !model.isRunning
+        let shrinkOK = allowShrink && (!model.isRunning || model.awaitingText)
         guard abs(height - frame.height) >= 1, shrinkOK || height > frame.height else { return }
+        // Growing follows the text line by line; shrinking is a short animation, so it never reads as a jump.
+        let animate = height < frame.height
         frame.origin.y += frame.height - height
         frame.size.height = height
         frame.origin.y = max(frame.origin.y, visible.minY + 8)
         placing = true
-        panel.setFrame(frame, display: true, animate: false)
+        if animate {
+            NSAnimationContext.runAnimationGroup { context in
+                context.duration = 0.2
+                context.timingFunction = CAMediaTimingFunction(name: .easeOut)
+                panel.animator().setFrame(frame, display: true)
+            }
+        } else {
+            panel.setFrame(frame, display: true)
+        }
         placing = false
     }
 
