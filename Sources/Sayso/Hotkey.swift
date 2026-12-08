@@ -161,9 +161,6 @@ enum HotkeyConflicts {
             if let action = common[combo] {
                 result.append(HotkeyConflict(level: .warning, message: "Overrides \(action) in every app."))
             }
-            if hotkey != AppSettings.shared.hotkey, !CarbonHotkey.isAvailable(hotkey) {
-                result.append(HotkeyConflict(level: .error, message: "Another app has already registered \(combo)."))
-            }
         }
         return result
     }
@@ -202,15 +199,6 @@ final class CarbonHotkey {
     private var handler: EventHandlerRef?
     var onPress: (() -> Void)?
     private static let signature: OSType = 0x5359_5353 // "SYSS"
-
-    /// Tries registering the combination briefly to see whether another app holds it.
-    static func isAvailable(_ hotkey: Hotkey) -> Bool {
-        var ref: EventHotKeyRef?
-        let status = RegisterEventHotKey(UInt32(hotkey.keyCode), hotkey.carbonModifiers, EventHotKeyID(signature: signature, id: 99),
-                                         GetApplicationEventTarget(), 0, &ref)
-        if let ref { UnregisterEventHotKey(ref) }
-        return status == noErr
-    }
 
     @discardableResult
     func register(_ hotkey: Hotkey) -> Bool {
