@@ -100,7 +100,7 @@ final class PanelController: NSObject, NSWindowDelegate {
             panel.orderFrontRegardless()
         }
         if text != nil { model.runSelection() }
-        OpenAIClient.warmUp()
+        APIClient.warmUp()
         // The content may have been measured before the panel was on screen; size to it now that it is.
         DispatchQueue.main.async { [weak self] in
             guard let self else { return }

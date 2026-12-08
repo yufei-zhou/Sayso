@@ -1,33 +1,51 @@
 import Foundation
 import Security
 
-/// The OpenAI key lives only in the Keychain (service "Sayso", account "openai").
-enum Keychain {
-    private static let service = "Sayso"
-    private static let account = "openai"
+/// Which company answers: decided by the key, never by a switch. A key starting with `sk-ant-` is Claude's.
+enum Provider: String {
+    case openai, anthropic
 
-    /// Read once per launch, so the Keychain is asked (and may prompt) only the first time.
-    nonisolated(unsafe) private static var cached: String?
-    private static let lock = NSLock()
+    static func detect(_ key: String) -> Provider { key.hasPrefix("sk-ant-") ? .anthropic : .openai }
 
-    static func readKey() -> String? {
-        lock.lock()
-        defer { lock.unlock() }
-        if let cached { return cached }
-        cached = readFromKeychain()
-        // A key stored by another tool (e.g. the `security` command) belongs to that tool, so macOS asks again
-        // whenever this app is rebuilt. Storing it once under the app's own name ends those prompts.
-        if let key = cached, !UserDefaults.standard.bool(forKey: "keychainOwnedByApp"), store(key) {
-            UserDefaults.standard.set(true, forKey: "keychainOwnedByApp")
-        }
-        return cached
+    /// The provider of the key saved last (during tests, of `SAYSO_API_KEY`).
+    static var current: Provider {
+        if let test = ProcessInfo.processInfo.environment["SAYSO_API_KEY"], !test.isEmpty { return detect(test) }
+        return Provider(rawValue: UserDefaults.standard.string(forKey: "provider") ?? "") ?? .openai
     }
 
-    private static func readFromKeychain() -> String? {
+    /// Used in error messages.
+    var name: String { self == .openai ? "OpenAI" : "Claude" }
+}
+
+/// Keys live only in the Keychain (service "Sayso", account "openai" or "anthropic"). Each provider keeps its own,
+/// so pasting the other company's key switches over and pasting the first one again switches back.
+enum Keychain {
+    private static let service = "Sayso"
+
+    /// Read once per launch, so the Keychain is asked (and may prompt) only the first time.
+    nonisolated(unsafe) private static var cached: [Provider: String] = [:]
+    private static let lock = NSLock()
+
+    static func readKey(_ provider: Provider = .current) -> String? {
+        lock.lock()
+        defer { lock.unlock() }
+        if let key = cached[provider] { return key }
+        guard let key = readFromKeychain(provider) else { return nil }
+        cached[provider] = key
+        // A key stored by another tool (e.g. the `security` command) belongs to that tool, so macOS asks again
+        // whenever this app is rebuilt. Storing it once under the app's own name ends those prompts.
+        let flag = provider == .openai ? "keychainOwnedByApp" : "keychainOwnedByApp.\(provider.rawValue)"
+        if !UserDefaults.standard.bool(forKey: flag), store(key, provider) {
+            UserDefaults.standard.set(true, forKey: flag)
+        }
+        return key
+    }
+
+    private static func readFromKeychain(_ provider: Provider) -> String? {
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
-            kSecAttrAccount as String: account,
+            kSecAttrAccount as String: provider.rawValue,
             kSecReturnData as String: true,
             kSecMatchLimit as String: kSecMatchLimitOne,
         ]
@@ -38,24 +56,40 @@ enum Keychain {
         return key
     }
 
+    /// Checks for a stored key without reading it (no Keychain prompt).
+    static func hasKey(_ provider: Provider = .current) -> Bool {
+        if let test = ProcessInfo.processInfo.environment["SAYSO_API_KEY"] { return !test.isEmpty }
+        let query: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: service,
+            kSecAttrAccount as String: provider.rawValue,
+            kSecReturnAttributes as String: true,
+        ]
+        return SecItemCopyMatching(query as CFDictionary, nil) == errSecSuccess
+    }
+
+    /// Saves the key under its provider and makes that provider the one in use.
     @discardableResult
     static func saveKey(_ key: String) -> Bool {
         let clean = key.filter { !$0.isWhitespace }
+        guard !clean.isEmpty else { return false }
+        let provider = Provider.detect(clean)
         lock.lock()
-        cached = nil
+        cached[provider] = nil
         lock.unlock()
-        return store(clean)
+        guard store(clean, provider) else { return false }
+        UserDefaults.standard.set(provider.rawValue, forKey: "provider")
+        return true
     }
 
     /// Replaces the stored key with one owned by this app.
-    private static func store(_ clean: String) -> Bool {
+    private static func store(_ clean: String, _ provider: Provider) -> Bool {
         let base: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
-            kSecAttrAccount as String: account,
+            kSecAttrAccount as String: provider.rawValue,
         ]
         SecItemDelete(base as CFDictionary)
-        guard !clean.isEmpty else { return true }
         var add = base
         add[kSecValueData as String] = Data(clean.utf8)
         for _ in 0..<3 where SecItemAdd(add as CFDictionary, nil) == errSecSuccess { return true }
@@ -63,29 +97,55 @@ enum Keychain {
     }
 }
 
-/// A model choice and the lowest reasoning effort it accepts (lower is faster here; quality was measured at these).
+/// A model choice and how it is asked to reason (lower is faster here; quality was measured at these settings).
 struct ModelOption: Identifiable, Hashable {
     let id: String
     let name: String
     let effort: String
+    /// Claude only: the `thinking` type to send (nil leaves the model's default).
+    var thinking: String? = nil
 
-    static let all = [
+    static let openai = [
         ModelOption(id: "gpt-6.1-sol", name: "Sol", effort: "low"),
         ModelOption(id: "gpt-6.1-terra", name: "Terra", effort: "low"),
         ModelOption(id: "gpt-6-luna", name: "Luna", effort: "none"),
     ]
-    static let `default` = all[0]
+    /// Thinking off: with adaptive thinking at low effort Claude sometimes drafts out loud in the answer. Opus (leaks)
+    /// and Haiku (broken format) were left out; see eval/README.md, round 8.
+    static let anthropic = [
+        ModelOption(id: "claude-sonnet-5-5", name: "Sonnet", effort: "low", thinking: "between_tools"),
+    ]
+
+    static func options(for provider: Provider) -> [ModelOption] { provider == .openai ? openai : anthropic }
 }
 
 @MainActor
 final class AppSettings: ObservableObject {
     static let shared = AppSettings()
 
+    /// Follows the saved key; each provider remembers its own model choice.
+    @Published private(set) var provider: Provider
     @Published var modelID: String {
-        didSet { UserDefaults.standard.set(modelID, forKey: "model") }
+        didSet { UserDefaults.standard.set(modelID, forKey: Self.modelKey(provider)) }
     }
 
-    var model: ModelOption { ModelOption.all.first { $0.id == modelID } ?? .default }
+    var model: ModelOption {
+        let options = ModelOption.options(for: provider)
+        return options.first { $0.id == modelID } ?? options[0]
+    }
+
+    private static func modelKey(_ provider: Provider) -> String { provider == .openai ? "model" : "model.\(provider.rawValue)" }
+    private static func savedModel(_ provider: Provider) -> String {
+        UserDefaults.standard.string(forKey: modelKey(provider)) ?? ModelOption.options(for: provider)[0].id
+    }
+
+    /// Called after a key is saved: switches to that key's provider and its remembered model.
+    func keyChanged() {
+        let now = Provider.current
+        guard now != provider else { return }
+        provider = now
+        modelID = Self.savedModel(now)
+    }
 
     @Published var hotkey: Hotkey {
         didSet {
@@ -100,7 +160,8 @@ final class AppSettings: ObservableObject {
     }
 
     private init() {
-        modelID = UserDefaults.standard.string(forKey: "model") ?? ModelOption.default.id
+        provider = Provider.current
+        modelID = Self.savedModel(Provider.current)
         var saved = UserDefaults.standard.data(forKey: "hotkey").flatMap { try? JSONDecoder().decode(Hotkey.self, from: $0) } ?? .default
         // ⌘ ⌘ became the default in 1.0.1. Whoever still had the old default (never chose a shortcut) moves over, once.
         // (1.0.1 changed it only for that launch and forgot to save it, hence the new flag name.)

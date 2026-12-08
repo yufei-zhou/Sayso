@@ -1,0 +1,947 @@
+[
+ {
+  "item": "sp08/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I will be late for 10 minutes, please start without me.",
+  "candidates": [
+   {
+    "cid": "aa000b39",
+    "text": "I'm running about 10 minutes late. Go ahead and start without me.\n---\nrunning about 10 minutes late\ngo ahead and start"
+   },
+   {
+    "cid": "71752f5e",
+    "text": "I'm running about ten minutes late, so go ahead and start without me.\n---\nrunning about ten minutes late\ngo ahead and start"
+   },
+   {
+    "cid": "52a70565",
+    "text": "I’m running 10 minutes late. Please start without me.\n---\nrunning 10 minutes late"
+   }
+  ],
+  "scene": "message to the team before a meeting"
+ },
+ {
+  "item": "sp09/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Dear Professor, I want to ask if you have time this week to discuss about my thesis progress. I am available on any day except Friday.",
+  "candidates": [
+   {
+    "cid": "11406faa",
+    "text": "Dear Professor, I was wondering if you’d have time this week to go over my thesis progress. I’m available any day except Friday.\n---\nI was wondering if\ngo over"
+   },
+   {
+    "cid": "ec317592",
+    "text": "Dear Professor [Name],\n\nI was wondering if you'd have some time this week to talk about my thesis progress. I'm free any day except Friday.\n\nThanks so much!\n\nBest,\n[Your name]\n\n---\nI was wondering if\nfree any day except"
+   },
+   {
+    "cid": "26fa7ff9",
+    "text": "Hi Professor,\n\nI was wondering if you'd have some time this week to go over my thesis progress. I'm free any day except Friday.\n\nThanks so much!\n---\nI was wondering if\ngo over"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp09/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Dear Professor, I want to ask if you have time this week to discuss about my thesis progress. I am available on any day except Friday.",
+  "candidates": [
+   {
+    "cid": "41eb9fbf",
+    "text": "Dear Professor, I was wondering if you have time this week to discuss my progress on my thesis. Any day except Friday works for me.\n---\nI was wondering if\nworks for me"
+   },
+   {
+    "cid": "20727d61",
+    "text": "Dear Professor,\n\nI was wondering if you'd have time this week to meet and discuss my thesis progress. I'm free any day except Friday.\n\n---\nI was wondering if\nany day except Friday"
+   },
+   {
+    "cid": "9591a67e",
+    "text": "Dear Professor [Name],\n\nI was wondering if you'd have time this week to meet and talk about my thesis progress. I'm free any day except Friday.\n\nBest regards,\n[Your name]\n\n---\nI was wondering if\nfree any day except"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp10/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Dear Professor Martin, I am writing to ask if it is possible to extend the deadline of the report for three days, because I was sick last week.",
+  "candidates": [
+   {
+    "cid": "52fa6e2d",
+    "text": "Dear Professor Martin, I was wondering if I could get a three-day extension on the report, as I was sick last week.\n---\nI was wondering if\nget a three-day extension"
+   },
+   {
+    "cid": "99b7d9aa",
+    "text": "Dear Professor Martin,\n\nI was wondering if it would be possible to get a three-day extension on the report. I was sick last week and fell behind.\n\nThanks so much for considering it.\n\nBest,\n\n---\nget a three-day extension\nfell behind"
+   },
+   {
+    "cid": "7f461c07",
+    "text": "Dear Professor Martin,\n\nI was wondering if it would be possible to get a three-day extension on the report. I was sick last week and fell a bit behind.\n\nThanks so much for considering it,\n[Your Name]\n\n---\nget a three-day extension\nfell a bit behind"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp10/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Dear Professor Martin, I am writing to ask if it is possible to extend the deadline of the report for three days, because I was sick last week.",
+  "candidates": [
+   {
+    "cid": "910cd8c9",
+    "text": "Dear Professor Martin,\n\nI was sick last week, and I was wondering if it would be possible to get a three-day extension on the report.\n\nThank you for considering it.\n\n---\nget a three-day extension\nI was wondering if"
+   },
+   {
+    "cid": "7fb7b156",
+    "text": "Dear Professor Martin,\n\nI was wondering if it would be possible to extend the deadline for the report by three days. I was sick last week and fell behind.\n\nThank you,\n\n---\nI was wondering if\nfell behind"
+   },
+   {
+    "cid": "7d434d09",
+    "text": "Dear Professor Martin,\n\nWould it be possible to get a three-day extension on the report? I was sick last week.\n---\nget a three-day extension"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp11/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Thank you for the meeting today. I will revise the introduction according to your comments and send you the new version before next Monday.",
+  "candidates": [
+   {
+    "cid": "6b3803be",
+    "text": "Thanks so much for meeting with me today. I'll revise the introduction based on your feedback and send you the updated version before Monday.\n---\nmeeting with me today\nbased on your feedback"
+   },
+   {
+    "cid": "c6766e69",
+    "text": "Thanks for meeting with me today. I'll revise the introduction based on your feedback and send you an updated version before next Monday.\n---\nbased on your feedback\nan updated version"
+   },
+   {
+    "cid": "c44d7948",
+    "text": "Thanks for meeting today! I'll revise the intro based on your comments and get you the new version before next Monday.\n---\nbased on your comments\nget you the new version"
+   }
+  ],
+  "scene": "email to a supervisor after a meeting"
+ },
+ {
+  "item": "sp11/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Thank you for the meeting today. I will revise the introduction according to your comments and send you the new version before next Monday.",
+  "candidates": [
+   {
+    "cid": "d01241ae",
+    "text": "Thanks for meeting with me today. I'll revise the introduction based on your comments and get you the new version before next Monday.\n---\nbased on your comments\nget you the new version"
+   },
+   {
+    "cid": "6ad96a72",
+    "text": "Thank you for meeting with me today. I’ll revise the introduction based on your feedback and send you an updated version before next Monday.\n---\nbased on your feedback\nan updated version"
+   },
+   {
+    "cid": "bd923a0e",
+    "text": "Thanks for meeting with me today. I'll revise the introduction based on your comments and send you the updated version by Monday.\n---\nbased on your comments\nthe updated version"
+   }
+  ],
+  "scene": "email to a supervisor after a meeting"
+ },
+ {
+  "item": "sp12/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Could you please write a recommendation letter for my PhD application? The deadline is December 15. I can send you my CV and research statement if you need.",
+  "candidates": [
+   {
+    "cid": "ae3d2884",
+    "text": "I was wondering if you'd be willing to write a recommendation letter for my PhD applications. The deadline is December 15. I'm happy to send over my CV and research statement if that would help.\n\nThanks so much for considering it!\n---\nI was wondering if you'd be willing to\nhappy to send over"
+   },
+   {
+    "cid": "a10f0d36",
+    "text": "I was wondering if you’d be willing to write a letter of recommendation for my PhD application. The deadline is December 15. I’d be happy to send over my CV and research statement if that would help.\n---\nyou’d be willing to\nsend over"
+   },
+   {
+    "cid": "30ad4571",
+    "text": "Hi Professor [Name],\n\nI was wondering if you'd be willing to write me a recommendation letter for my PhD applications. The deadline is December 15. I'm happy to send over my CV and research statement if that would help.\n\nThanks so much for considering it!\n\nBest,\n[Your name]\n\n---\nI was wondering if you'd be willing to\nI'm happy to send over"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp12/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Could you please write a recommendation letter for my PhD application? The deadline is December 15. I can send you my CV and research statement if you need.",
+  "candidates": [
+   {
+    "cid": "fec68951",
+    "text": "Would you be willing to write a recommendation letter for my PhD applications? The deadline is December 15. I'm happy to send you my CV and research statement if that would help.\n---\nWould you be willing to\nif that would help"
+   },
+   {
+    "cid": "da7e1263",
+    "text": "Hi Professor [Name],\n\nI'm applying to PhD programs, and I was wondering if you'd be willing to write me a recommendation letter. The deadline is December 15. I'm happy to send you my CV and research statement if that would help.\n\nThank you,\n[Your name]\n\n---\nI was wondering if you'd be willing to\nI'm happy to send you"
+   },
+   {
+    "cid": "82bbe6e1",
+    "text": "Would you be willing to write a letter of recommendation for my PhD application? It’s due December 15. I’d be happy to send you my CV and research statement if that would help.\n---\nWould you be willing to\na letter of recommendation"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "sp13/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Hi Marie, the experiments are finished, the results are better than baseline by 3 points. I put the table in our shared doc, please have a look when you are free.",
+  "candidates": [
+   {
+    "cid": "53b34387",
+    "text": "Hey Marie, the experiments are done and the results beat the baseline by 3 points. I put the table in our shared doc, so take a look whenever you get a chance.\n\n---\nbeat the baseline\nwhenever you get a chance"
+   },
+   {
+    "cid": "ca258e29",
+    "text": "Hey Marie, the experiments are done and the results beat the baseline by 3 points. I dropped the table in our shared doc, so take a look whenever you get a chance!\n---\nbeat the baseline\nwhenever you get a chance"
+   },
+   {
+    "cid": "e1e3ceff",
+    "text": "Hi Marie, the experiments are done, and the results are 3 points above baseline. I added the table to our shared doc. Take a look when you get a chance.\n---\nTake a look\nwhen you get a chance"
+   }
+  ],
+  "scene": "chat message to a supervisor (first-name terms)"
+ },
+ {
+  "item": "sp13/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Hi Marie, the experiments are finished, the results are better than baseline by 3 points. I put the table in our shared doc, please have a look when you are free.",
+  "candidates": [
+   {
+    "cid": "dbe3f973",
+    "text": "Hi Marie, the experiments are done, and the results beat the baseline by 3 points. I’ve added the table to our shared doc. Please take a look when you have a chance.\n---\nbeat the baseline\nwhen you have a chance"
+   },
+   {
+    "cid": "fcda2e2d",
+    "text": "Hi Marie, the experiments are done, and we're beating the baseline by 3 points. I've put the table in our shared doc, so take a look whenever you get a chance.\n---\nbeating the baseline\nwhenever you get a chance"
+   },
+   {
+    "cid": "b3013cb0",
+    "text": "Hi Marie, the experiments are done and the results beat the baseline by 3 points. I put the table in our shared doc. Take a look when you get a chance.\n---\nbeat the baseline\nwhen you get a chance"
+   }
+  ],
+  "scene": "chat message to a supervisor (first-name terms)"
+ },
+ {
+  "item": "sp14/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Do you want to go to eat hotpot this weekend? I know a new place that is very delicious.",
+  "candidates": [
+   {
+    "cid": "c26133ba",
+    "text": "Wanna grab hotpot this weekend? I know a new place that's legit so good.\n---\ngrab hotpot\nlegit so good"
+   },
+   {
+    "cid": "aad00972",
+    "text": "Wanna grab hot pot this weekend? I know a new spot with really good food.\n---\ngrab hot pot\na new spot"
+   },
+   {
+    "cid": "d4ec1abc",
+    "text": "You down for hotpot this weekend? I know a new place that's really good.\n---\ndown for\nreally good"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp14/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Do you want to go to eat hotpot this weekend? I know a new place that is very delicious.",
+  "candidates": [
+   {
+    "cid": "5eb18c80",
+    "text": "Want to get hotpot this weekend? I found a new place that's really good.\n---\nget hotpot\na new place that's really good"
+   },
+   {
+    "cid": "3c9adbad",
+    "text": "Want to grab hotpot this weekend? I know a new place that's really good.\n---\nWant to grab\nreally good"
+   },
+   {
+    "cid": "ddb04125",
+    "text": "Want to get hot pot this weekend? I know a new place with great food.\n---\nget hot pot"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp15/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Sorry I can't go tonight, I am too tired and I still have many works to do.",
+  "candidates": [
+   {
+    "cid": "d3dcc351",
+    "text": "Sorry, I can't make it tonight. I'm wiped out and still have a lot of work to do.\n---\ncan't make it\nwiped out"
+   },
+   {
+    "cid": "56f2d608",
+    "text": "Sorry, can't make it tonight. I'm wiped and still have a ton of work to get through.\n---\ncan't make it\na ton of work"
+   },
+   {
+    "cid": "1160d1e8",
+    "text": "Sorry, I can't make it tonight. I'm wiped and I still have a ton of work to do.\n---\ncan't make it\na ton of"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp15/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Sorry I can't go tonight, I am too tired and I still have many works to do.",
+  "candidates": [
+   {
+    "cid": "9c86e0e6",
+    "text": "Sorry, I can't make it tonight. I'm wiped out, and I've still got a ton of work to get through.\n---\ncan't make it\nwiped out"
+   },
+   {
+    "cid": "019c449c",
+    "text": "Sorry, I'm gonna have to bail tonight. I'm wiped, and I've still got a ton of work to do.\n---\nhave to bail\na ton of work"
+   },
+   {
+    "cid": "6963aac5",
+    "text": "Sorry, I can’t make it tonight. I’m worn out, and I still have a lot of work to do.\n---\ncan’t make it\nworn out"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp16/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Haha you are so funny, I laughed to death.",
+  "candidates": [
+   {
+    "cid": "364ad781",
+    "text": "Haha you're hilarious. I'm dying.\n---\nI'm dying"
+   },
+   {
+    "cid": "a867cab4",
+    "text": "Lol you're so funny, I'm dying.\n---\nI'm dying\nyou're so funny"
+   },
+   {
+    "cid": "98a75a87",
+    "text": "Haha you're hilarious, I'm literally dying 😂\n---\nI'm literally dying"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp16/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Haha you are so funny, I laughed to death.",
+  "candidates": [
+   {
+    "cid": "35a83b41",
+    "text": "Haha, you’re hilarious. You cracked me up.\n---\ncracked me up"
+   },
+   {
+    "cid": "d84e872f",
+    "text": "Ha, you're hilarious, I almost died laughing.\n---\nyou're hilarious\nalmost died laughing"
+   },
+   {
+    "cid": "988b6e0e",
+    "text": "Ha, you're hilarious. I was dying.\n---\nI was dying"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sp17/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Don't be sad, everything will be OK, you already did your best.",
+  "candidates": [
+   {
+    "cid": "95987790",
+    "text": "Don't be too hard on yourself. Everything's gonna be okay. You did the best you could.\n---\nbe too hard on yourself\ndid the best you could"
+   },
+   {
+    "cid": "8f33b033",
+    "text": "Hey, don't beat yourself up. It's gonna be okay, you gave it everything you had.\n---\ndon't beat yourself up\ngave it everything you had"
+   },
+   {
+    "cid": "193aaa99",
+    "text": "Hey, don't beat yourself up. It's gonna be okay, you did everything you could.\n---\ndon't beat yourself up\nyou did everything you could"
+   }
+  ],
+  "scene": "comforting a friend"
+ },
+ {
+  "item": "sp17/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Don't be sad, everything will be OK, you already did your best.",
+  "candidates": [
+   {
+    "cid": "6ad2931b",
+    "text": "Hey, don't beat yourself up. It'll work out. You gave it everything you had.\n---\ndon't beat yourself up\nIt'll work out"
+   },
+   {
+    "cid": "82249a1d",
+    "text": "Hey, don't be too hard on yourself. You gave it everything you had, and it's going to be okay.\n---\ndon't be too hard on yourself\ngave it everything you had"
+   },
+   {
+    "cid": "874fbd10",
+    "text": "Don't feel bad. Everything's going to be okay. You gave it your best.\n---\ngave it your best"
+   }
+  ],
+  "scene": "comforting a friend"
+ },
+ {
+  "item": "sp18/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I watched this series in one night, it is so addictive, you must watch it.",
+  "candidates": [
+   {
+    "cid": "3db08617",
+    "text": "I binged this whole series in one night, it's so addictive. You gotta watch it.\n---\nbinged\nYou gotta watch it"
+   },
+   {
+    "cid": "0afc99f5",
+    "text": "I binged the whole thing in one night, it's so addictive. You gotta watch it, ngl.\n---\nbinged the whole thing\nYou gotta watch it"
+   },
+   {
+    "cid": "a766446c",
+    "text": "I binged this whole series in one night. It's so addictive—you've gotta check it out.\n---\nbinged this whole series\ncheck it out"
+   }
+  ],
+  "scene": "recommending a show to a friend"
+ },
+ {
+  "item": "sp18/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I watched this series in one night, it is so addictive, you must watch it.",
+  "candidates": [
+   {
+    "cid": "7a223530",
+    "text": "I watched this whole series in one night. I couldn't stop. You have to watch it.\n---\nI couldn't stop\nYou have to watch it"
+   },
+   {
+    "cid": "46d82942",
+    "text": "I binge-watched the whole series in one night. It's seriously addictive. You have to watch it.\n---\nbinge-watched the whole series\nYou have to watch it"
+   },
+   {
+    "cid": "23ccc810",
+    "text": "I binged the whole series in one night. It’s so addictive. You have to watch it.\n---\nbinged the whole series\nhave to watch it"
+   }
+  ],
+  "scene": "recommending a show to a friend"
+ },
+ {
+  "item": "sp19/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "The weather in Paris is so bad recently, it rains everyday and I have no mood to go out.",
+  "candidates": [
+   {
+    "cid": "ca5362de",
+    "text": "The weather in Paris has been so bad lately. It rains every day and I just don't feel like going out.\n---\nhas been so bad lately\ndon't feel like going out"
+   },
+   {
+    "cid": "7ec53264",
+    "text": "The weather in Paris has been so bad lately. It rains every day, and I just don't feel like going out.\n---\ndon't feel like"
+   },
+   {
+    "cid": "00732d2b",
+    "text": "The weather in Paris has been so bad lately. It's been raining every day and I'm just not in the mood to go out tbh.\n---\nnot in the mood to"
+   }
+  ],
+  "scene": "small talk with a friend"
+ },
+ {
+  "item": "sp19/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "The weather in Paris is so bad recently, it rains everyday and I have no mood to go out.",
+  "candidates": [
+   {
+    "cid": "161a877b",
+    "text": "The weather in Paris has been awful lately. It's rained every single day, and I'm just not in the mood to go out.\n---\nnot in the mood to\nevery single day"
+   },
+   {
+    "cid": "c4a7e69d",
+    "text": "It's been miserable in Paris lately. It rains every single day and I just can't be bothered to go out.\n---\ncan't be bothered to\nevery single day"
+   },
+   {
+    "cid": "df7402d7",
+    "text": "The weather in Paris has been awful lately. It rains every day, and I don’t feel like going out.\n---\ndon’t feel like"
+   }
+  ],
+  "scene": "small talk with a friend"
+ },
+ {
+  "item": "sp20/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Hello, the heater in my room is broken since two days, can you send someone to repair it as soon as possible?",
+  "candidates": [
+   {
+    "cid": "33c0d607",
+    "text": "Hi there, the heater in my room has been broken for two days now. Would it be possible to get someone to take a look at it as soon as possible? Thanks so much!\n---\nhas been broken for two days\ntake a look at it"
+   },
+   {
+    "cid": "299ac7c4",
+    "text": "Hello, the heater in my room hasn't been working for two days. Could you send someone to fix it as soon as possible?\n---\nhasn't been working"
+   },
+   {
+    "cid": "bf3e74ac",
+    "text": "Hi there, the heater in my room has been broken for two days now. Would you be able to send someone to fix it as soon as possible? Thanks so much!\n---\nhas been broken for two days\nWould you be able to"
+   }
+  ],
+  "scene": "message to a landlord"
+ },
+ {
+  "item": "sp20/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Hello, the heater in my room is broken since two days, can you send someone to repair it as soon as possible?",
+  "candidates": [
+   {
+    "cid": "febbd153",
+    "text": "Hello, the heater in my room hasn't been working for two days. Could you send someone to fix it as soon as possible?\n---\nhasn't been working"
+   },
+   {
+    "cid": "f333dcda",
+    "text": "Hi, the heater in my room has been broken for two days. Could you send someone to fix it as soon as possible?\n---\nhas been broken for two days\nsend someone to fix it"
+   },
+   {
+    "cid": "61f839b6",
+    "text": "Hello,\n\nThe heater in my room has been broken for two days now. Could someone come take a look at it as soon as possible?\n\n---\nhas been broken for two days\ncome take a look at it"
+   }
+  ],
+  "scene": "message to a landlord"
+ },
+ {
+  "item": "sp21/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I ordered a keyboard two weeks ago but I still didn't receive it. Can you check where is my package?",
+  "candidates": [
+   {
+    "cid": "eca569ad",
+    "text": "I ordered a keyboard two weeks ago and it still hasn't shown up. Can you check where my package is?\n---\nstill hasn't shown up\ncheck where my package is"
+   },
+   {
+    "cid": "395a1e28",
+    "text": "Hi, I ordered a keyboard two weeks ago and it still hasn't shown up. Could you check on where my package is? Thanks so much!\n---\nhasn't shown up\ncheck on where"
+   },
+   {
+    "cid": "8e7bb773",
+    "text": "I ordered a keyboard two weeks ago, but it still hasn't arrived. Could you check on my package?\n---\ncheck on my package"
+   }
+  ],
+  "scene": "message to an online shop's customer service"
+ },
+ {
+  "item": "sp21/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I ordered a keyboard two weeks ago but I still didn't receive it. Can you check where is my package?",
+  "candidates": [
+   {
+    "cid": "6924f2a4",
+    "text": "I ordered a keyboard two weeks ago, but it still hasn't arrived. Could you check on the status of my package?\n---\ncheck on the status"
+   },
+   {
+    "cid": "db911e8d",
+    "text": "I ordered a keyboard two weeks ago and it still hasn't arrived. Could you check on the status of my package?\n---\nstill hasn't arrived\ncheck on the status"
+   },
+   {
+    "cid": "18de2aaf",
+    "text": "I ordered a keyboard two weeks ago and it still hasn't shown up. Could you check where my package is?\n---\nstill hasn't shown up\ncheck where my package is"
+   }
+  ],
+  "scene": "message to an online shop's customer service"
+ },
+ {
+  "item": "sp22/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I want to book a table for four people on Saturday night at 7:30, do you still have place?",
+  "candidates": [
+   {
+    "cid": "7a00aa7e",
+    "text": "I'd like to reserve a table for four at 7:30 on Saturday night. Do you have anything available?\n---\na table for four\nhave anything available"
+   },
+   {
+    "cid": "d4a474a8",
+    "text": "Hey, I'd like to book a table for four on Saturday night at 7:30. Do you guys have any room?\n---\nbook a table for four\nhave any room"
+   },
+   {
+    "cid": "ff8827e4",
+    "text": "Hi, I'd like to make a reservation for four on Saturday at 7:30. Do you have anything available?\n---\nmake a reservation for four\nDo you have anything available"
+   }
+  ],
+  "scene": "message to a restaurant"
+ },
+ {
+  "item": "sp22/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I want to book a table for four people on Saturday night at 7:30, do you still have place?",
+  "candidates": [
+   {
+    "cid": "1d072187",
+    "text": "Hi, I'd like to book a table for four on Saturday night at 7:30. Do you still have anything available?\n---\nbook a table for four\nhave anything available"
+   },
+   {
+    "cid": "67a82a78",
+    "text": "Hi, I'd like to book a table for four on Saturday at 7:30. Do you have anything available?\n---\na table for four\nDo you have anything available"
+   },
+   {
+    "cid": "8c681f7b",
+    "text": "I'd like to book a table for four this Saturday at 7:30 p.m. Do you have any tables available?\n---\na table for four\nany tables available"
+   }
+  ],
+  "scene": "message to a restaurant"
+ },
+ {
+  "item": "sp23/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Can you please don't make noise after midnight? I need to wake up early these days.",
+  "candidates": [
+   {
+    "cid": "6e7d5909",
+    "text": "Could you please keep it down after midnight? I’ve been having to get up early lately.\n---\nkeep it down\nget up early"
+   },
+   {
+    "cid": "9531aa1f",
+    "text": "Hey, would you mind keeping it down after midnight? I've gotta be up early these days.\n---\nkeeping it down\nbe up early"
+   },
+   {
+    "cid": "0e67b87b",
+    "text": "Hey, could you keep it down after midnight? I've been getting up early lately.\n---\nkeep it down\ngetting up early"
+   }
+  ],
+  "scene": "message to a roommate"
+ },
+ {
+  "item": "sp23/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Can you please don't make noise after midnight? I need to wake up early these days.",
+  "candidates": [
+   {
+    "cid": "ce95b7ec",
+    "text": "Could you please keep it down after midnight? I have to be up early these days.\n---\nkeep it down\nbe up early"
+   },
+   {
+    "cid": "94bf7933",
+    "text": "Would you mind keeping it down after midnight? I have to be up early these days.\n---\nkeeping it down\nbe up early"
+   },
+   {
+    "cid": "332b387e",
+    "text": "Could you keep it down after midnight? I've been getting up early lately.\n---\nkeep it down\ngetting up early lately"
+   }
+  ],
+  "scene": "message to a roommate"
+ },
+ {
+  "item": "sp24/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I come from China and now I study computer science in Paris. I have been here for two years.",
+  "candidates": [
+   {
+    "cid": "de5c30a2",
+    "text": "I'm from China, and I'm studying computer science in Paris rn. Been here for two years now.\n---\nI'm from China"
+   },
+   {
+    "cid": "b7138b3f",
+    "text": "I'm from China, and I'm studying computer science in Paris. I've been here for two years now.\n---"
+   },
+   {
+    "cid": "2ba312e5",
+    "text": "I'm from China and I'm studying computer science in Paris. I've been here for two years now.\n\n---\nI'm from China\nI've been here for two years now"
+   }
+  ],
+  "scene": "introducing yourself at a meetup"
+ },
+ {
+  "item": "sp24/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I come from China and now I study computer science in Paris. I have been here for two years.",
+  "candidates": [
+   {
+    "cid": "7bc1d708",
+    "text": "I'm from China, and I'm studying computer science in Paris. I've been here for two years.\n---"
+   },
+   {
+    "cid": "acae60bb",
+    "text": "I'm originally from China, and I'm in Paris doing a degree in computer science. I've been here two years now.\n---\noriginally from China\ndoing a degree in"
+   },
+   {
+    "cid": "c87ec3f2",
+    "text": "I'm from China, and I'm studying computer science in Paris. I've been here two years now.\n---\nI'm from China\nI've been here two years now"
+   }
+  ],
+  "scene": "introducing yourself at a meetup"
+ },
+ {
+  "item": "sp25/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "In my opinion this movie is overrated, the story is very normal and the ending is not make sense.",
+  "candidates": [
+   {
+    "cid": "62d119db",
+    "text": "Honestly, I think this movie's overrated. The story's pretty basic and the ending doesn't even make sense.\n---\npretty basic\ndoesn't even make sense"
+   },
+   {
+    "cid": "7e43f69e",
+    "text": "Tbh I think this movie's kinda overrated. The story's pretty basic and the ending made zero sense.\n---\npretty basic\nmade zero sense"
+   },
+   {
+    "cid": "8aff3420",
+    "text": "Honestly, this movie’s overrated. The story’s pretty run-of-the-mill, and the ending doesn’t add up.\n---\nrun-of-the-mill\ndoesn’t add up"
+   }
+  ],
+  "scene": "chatting about a movie"
+ },
+ {
+  "item": "sp25/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "In my opinion this movie is overrated, the story is very normal and the ending is not make sense.",
+  "candidates": [
+   {
+    "cid": "af1a00aa",
+    "text": "Honestly, I think this movie is overrated. The story's pretty predictable, and the ending doesn't make any sense.\n---\nI think this movie is overrated\nthe ending doesn't make any sense"
+   },
+   {
+    "cid": "c1823f45",
+    "text": "Honestly, I think this movie's overrated. The story's pretty forgettable, and the ending doesn't make any sense.\n---\npretty forgettable\ndoesn't make any sense"
+   },
+   {
+    "cid": "ea625596",
+    "text": "I think this movie is overrated. The story is nothing special, and the ending doesn't add up.\n---\nnothing special\ndoesn't add up"
+   }
+  ],
+  "scene": "chatting about a movie"
+ },
+ {
+  "item": "sp26/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Your paper is good in general, but I think the related work part is too long and the experiment part lacks of details.",
+  "candidates": [
+   {
+    "cid": "29fff976",
+    "text": "Overall your paper's solid, but I think the related work section runs a bit long, and the experiments section could use more detail.\n---\nruns a bit long\ncould use more detail"
+   },
+   {
+    "cid": "e3e757b2",
+    "text": "Your paper is solid overall, but I think the related work section could be trimmed down, and the experiments section needs more detail.\n---\nsolid overall\ntrimmed down"
+   },
+   {
+    "cid": "b6bae6ee",
+    "text": "Your paper's solid overall, but I think the related work section runs a bit long and the experiments section needs more detail.\n---\nruns a bit long\nneeds more detail"
+   }
+  ],
+  "scene": "feedback on a colleague's paper draft"
+ },
+ {
+  "item": "sp26/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Your paper is good in general, but I think the related work part is too long and the experiment part lacks of details.",
+  "candidates": [
+   {
+    "cid": "ef2efde0",
+    "text": "Overall, the paper's in good shape, but I think the related work section runs long and the experiments section could use more detail.\n---\nin good shape\ncould use more detail"
+   },
+   {
+    "cid": "6d7ec13b",
+    "text": "Overall the paper is solid, but I think the related work section runs long, and the experiments section needs more detail.\n\n---\nruns long\nneeds more detail"
+   },
+   {
+    "cid": "966080d8",
+    "text": "Your paper is solid overall, but I think the related work section is too long and the experiments section needs more detail.\n---\nsolid overall\nneeds more detail"
+   }
+  ],
+  "scene": "feedback on a colleague's paper draft"
+ },
+ {
+  "item": "sp27/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "ok I will do it",
+  "candidates": [
+   {
+    "cid": "c5d0b94c",
+    "text": "Alright, I'm on it.\n---\nI'm on it"
+   },
+   {
+    "cid": "f6b760e3",
+    "text": "Sounds good, I'm on it.\n---\nI'm on it"
+   },
+   {
+    "cid": "4b9013e1",
+    "text": "Sounds good, I'm on it!\n---\nI'm on it"
+   }
+  ],
+  "scene": "quick reply in a work chat"
+ },
+ {
+  "item": "sp27/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "ok I will do it",
+  "candidates": [
+   {
+    "cid": "397fa1b5",
+    "text": "Yep, I'll take care of it.\n---\ntake care of it"
+   },
+   {
+    "cid": "508fdaad",
+    "text": "Okay, I'll take care of it.\n---\ntake care of it"
+   },
+   {
+    "cid": "8633803e",
+    "text": "Okay, I’ll take care of it.\n---\ntake care of it"
+   }
+  ],
+  "scene": "quick reply in a work chat"
+ },
+ {
+  "item": "sp28/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "No worries, take your time.",
+  "candidates": [
+   {
+    "cid": "b938b3ec",
+    "text": "All good, no rush.\n---\nAll good\nno rush"
+   },
+   {
+    "cid": "bdcf876c",
+    "text": "All good, there's no rush.\n---\nAll good\nno rush"
+   },
+   {
+    "cid": "b973399f",
+    "text": "All good, no rush!\n---\nno rush"
+   }
+  ],
+  "scene": "texting a friend (already natural)"
+ },
+ {
+  "item": "sp28/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "No worries, take your time.",
+  "candidates": [
+   {
+    "cid": "d81e7439",
+    "text": "No rush, take your time.\n---\nNo rush"
+   },
+   {
+    "cid": "158d6261",
+    "text": "It's all good. No rush.\n---\nIt's all good\nNo rush"
+   },
+   {
+    "cid": "5ddea7b7",
+    "text": "No rush. Whenever you get a chance is fine.\n---\nNo rush\nwhenever you get a chance"
+   }
+  ],
+  "scene": "texting a friend (already natural)"
+ },
+ {
+  "item": "sp29/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Today was a terrible day. I missed my train in the morning, then I found that I forgot my laptop at home. When I finally arrived to the lab, my supervisor told me the meeting was cancelled. I really want to cry.",
+  "candidates": [
+   {
+    "cid": "3d991f48",
+    "text": "Ugh, today was the worst. I missed my train this morning, then realized I'd left my laptop at home. And when I finally made it to the lab, my supervisor told me the meeting got canceled. Honestly I kinda wanna cry.\n---\ntoday was the worst\nmade it to the lab"
+   },
+   {
+    "cid": "e46e0f89",
+    "text": "Today was such a rough day. I missed my train this morning, then realized I'd left my laptop at home. When I finally got to the lab, my supervisor told me the meeting was canceled. I honestly feel like crying.\n---\na rough day\nfeel like crying"
+   },
+   {
+    "cid": "b3f01430",
+    "text": "Today was such a terrible day. I missed my train this morning, then realized I'd left my laptop at home. By the time I finally got to the lab, my supervisor told me the meeting was cancelled. I could honestly cry.\n---\nleft my laptop at home\nI could honestly cry"
+   }
+  ],
+  "scene": "telling a friend about your day"
+ },
+ {
+  "item": "sp29/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Today was a terrible day. I missed my train in the morning, then I found that I forgot my laptop at home. When I finally arrived to the lab, my supervisor told me the meeting was cancelled. I really want to cry.",
+  "candidates": [
+   {
+    "cid": "e97d20c3",
+    "text": "Today was a disaster. I missed my train this morning, then realized I'd left my laptop at home. By the time I finally got to the lab, my supervisor told me the meeting was canceled. I could honestly cry.\n---\na disaster\nleft my laptop at home"
+   },
+   {
+    "cid": "8abacd66",
+    "text": "Today was a disaster. I missed my train this morning, then realized I'd left my laptop at home. When I finally made it to the lab, my supervisor told me the meeting had been canceled. I'm honestly on the verge of tears.\n\n---\nmade it to the lab\non the verge of tears"
+   },
+   {
+    "cid": "cc0bdbdc",
+    "text": "Today was awful. I missed my train this morning, then realized I’d left my laptop at home. When I finally made it to the lab, my supervisor told me the meeting was canceled. I honestly feel like crying.\n---\nmade it to\nfeel like crying"
+   }
+  ],
+  "scene": "telling a friend about your day"
+ },
+ {
+  "item": "sp30/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I'm really sorry for what I said yesterday. I was in a bad mood and I shouldn't say those words to you.",
+  "candidates": [
+   {
+    "cid": "fccd4a9e",
+    "text": "I'm really sorry about what I said yesterday. I was in a bad mood, and I shouldn't have taken it out on you.\n---\ntaken it out on you"
+   },
+   {
+    "cid": "1968337b",
+    "text": "I'm really sorry about what I said yesterday. I was in a bad mood and I shouldn't have said that to you. I took it out on you, and that wasn't fair.\n---\nin a bad mood\ntook it out on you"
+   },
+   {
+    "cid": "8d3e6453",
+    "text": "Hey, I'm really sorry about what I said yesterday. I was in a bad mood, but that's no excuse. I shouldn't have said that stuff to you.\n---\nthat's no excuse\nI shouldn't have said"
+   }
+  ],
+  "scene": "apologizing to a friend"
+ },
+ {
+  "item": "sp30/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I'm really sorry for what I said yesterday. I was in a bad mood and I shouldn't say those words to you.",
+  "candidates": [
+   {
+    "cid": "3fcc8f5e",
+    "text": "I'm really sorry about what I said yesterday. I was in a bad mood, but that's no excuse. I shouldn't have said that to you.\n---\nthat's no excuse\nshouldn't have said that"
+   },
+   {
+    "cid": "535d2b20",
+    "text": "I'm really sorry about what I said yesterday. I was in a bad mood, and I shouldn't have said that to you.\n---\nin a bad mood\nshouldn't have said that"
+   },
+   {
+    "cid": "2c443df6",
+    "text": "I'm really sorry for what I said yesterday. I was in a bad mood, and I shouldn't have taken it out on you.\n---\ntaken it out on you"
+   }
+  ],
+  "scene": "apologizing to a friend"
+ }
+]

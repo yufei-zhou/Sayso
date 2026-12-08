@@ -24,15 +24,31 @@ class H(BaseHTTPRequestHandler):
                 self.connection.shutdown(2); return
         self.close_connection = True
     def deltas(self, text):
+        if self.claude:
+            return ([{"type": "message_start", "message": {}}, {"type": "content_block_start", "index": 0}]
+                    + [{"type": "content_block_delta", "index": 0, "delta": {"type": "text_delta", "text": text[i:i+6]}} for i in range(0, len(text), 6)]
+                    + [{"type": "content_block_stop", "index": 0}, {"type": "message_delta", "delta": {"stop_reason": "end_turn"}}, {"type": "message_stop"}])
         return [{"type": "response.output_text.delta", "delta": text[i:i+6]} for i in range(0, len(text), 6)] + [{"type": "response.completed"}]
     def do_POST(self):
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-        inp = body["input"]
-        grammar = isinstance(inp, str)
-        text = inp if grammar else inp[-1]["content"]
+        # /v1/messages is Claude's API: same tags, its own request and stream shapes.
+        self.claude = self.path.endswith("/messages")
+        if self.claude:
+            sys.stderr.write("claude model=%s key=%s version=%s beta=%s thinking=%s effort=%s fallbacks=%s\n" % (
+                body.get("model"), "yes" if self.headers.get("x-api-key") else "no", self.headers.get("anthropic-version"),
+                self.headers.get("anthropic-beta"), body.get("thinking"), body.get("output_config"), body.get("fallbacks")))
+            body["instructions"] = body["system"]
+            grammar = '"wrong"' in body["system"]
+            inp = body["messages"]
+            text = inp[-1]["content"]
+        else:
+            inp = body["input"]
+            grammar = isinstance(inp, str)
+            text = inp if grammar else inp[-1]["content"]
         voice = "sharp" if "[sharp-voice]" in body["instructions"] or "Sharp" in body["instructions"][:4000] and "Chill" not in body["instructions"][-3000:] else "chill"
-        if "#401" in text: return self.json(401, {"error": {"message": "Incorrect API key provided"}})
+        if "#401" in text: return self.json(401, {"type": "error", "error": {"message": "invalid x-api-key"}} if self.claude else {"error": {"message": "Incorrect API key provided"}})
         if "#429" in text: return self.json(429, {"error": {"message": ""}})
+        if "#529" in text: return self.json(529, {"type": "error", "error": {"type": "overloaded_error", "message": "Overloaded"}})
         if "#500" in text: return self.json(500, {"error": {"message": "The server had an error processing your request."}})
         if "#hang" in text: time.sleep(70); return
         if "#stuckfirst" in text and not grammar:
@@ -45,8 +61,14 @@ class H(BaseHTTPRequestHandler):
             lines = ""
             if "I goes" in text: lines += json.dumps({"wrong": "I goes", "fix": "I go", "why": "First person takes the base verb."}) + "\n"
             return self.sse(self.deltas(lines))
-        if "#empty" in text: return self.sse([{"type": "response.completed"}])
-        if "#failed" in text: return self.sse([{"type": "response.failed", "response": {"error": {"message": "Model overloaded."}}}])
+        if "#empty" in text: return self.sse(self.deltas(""))
+        if "#failed" in text:
+            if self.claude: return self.sse([{"type": "message_start", "message": {}}, {"type": "error", "error": {"type": "overloaded_error", "message": "Overloaded"}}])
+            return self.sse([{"type": "response.failed", "response": {"error": {"message": "Model overloaded."}}}])
+        if "#refuse" in text and self.claude:
+            return self.sse([{"type": "message_start", "message": {}}, {"type": "message_delta", "delta": {"stop_reason": "refusal"}}, {"type": "message_stop"}])
+        if "#maxtok" in text and self.claude:
+            return self.sse(self.deltas("Half an ans")[:-2] + [{"type": "message_delta", "delta": {"stop_reason": "max_tokens"}}, {"type": "message_stop"}])
         if "#halffail" in text and "Chill" in body["instructions"][-3000:]:
             return self.json(500, {"error": {"message": ""}})
         if "#drop" in text: return self.sse(self.deltas(ANSWER["sharp"]), drop=True)

@@ -5,20 +5,9 @@ import SwiftUI
 extension Keychain {
     /// The last four characters of the saved key (read from this launch's cache or the Keychain, which the app owns).
     static var savedKeyTail: String? {
-        guard hasKey else { return nil }
+        guard hasKey() else { return nil }
         if let test = ProcessInfo.processInfo.environment["SAYSO_API_KEY"] { return test.isEmpty ? nil : String(test.suffix(4)) }
         return readKey().map { String($0.suffix(4)) }
-    }
-
-    /// Checks for a stored key without reading it (no Keychain prompt).
-    static var hasKey: Bool {
-        let query: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: "Sayso",
-            kSecAttrAccount as String: "openai",
-            kSecReturnAttributes as String: true,
-        ]
-        return SecItemCopyMatching(query as CFDictionary, nil) == errSecSuccess
     }
 }
 
@@ -113,7 +102,7 @@ struct PillSwitch<Value: Hashable>: View {
 private struct GeneralSettings: View {
     @ObservedObject var settings = AppSettings.shared
     @State private var key = ""
-    @State private var hasKey = Keychain.hasKey
+    @State private var hasKey = Keychain.hasKey()
     /// The last four characters of the saved key, so it's clear a key is there (and which one).
     @State private var keyTail = Keychain.savedKeyTail
     @State private var saved = false
@@ -126,10 +115,15 @@ private struct GeneralSettings: View {
         VStack(spacing: 14) {
             Card { ShortcutRecorder() }
             Card {
-                Row(symbol: "key.fill", tint: NSColor(hex: 0xE8A317), title: "OpenAI API key") { keyField }
-                RowDivider()
-                Row(symbol: "sparkles", tint: NSColor(hex: 0x12876A), title: "Model") {
-                    PillSwitch(options: ModelOption.all.map { ($0.id, $0.name) }, selection: $settings.modelID)
+                Row(symbol: "key.fill", tint: NSColor(hex: 0xE8A317), title: "API key") { keyField }
+                // Only when there is a choice to make (Claude has one model).
+                let models = ModelOption.options(for: settings.provider)
+                if models.count > 1 {
+                    RowDivider()
+                    Row(symbol: "sparkles", tint: NSColor(hex: 0x12876A), title: "Model") {
+                        PillSwitch(options: models.map { ($0.id, $0.name) }, selection: $settings.modelID)
+                            .id(settings.provider)
+                    }
                 }
             }
             Card {
@@ -176,7 +170,7 @@ private struct GeneralSettings: View {
                     .help("Saved in the Keychain. Paste a new key to replace it.")
                     .transition(.scale.combined(with: .opacity))
             }
-            SecureField("", text: $key, prompt: Text(hasKey ? keyTail.map { "sk-…\($0)" } ?? "Saved" : "Paste your key"))
+            SecureField("", text: $key, prompt: Text(hasKey ? keyTail.map { (settings.provider == .anthropic ? "sk-ant-…" : "sk-…") + $0 } ?? "Saved" : "Paste your key"))
                 .multilineTextAlignment(.trailing)
                 .textFieldStyle(.plain)
                 .font(.system(size: 12.5))
@@ -219,6 +213,7 @@ private struct GeneralSettings: View {
         guard !key.isEmpty, Keychain.saveKey(key) else { return }
         key = ""
         hasKey = true
+        withAnimation(.snappy) { settings.keyChanged() }
         keyTail = Keychain.savedKeyTail
         withAnimation(.snappy) { saved = true }
     }

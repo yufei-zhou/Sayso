@@ -127,3 +127,26 @@ to say, so a question or request is translated/rewritten as that question or req
 All 24 outputs on `questions.json` are now the question itself ("How do you say "red meat" in English?"). On the 81
 Polish/中→En items of the scenarios and holdout sets: no format problems, mean text similarity to v19 0.90, and the
 differences read as ordinary sampling variation (not judged blind).
+
+## Round 8: Claude models vs Sol (2026-12-08)
+The app can now use a Claude key (`sk-ant-…`) as well as an OpenAI key. Same prompts (v20), the 80 scenarios + the
+38-item holdout, 236 outputs per config, one blind batch (`make_judge.py q-sol q-sonnet_low_between_tools q-opus_low`,
+scores in `results/round8`). Grammar check on the 27 gold Polish items of `dataset.json` (`g-*.jsonl`). Claude runs
+used `run.py` with `model@effort:thinking`; the account's concurrency limit forced retries, timed on the final attempt.
+
+| config | gate | native | learn | voice | score | first word p50 | done p50 | grammar P / R | leaked reasoning |
+|---|---|---|---|---|---|---|---|---|---|
+| **gpt-6.1-sol** (low) | 100% | 4.63 | 3.87 | 4.09 | **0.855** | 1.1 s | 1.5–1.7 s | 1.00 / 0.90 | 0 |
+| claude-sonnet-5-5 (low, thinking off) | 93% | 4.56 | 3.79 | 4.22 | 0.788 | 0.6 s | 0.9 s | 0.88 / 0.93 | 0 |
+| claude-opus-5-5 (low) | 90% | 4.40 | 4.14 | 4.33 | 0.797 | 0.6 s | 1.0 s | 0.97 / 0.93 | 10 of 290 |
+
+Not judged: claude-haiku-5-5 (format broken in ~16% of outputs with thinking on or off: no `---`, 3–8 highlights,
+answers several times too long; grammar P/R 0.89 / 0.80); Opus at effort medium (first word 2.4 s, still leaks);
+Sonnet with adaptive thinking at low (leaks 6 of 290, grammar precision 0.85). The leaks are the model drafting and
+critiquing out loud in the answer ("Hmm, that adds…"); with thinking switched off (Sonnet `between_tools`) it never
+happened.
+
+Sonnet's gate failures: added content the user didn't say (11, e.g. "fell behind", "that wasn't fair", a promised
+date) and `[Name]` placeholders in emails (4); formal scenes passed only 75%. Opus has the same additions plus the
+leaks. Both are 7–8% below Sol, outside the 5% rule, even though the judges are Claude models. **Default stays
+gpt-6.1-sol.** Claude stays supported with Sonnet (thinking off) as its model.

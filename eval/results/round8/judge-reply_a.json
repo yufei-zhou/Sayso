@@ -1,0 +1,770 @@
+[
+ {
+  "item": "hr01/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "omg I just spilled coffee all over my laptop",
+  "candidates": [
+   {
+    "cid": "aa09f20d",
+    "text": "Oh no, unplug it and turn it off right away if you haven't already. Fingers crossed it's okay.\n---\nFingers crossed"
+   },
+   {
+    "cid": "2d5d274b",
+    "text": "Oh no, that's the worst! Unplug it and flip it upside down asap, and fingers crossed it pulls through 🤞\n---\nfingers crossed\npulls through"
+   },
+   {
+    "cid": "f087dd80",
+    "text": "Omg no, are you okay? Quick, shut it down and unplug it before anything else!\n---\nQuick, shut it down\nunplug it"
+   }
+  ]
+ },
+ {
+  "item": "hr01/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "omg I just spilled coffee all over my laptop",
+  "candidates": [
+   {
+    "cid": "cee219d0",
+    "text": "Oh no, that's the worst. Turn it off and flip it upside down right now, and don't try to power it back on until it's completely dried out.\n---\nthat's the worst\ndried out"
+   },
+   {
+    "cid": "3b65c8f0",
+    "text": "Oh no. Unplug it and turn it off right away if you haven’t already.\n---\nright away"
+   },
+   {
+    "cid": "a4574718",
+    "text": "Oh no, that's the worst! Quick, unplug it, flip it upside down, and power it off before the coffee gets into anything.\n\n---\nQuick, unplug it\npower it off"
+   }
+  ]
+ },
+ {
+  "item": "hr02/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Hey, would you mind reviewing my cover letter before I send it tonight?",
+  "candidates": [
+   {
+    "cid": "43175bfd",
+    "text": "Yeah, happy to! Send it over and I'll take a look rn.\n---\nSend it over\ntake a look"
+   },
+   {
+    "cid": "9d69aa84",
+    "text": "Yeah, for sure! Send it over whenever you're ready and I'll take a look.\n---\nfor sure\nSend it over"
+   },
+   {
+    "cid": "20365461",
+    "text": "Yeah, send it over! Happy to take a look before you send it tonight.\n---\nsend it over\ntake a look"
+   }
+  ]
+ },
+ {
+  "item": "hr02/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Hey, would you mind reviewing my cover letter before I send it tonight?",
+  "candidates": [
+   {
+    "cid": "9b61cbd1",
+    "text": "Of course. Send it over and I’ll take a look before you send it tonight.\n---\nSend it over\ntake a look"
+   },
+   {
+    "cid": "8f25d179",
+    "text": "Not at all, send it over and I'll give it a once-over before tonight.\n---\nsend it over\ngive it a once-over"
+   },
+   {
+    "cid": "77e3a441",
+    "text": "Happy to take a look. Send it over whenever you're ready.\n---\nHappy to take a look\nSend it over"
+   }
+  ]
+ },
+ {
+  "item": "hr03/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "We're thinking of getting a dog. Thoughts?",
+  "candidates": [
+   {
+    "cid": "acda1eca",
+    "text": "That could be awesome! Definitely worth thinking through the time and cost, but if you're up for that, I'd say go for it.\n---\nthinking through\ngo for it"
+   },
+   {
+    "cid": "84a507ae",
+    "text": "Ooh, do it! Just make sure you've got the time for walks and stuff, but honestly a dog's totally worth it 🐶\n---\nOoh, do it\ntotally worth it"
+   },
+   {
+    "cid": "ed13d5af",
+    "text": "Oh nice, I think that's a great idea! Dogs are so fun, just a lot of work too, so make sure you're both up for it.\n\n---\nup for it\na lot of work"
+   }
+  ]
+ },
+ {
+  "item": "hr03/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "We're thinking of getting a dog. Thoughts?",
+  "candidates": [
+   {
+    "cid": "ee311068",
+    "text": "Honestly, I think it's a great idea. Dogs are a lot of work, but they're worth it, and I'd say go for it.\n\n---\ngo for it\na lot of work"
+   },
+   {
+    "cid": "98af94b9",
+    "text": "I'm all for it. Just go in knowing it's a real commitment, so make sure you're both on board with the early mornings and the vet bills.\n---\nI'm all for it\non board with"
+   },
+   {
+    "cid": "79ce4f61",
+    "text": "I’m all for it, as long as you’re ready for the day-to-day commitment.\n---\nI’m all for it\nday-to-day commitment"
+   }
+  ]
+ },
+ {
+  "item": "hr04/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Happy birthday!! Hope you have an amazing day 🎂",
+  "candidates": [
+   {
+    "cid": "26db9f81",
+    "text": "Aww thank you so much! Means a lot 🥰\n---\nMeans a lot"
+   },
+   {
+    "cid": "d6fbc306",
+    "text": "Thank you!! That's so sweet of you, it's been a great day so far 🎂\n\n---\nso sweet of you\ngreat day so far"
+   },
+   {
+    "cid": "5a291060",
+    "text": "Thanks so much!! That means a lot 😊\n---\nThat means a lot"
+   }
+  ]
+ },
+ {
+  "item": "hr04/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Happy birthday!! Hope you have an amazing day 🎂",
+  "candidates": [
+   {
+    "cid": "301833fc",
+    "text": "Thank you! That’s so sweet of you.\n---\nso sweet of you"
+   },
+   {
+    "cid": "00157c74",
+    "text": "Thank you!! That really made my morning 🎂\n\n---\nmade my morning"
+   },
+   {
+    "cid": "1b8126ca",
+    "text": "Thank you! That's really sweet of you. I'm planning to make the most of it.\n---\nmake the most of it\nsweet of you"
+   }
+  ]
+ },
+ {
+  "item": "hr05/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Did you end up going to that concert?",
+  "candidates": [
+   {
+    "cid": "ffe096ed",
+    "text": "Yeah, I went! It was honestly amazing, but it was so packed I could barely move lol.\n---\nso packed\ncould barely move"
+   },
+   {
+    "cid": "5b3cbbe7",
+    "text": "Yeah, I ended up going! The show was amazing, but it was way too packed.\n---\nended up going\nway too packed"
+   },
+   {
+    "cid": "e91a57af",
+    "text": "Yeah, I went! It was so good, but it was packed, way too many people lol.\n\n---\nIt was so good\nit was packed"
+   }
+  ],
+  "note": "我去了，超好看，但是人太多了"
+ },
+ {
+  "item": "hr05/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Did you end up going to that concert?",
+  "candidates": [
+   {
+    "cid": "d8af859a",
+    "text": "I did, and it was amazing. It was packed, though. I could barely move.\n\n---\nit was packed\ncould barely move"
+   },
+   {
+    "cid": "c424f3f2",
+    "text": "I did! It was incredible, but it was absolutely packed.\n---\nabsolutely packed"
+   },
+   {
+    "cid": "8a3127b6",
+    "text": "I did, and it was fantastic. The crowd was a whole other story, though. It was packed wall to wall.\n---\na whole other story\npacked wall to wall"
+   }
+  ],
+  "note": "我去了，超好看，但是人太多了"
+ },
+ {
+  "item": "hr06/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "The 3pm meeting is moved to tomorrow, sorry for the short notice.",
+  "candidates": [
+   {
+    "cid": "13c63205",
+    "text": "No worries, thanks for the heads-up! Same time tomorrow?\n---\nthanks for the heads-up"
+   },
+   {
+    "cid": "9b1d2161",
+    "text": "No worries, tomorrow works for me. Thanks for the heads up!\n---\nNo worries\nworks for me\nThanks for the heads up"
+   },
+   {
+    "cid": "0db0196d",
+    "text": "No worries at all, thanks for letting me know.\n---\nNo worries at all\nthanks for letting me know"
+   }
+  ]
+ },
+ {
+  "item": "hr06/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "The 3pm meeting is moved to tomorrow, sorry for the short notice.",
+  "candidates": [
+   {
+    "cid": "3f935142",
+    "text": "No problem, thanks for the heads-up. I'll see you tomorrow.\n\n---\nthanks for the heads-up\nNo problem"
+   },
+   {
+    "cid": "ddb3c203",
+    "text": "No problem, tomorrow works for me. Thanks for the heads-up.\n---\nworks for me\nThanks for the heads-up"
+   },
+   {
+    "cid": "67ec6b39",
+    "text": "No problem. Thanks for the heads-up.\n---\nThanks for the heads-up"
+   }
+  ]
+ },
+ {
+  "item": "hr07/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "I failed my driving test again 😩",
+  "candidates": [
+   {
+    "cid": "4a0a1582",
+    "text": "Ugh, I'm sorry—that's so frustrating. Don't be too hard on yourself.\n---\nDon't be too hard on yourself"
+   },
+   {
+    "cid": "0657f8b7",
+    "text": "Ugh, I'm so sorry, that sucks! Don't beat yourself up though, plenty of people take a few tries. You'll get it next time 💪\n\n---\nDon't beat yourself up\ntake a few tries"
+   },
+   {
+    "cid": "f58cf548",
+    "text": "Ugh, that sucks, I'm sorry. Don't beat yourself up, tons of people need a few tries. You'll nail it next time.\n---\nDon't beat yourself up\nYou'll nail it"
+   }
+  ]
+ },
+ {
+  "item": "hr07/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "I failed my driving test again 😩",
+  "candidates": [
+   {
+    "cid": "c222ef4a",
+    "text": "Ugh, I'm so sorry, that really stinks. Third time's the charm, though, right? You'll get it next time.\n\n---\nthat really stinks\nThird time's the charm"
+   },
+   {
+    "cid": "7fca6de5",
+    "text": "Ugh, I'm sorry. That's such a letdown.\n---\nsuch a letdown"
+   },
+   {
+    "cid": "2ddbf112",
+    "text": "Ugh, I'm sorry. Those tests are brutal, and plenty of good drivers don't pass on the first couple of tries. You'll get it next time.\n---\nplenty of good drivers\nYou'll get it next time"
+   }
+  ]
+ },
+ {
+  "item": "hr08/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Can I borrow your car this weekend?",
+  "candidates": [
+   {
+    "cid": "db78b454",
+    "text": "Sorry, I’m not really comfortable lending out my car. Hope you understand.\n---\nlending out\nHope you understand"
+   },
+   {
+    "cid": "9b2ad3cd",
+    "text": "Ah, I'd rather not lend it out right now, sorry! I'm kinda protective of it lately. Hope you can figure something else out for the weekend.\n\n---\nI'd rather not\nfigure something else out"
+   },
+   {
+    "cid": "31545cb2",
+    "text": "Ah, sorry, I'd rather not lend it out tbh. Hope you can sort something else out though!\n---\nI'd rather not\nsort something else out"
+   }
+  ],
+  "note": "不想借，委婉一点"
+ },
+ {
+  "item": "hr08/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Can I borrow your car this weekend?",
+  "candidates": [
+   {
+    "cid": "4dba3a14",
+    "text": "Sorry, I’m not comfortable lending out my car. I hope you understand.\n---\nlending out\nI hope you understand"
+   },
+   {
+    "cid": "d8fc7e6f",
+    "text": "Sorry, I'd rather not this weekend. I'm not really comfortable lending it out, but I hope you find another way to get around.\n\n---\nI'd rather not\nnot really comfortable"
+   },
+   {
+    "cid": "d4e9052d",
+    "text": "I'd rather not lend the car out, honestly. I hope that's not too much of a pain, and I'm sorry I can't help with this one.\n---\nI'd rather not\ncan't help with this one"
+   }
+  ],
+  "note": "不想借，委婉一点"
+ },
+ {
+  "item": "hr09/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "dude you have to try this new taco place, it's insane",
+  "candidates": [
+   {
+    "cid": "02be149a",
+    "text": "Oh nice, I'm down! Where's it at? Lmk when you wanna hit it up.\n---\nI'm down\nhit it up"
+   },
+   {
+    "cid": "fa48a0bd",
+    "text": "Haha okay, now I'm curious. Where is it? I'm down to check it out this week.\n---\nI'm down to\ncheck it out"
+   },
+   {
+    "cid": "fca24a47",
+    "text": "Okay, I'm sold. What's it called?\n---\nI'm sold"
+   }
+  ]
+ },
+ {
+  "item": "hr09/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "dude you have to try this new taco place, it's insane",
+  "candidates": [
+   {
+    "cid": "f17d89f0",
+    "text": "I'm in. Name the day and I'll clear my schedule, because \"insane\" is a big claim for tacos.\n\n---\nI'm in\na big claim\n\nHmm, \"clear my schedule\" plus the claim line may be extra. Keep it tighter."
+   },
+   {
+    "cid": "8b48ab23",
+    "text": "I'm in. Say when and I'll be there, I could go for tacos right now.\n---\nI'm in\ncould go for"
+   },
+   {
+    "cid": "e1b0de3b",
+    "text": "Okay, I’m sold. What’s it called?\n---\nI’m sold"
+   }
+  ]
+ },
+ {
+  "item": "hr10/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "My mom's in the hospital, I might be offline for a few days.",
+  "candidates": [
+   {
+    "cid": "07657964",
+    "text": "Oh no, I'm so sorry to hear that. Don't worry about anything on our end, just take care of your mom. Let me know if you need anything.\n---\nDon't worry about\nLet me know if you need"
+   },
+   {
+    "cid": "00f36198",
+    "text": "I'm so sorry to hear that. Take all the time you need, and don't worry about replying.\n---\nTake all the time you need\ndon't worry about replying"
+   },
+   {
+    "cid": "336ae384",
+    "text": "Oh no, I'm so sorry. Take all the time you need, and I hope she's doing okay. Let me know if there's anything I can do.\n---\nTake all the time you need\nLet me know if there's anything"
+   }
+  ]
+ },
+ {
+  "item": "hr10/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "My mom's in the hospital, I might be offline for a few days.",
+  "candidates": [
+   {
+    "cid": "04829d17",
+    "text": "I'm so sorry, I hope she's okay. Don't worry about anything on your end, just take care of her and yourself. I'm here if you need anything.\n\n---\nDon't worry about anything\nI'm here if you need anything"
+   },
+   {
+    "cid": "9af26b06",
+    "text": "I'm so sorry to hear that. Take all the time you need, and don't worry about replying.\n---\nTake all the time you need\ndon't worry about replying"
+   },
+   {
+    "cid": "54487e60",
+    "text": "I'm so sorry. Don't worry about anything here, just take care of your mom and yourself. I hope she's okay.\n---\nDon't worry about anything here\ntake care of"
+   }
+  ]
+ },
+ {
+  "item": "hr11/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Are you free to grab lunch tomorrow?",
+  "candidates": [
+   {
+    "cid": "571d4bca",
+    "text": "Yeah, I'm down! Just can't do it until after 1 though. Does that work for you?\n---\nI'm down\nDoes that work for you"
+   },
+   {
+    "cid": "9cff6e0a",
+    "text": "Yeah, I'm free! Anything after 1 works for me though, I can't do earlier than that.\n---\nworks for me\nAnything after 1"
+   },
+   {
+    "cid": "ef2c48d7",
+    "text": "Yeah, I'm down! I’m only free after 1, though.\n---\nI'm down"
+   }
+  ],
+  "note": "yes, but only after 1pm"
+ },
+ {
+  "item": "hr11/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Are you free to grab lunch tomorrow?",
+  "candidates": [
+   {
+    "cid": "302b907c",
+    "text": "Yeah, I'm free, but I can't do it before 1. Does that work for you?\n---\nI'm free\ncan't do it before 1"
+   },
+   {
+    "cid": "08ec3ef5",
+    "text": "Yes, I can make it after 1. Does that work for you?\n---\ncan make it\nDoes that work for you"
+   },
+   {
+    "cid": "e5b0e154",
+    "text": "Yes, but I'm tied up until 1. Does anytime after that work for you?\n---\ntied up until\nwork for you"
+   }
+  ],
+  "note": "yes, but only after 1pm"
+ },
+ {
+  "item": "hr12/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Sorry I snapped at you in the meeting earlier.",
+  "candidates": [
+   {
+    "cid": "065827ac",
+    "text": "Appreciate you saying that. Ngl it kinda got to me in the moment, but I get it. We're good, water under the bridge.\n---\ngot to me in the moment\nwater under the bridge"
+   },
+   {
+    "cid": "4afdedd9",
+    "text": "Hey, it's fine, I was a little annoyed at the time, but I totally get it. Let's just move on.\n---\nI totally get it\nLet's just move on"
+   },
+   {
+    "cid": "cdb85c56",
+    "text": "No worries. I was frustrated, but I get it—let’s put it behind us.\n---\nNo worries\nput it behind us"
+   }
+  ],
+  "note": "it's fine, I was annoyed but I get it, let's move on"
+ },
+ {
+  "item": "hr12/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Sorry I snapped at you in the meeting earlier.",
+  "candidates": [
+   {
+    "cid": "44e218e1",
+    "text": "It's fine. I'll admit it stung a bit, but I get it, it was a tense meeting. Water under the bridge.\n---\nit stung a bit\nWater under the bridge"
+   },
+   {
+    "cid": "843c1dc8",
+    "text": "It's okay. I was annoyed, but I get it. We're good.\n---\nWe're good"
+   },
+   {
+    "cid": "4491c3e1",
+    "text": "No worries, I was a little annoyed at the time, but I get it. Let's just put it behind us.\n\n---\nNo worries\nput it behind us"
+   }
+  ],
+  "note": "it's fine, I was annoyed but I get it, let's move on"
+ },
+ {
+  "item": "hr13/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Do you want to split a cabin for the ski trip?",
+  "candidates": [
+   {
+    "cid": "c0e2024d",
+    "text": "Yeah, I'm down! I'm on kind of a tight budget rn though, so what's it looking like per person?\n---\non kind of a tight budget\nwhat's it looking like"
+   },
+   {
+    "cid": "3a065ca5",
+    "text": "I'm down! I'm on a tight budget though, so how much would it run per person?\n---\nI'm down\non a tight budget\nrun per person"
+   },
+   {
+    "cid": "7ab67ed7",
+    "text": "I'm down, but I'm on a tight budget. How much would it be per person?\n---\nI'm down\non a tight budget"
+   }
+  ],
+  "note": "想去，但是预算有限，问问价格"
+ },
+ {
+  "item": "hr13/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Do you want to split a cabin for the ski trip?",
+  "candidates": [
+   {
+    "cid": "8ef98854",
+    "text": "I'd be up for that. How much would it be per person? I'm on a tight budget.\n---\nI'd be up for that\non a tight budget"
+   },
+   {
+    "cid": "b1494f42",
+    "text": "I'm in, but I'm on a tight budget this month. What's it running per person?\n---\non a tight budget\nWhat's it running"
+   },
+   {
+    "cid": "ec6bd6d0",
+    "text": "I'm in, but I'm on a tight budget. Do you know roughly what it'd run per person?\n\n---\nI'm in\non a tight budget\nwhat it'd run"
+   }
+  ],
+  "note": "想去，但是预算有限，问问价格"
+ },
+ {
+  "item": "sr01/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Dear Yufei, thanks for the draft. Could we meet Thursday at 2pm to go over my comments?",
+  "candidates": [
+   {
+    "cid": "5324c1d1",
+    "text": "Hi,\n\nThursday at 2pm works great for me. Thanks so much for taking the time to go over it, and see you then!\n---\nworks great for me\ntaking the time to"
+   },
+   {
+    "cid": "467569d4",
+    "text": "Hi,\n\nThursday at 2pm works for me. Thanks for the comments, and I'll see you then!\n\n---\nworks for me\nsee you then"
+   },
+   {
+    "cid": "f7da1b8a",
+    "text": "Hi,\n\nThursday at 2pm works for me. Thanks for taking the time to review my draft!\n---\nworks for me\ntaking the time"
+   }
+  ],
+  "scene": "email from your professor"
+ },
+ {
+  "item": "sr01/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Dear Yufei, thanks for the draft. Could we meet Thursday at 2pm to go over my comments?",
+  "candidates": [
+   {
+    "cid": "fcd94817",
+    "text": "Hi,\n\nThursday at 2pm works for me. Thank you for taking the time to review my draft.\n---\nworks for me\ntaking the time"
+   },
+   {
+    "cid": "13f39af9",
+    "text": "Hi,\n\nThursday at 2pm works for me. Thanks for taking the time to go through the draft, and I look forward to discussing your comments.\n---\nworks for me\ntaking the time to"
+   },
+   {
+    "cid": "ad00eff5",
+    "text": "Hi Professor,\n\nThursday at 2pm works for me. I'll bring the draft so we can go over your comments.\n\nBest regards,\n\n---\nworks for me\ngo over"
+   }
+  ],
+  "scene": "email from your professor"
+ },
+ {
+  "item": "sr02/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Hi Yufei, I'm afraid I'll have to cancel our meeting tomorrow. Would next Tuesday work for you?",
+  "candidates": [
+   {
+    "cid": "f9a0ab9d",
+    "text": "Hi, no worries at all! Tuesday works for me, and I'm free anytime that morning, so just let me know what time suits you best.\n---\nNo worries at all\nwhat time suits you best"
+   },
+   {
+    "cid": "3dd89705",
+    "text": "Hi, no worries at all. Next Tuesday works for me—any time in the morning is good.\n---\nno worries at all\nworks for me"
+   },
+   {
+    "cid": "5f60020e",
+    "text": "Hi, no problem at all! Next Tuesday works for me, and I'm free any time in the morning, so just pick whatever suits you best.\n\n---\nno problem at all\nworks for me\npick whatever suits you"
+   }
+  ],
+  "note": "可以，周二上午都行",
+  "scene": "email from your professor"
+ },
+ {
+  "item": "sr02/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Hi Yufei, I'm afraid I'll have to cancel our meeting tomorrow. Would next Tuesday work for you?",
+  "candidates": [
+   {
+    "cid": "8c53253e",
+    "text": "Hi,\n\nNo problem, next Tuesday works for me. Any time in the morning is fine.\n\n---\nNo problem\nworks for me"
+   },
+   {
+    "cid": "9a94cb29",
+    "text": "Hi, no problem at all. Tuesday works for me, and I'm free any time in the morning.\n---\nno problem at all\nworks for me"
+   },
+   {
+    "cid": "c9112a3e",
+    "text": "Hi, next Tuesday works for me. Any time in the morning is fine.\n---\nworks for me"
+   }
+  ],
+  "note": "可以，周二上午都行",
+  "scene": "email from your professor"
+ },
+ {
+  "item": "sr03/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "hey, any chance you could review my merge request today? it's blocking the release",
+  "candidates": [
+   {
+    "cid": "abbb4f5d",
+    "text": "Ah sorry, I'm swamped today, but I can take a look first thing tomorrow.\n---\nI'm swamped today\nfirst thing tomorrow"
+   },
+   {
+    "cid": "e6474109",
+    "text": "Can't get to it today, but I can look first thing tomorrow morning. Is that okay for the release?\n\n---\nCan't get to it today\nfirst thing tomorrow morning"
+   },
+   {
+    "cid": "1e5c1bb5",
+    "text": "Sorry, I can't get to it today, but I can take a look tomorrow morning.\n---\nget to it\ntake a look"
+   }
+  ],
+  "note": "今天没空，明天上午可以",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr03/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "hey, any chance you could review my merge request today? it's blocking the release",
+  "candidates": [
+   {
+    "cid": "28155a95",
+    "text": "I'm swamped today, but I can get to it first thing tomorrow morning.\n---\nI'm swamped today\nget to it first thing"
+   },
+   {
+    "cid": "b8f3728b",
+    "text": "Can't get to it today, but I can look first thing tomorrow morning. Will that still work for the release?\n\n---\nfirst thing tomorrow morning\nWill that still work"
+   },
+   {
+    "cid": "23850689",
+    "text": "Sorry, I can't get to it today, but I can review it tomorrow morning.\n---\nget to it"
+   }
+  ],
+  "note": "今天没空，明天上午可以",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr04/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Do you know why the CI is failing on main? I didn't touch anything 😭",
+  "candidates": [
+   {
+    "cid": "207375c8",
+    "text": "No idea tbh, I haven't looked yet. I'll dig into it after lunch and lmk what I find.\n\nHmm \"lmk what I find\" is wrong. Fix: \"I'll dig into it after lunch and let you know what I find.\"\n\nNo idea tbh, haven't looked at it yet. I'll dig into it after lunch and let you know what I find.\n---\ndig into it\nlet you know what I find"
+   },
+   {
+    "cid": "9b548cfd",
+    "text": "No clue either tbh. I'll take a look after lunch and see what's going on.\n---\nNo clue\ntake a look"
+   },
+   {
+    "cid": "5f898b97",
+    "text": "Not sure either, but I'll dig into it after lunch.\n---\ndig into it"
+   }
+  ],
+  "note": "I don't know either, will take a look after lunch",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr04/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Do you know why the CI is failing on main? I didn't touch anything 😭",
+  "candidates": [
+   {
+    "cid": "c0e4b7cd",
+    "text": "No idea, honestly. I'll take a look after lunch and let you know what I find.\n\n---\nNo idea, honestly\ntake a look"
+   },
+   {
+    "cid": "94c3b544",
+    "text": "No idea either. I’ll look into it after lunch.\n---\nlook into it"
+   },
+   {
+    "cid": "7333a9f3",
+    "text": "No idea, it's news to me too. I'll dig into it after lunch.\n---\nnews to me\ndig into it"
+   }
+  ],
+  "note": "I don't know either, will take a look after lunch",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr05/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Great work on the demo! The client was really impressed.",
+  "candidates": [
+   {
+    "cid": "21003dcc",
+    "text": "Thanks so much! Glad to hear it went over well with the client.\n---\nGlad to hear\nwent over well"
+   },
+   {
+    "cid": "e014e7bc",
+    "text": "Thanks so much, that's great to hear! Glad it went over well with them.\n---\nthat's great to hear\nwent over well"
+   },
+   {
+    "cid": "45b33f41",
+    "text": "Thanks, that means a lot! Glad it landed well with the client. Couldn't have done it without the team's help.\n\n---\nthat means a lot\nlanded well"
+   }
+  ],
+  "scene": "work chat from your manager"
+ },
+ {
+  "item": "sr05/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Great work on the demo! The client was really impressed.",
+  "candidates": [
+   {
+    "cid": "bc3120df",
+    "text": "Thanks, that's good to hear. Glad it landed well with the client.\n---\ngood to hear\nlanded well"
+   },
+   {
+    "cid": "f3f255c4",
+    "text": "Thanks, that’s great to hear! Glad it went over well with the client.\n---\ngreat to hear\nwent over well"
+   },
+   {
+    "cid": "72806406",
+    "text": "Thanks, that's great to hear. Glad it landed with them.\n---\ngreat to hear\nit landed with them"
+   }
+  ],
+  "scene": "work chat from your manager"
+ },
+ {
+  "item": "sr06/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Can you give me a rough estimate of when the migration will be done?",
+  "candidates": [
+   {
+    "cid": "864398fe",
+    "text": "Probably about two more weeks, but I can't say for sure since testing hasn't started yet. Once it kicks off, I'll have a much better sense of the timeline.\n\n---\ncan't say for sure\nkicks off"
+   },
+   {
+    "cid": "4cd29216",
+    "text": "I'd say roughly two more weeks, but that's a ballpark estimate since we haven't started testing yet.\n---\nI'd say\na ballpark estimate"
+   },
+   {
+    "cid": "19043c7a",
+    "text": "Probably around two weeks, but don't hold me to that. We haven't started testing yet, so it could shift.\n---\ndon't hold me to that\nit could shift"
+   }
+  ],
+  "note": "大概还要两周，但不太确定，因为测试还没开始",
+  "scene": "work chat from your manager"
+ }
+]

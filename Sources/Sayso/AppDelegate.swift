@@ -54,7 +54,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             hotkey.startWhenPermitted()
         }
         if !quiet, !Selection.isTrusted { Selection.requestTrust() }
-        if !quiet, !Keychain.hasKey { showSettings() }
+        if !quiet, !Keychain.hasKey() { showSettings() }
         NSAppleEventManager.shared().setEventHandler(self, andSelector: #selector(handleURL(_:reply:)),
                                                      forEventClass: AEEventClass(kInternetEventClass),
                                                      andEventID: AEEventID(kAEGetURL))

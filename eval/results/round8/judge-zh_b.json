@@ -1,0 +1,758 @@
+[
+ {
+  "item": "sc09/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我已经开始摆烂了，爱咋咋地。",
+  "candidates": [
+   {
+    "cid": "10a3bec6",
+    "text": "I've officially checked out. Whatever happens, happens.\n---\nchecked out\nWhatever happens, happens"
+   },
+   {
+    "cid": "27b04063",
+    "text": "I've stopped trying, tbh. Whatever happens, happens.\n---\nstopped trying\nWhatever happens, happens"
+   },
+   {
+    "cid": "8cfc6a1d",
+    "text": "I've officially checked out tbh. Whatever happens, happens.\n---\nchecked out\nWhatever happens, happens"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc09/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我已经开始摆烂了，爱咋咋地。",
+  "candidates": [
+   {
+    "cid": "2d705b40",
+    "text": "I've checked out. Whatever happens, happens.\n---\nchecked out\nWhatever happens, happens"
+   },
+   {
+    "cid": "277902cb",
+    "text": "I've officially checked out at this point. Whatever happens, happens.\n---\nchecked out\nWhatever happens, happens"
+   },
+   {
+    "cid": "ce5015db",
+    "text": "I've stopped trying. Whatever happens, happens.\n---\nstopped trying\nWhatever happens, happens"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc10/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "昨天在全班面前讲错了，当场社死。",
+  "candidates": [
+   {
+    "cid": "1bef2133",
+    "text": "Got something wrong in front of the whole class yesterday. I wanted to disappear, lol.\n\n---\nwanted to disappear"
+   },
+   {
+    "cid": "cb640f19",
+    "text": "I said something wrong in front of the whole class yesterday and legit wanted the floor to swallow me up 💀\n---\nwanted the floor to swallow me up\nin front of the whole class"
+   },
+   {
+    "cid": "906441be",
+    "text": "I said the wrong thing in front of the whole class yesterday. I wanted to crawl into a hole.\n---\nin front of\ncrawl into a hole"
+   }
+  ],
+  "scene": "telling a friend what happened"
+ },
+ {
+  "item": "sc10/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "昨天在全班面前讲错了，当场社死。",
+  "candidates": [
+   {
+    "cid": "6c984b1b",
+    "text": "I said the wrong thing in front of the whole class yesterday. I wanted to disappear on the spot.\n---\nwanted to disappear\non the spot"
+   },
+   {
+    "cid": "b32e218a",
+    "text": "I said something wrong in front of the whole class yesterday and wanted to crawl under a rock.\n---\nwanted to crawl under a rock\nin front of the whole class"
+   },
+   {
+    "cid": "baed3b0f",
+    "text": "Yesterday I got something wrong in front of the whole class. I wanted to crawl under a desk.\n---\nwanted to crawl under a desk\ngot something wrong"
+   }
+  ],
+  "scene": "telling a friend what happened"
+ },
+ {
+  "item": "sc11/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "最近太卷了，大家都在加班。",
+  "candidates": [
+   {
+    "cid": "0e5db859",
+    "text": "Everyone's been putting in crazy hours lately, it's so cutthroat right now.\n---\nputting in crazy hours\nso cutthroat"
+   },
+   {
+    "cid": "cdb0f46c",
+    "text": "It's gotten so cutthroat lately, everyone's staying late just to keep up.\n---\ngotten so cutthroat\nstaying late"
+   },
+   {
+    "cid": "3c1a5fb3",
+    "text": "Everyone's been trying to outdo each other lately, working overtime and everything.\n---\noutdo each other\nworking overtime"
+   }
+  ],
+  "scene": "chatting about work"
+ },
+ {
+  "item": "sc11/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "最近太卷了，大家都在加班。",
+  "candidates": [
+   {
+    "cid": "607342c4",
+    "text": "Everyone's trying to outwork each other lately. People are staying late every night.\n---\ntrying to outwork each other\nstaying late"
+   },
+   {
+    "cid": "0307cf18",
+    "text": "Everyone’s been trying to outdo each other lately. Everyone’s working overtime.\n---\noutdo each other\nworking overtime"
+   },
+   {
+    "cid": "cda35b19",
+    "text": "It's been brutal lately, everyone's working late and trying to outdo each other.\n---\ntrying to outdo each other\nworking late"
+   }
+  ],
+  "scene": "chatting about work"
+ },
+ {
+  "item": "sc12/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我就是来吃瓜的，你们继续。",
+  "candidates": [
+   {
+    "cid": "3dc16ea4",
+    "text": "I'm just here for the drama. Don't mind me—keep going.\n---\nhere for the drama\nDon't mind me"
+   },
+   {
+    "cid": "5f3564d2",
+    "text": "I'm just here for the drama lol, carry on.\n---\njust here for the drama\ncarry on"
+   },
+   {
+    "cid": "b9be0f8a",
+    "text": "I'm just here for the drama, don't mind me. Carry on.\n\n---\nhere for the drama\ndon't mind me"
+   }
+  ],
+  "scene": "joining a gossip thread in a group chat"
+ },
+ {
+  "item": "sc12/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我就是来吃瓜的，你们继续。",
+  "candidates": [
+   {
+    "cid": "c7f938f8",
+    "text": "I'm just here for the drama. Carry on.\n---\nhere for the drama\nCarry on"
+   },
+   {
+    "cid": "5da2c226",
+    "text": "I'm just here for the drama. Don't mind me.\n---\nhere for the drama\nDon't mind me"
+   },
+   {
+    "cid": "5ba23081",
+    "text": "I'm just here for the drama. Don't mind me, carry on.\n---\nhere for the drama\ncarry on"
+   }
+  ],
+  "scene": "joining a gossip thread in a group chat"
+ },
+ {
+  "item": "sc13/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这首歌太上头了，我循环了一整天。",
+  "candidates": [
+   {
+    "cid": "1b37e885",
+    "text": "This song's so catchy. I've had it on repeat all day.\n---\nso catchy\non repeat"
+   },
+   {
+    "cid": "1cdefbb9",
+    "text": "This song is so addictive, I've had it on repeat all day.\n---\non repeat\nso addictive"
+   },
+   {
+    "cid": "f99f51e9",
+    "text": "I'm obsessed with this song. I've had it on repeat all day lol\n---\nI'm obsessed with\non repeat all day"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc13/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这首歌太上头了，我循环了一整天。",
+  "candidates": [
+   {
+    "cid": "1e9df647",
+    "text": "This song is so catchy. I've had it on repeat all day.\n---\nso catchy\nhad it on repeat"
+   },
+   {
+    "cid": "2594a1fc",
+    "text": "This song is so addictive, I've had it on repeat all day.\n---\non repeat\nso addictive"
+   },
+   {
+    "cid": "32e8138f",
+    "text": "This song is so catchy. I've had it on repeat all day.\n---\nhad it on repeat\nso catchy"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc14/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "老板又在给我们打鸡血了。",
+  "candidates": [
+   {
+    "cid": "8d4b673b",
+    "text": "Here we go, the boss is trying to get us all fired up again 🙄\n---\nget us all fired up\nHere we go"
+   },
+   {
+    "cid": "bb4e7871",
+    "text": "Our boss is pumping us up again, lol.\n\n---\npumping us up"
+   },
+   {
+    "cid": "bd86bbbd",
+    "text": "The boss is trying to get us all fired up again.\n---\nget us all fired up"
+   }
+  ],
+  "scene": "complaining about work to a friend"
+ },
+ {
+  "item": "sc14/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "老板又在给我们打鸡血了。",
+  "candidates": [
+   {
+    "cid": "a3bf47ed",
+    "text": "The boss is giving us another one of his pep talks.\n---\npep talks"
+   },
+   {
+    "cid": "1f793a14",
+    "text": "The boss is giving us another one of those pep talks.\n---\nanother one of those\npep talks"
+   },
+   {
+    "cid": "15402065",
+    "text": "The boss is giving us yet another pep talk.\n---\nyet another\npep talk"
+   }
+  ],
+  "scene": "complaining about work to a friend"
+ },
+ {
+  "item": "sc15/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个问题我们线下再对一下吧。",
+  "candidates": [
+   {
+    "cid": "34456fa0",
+    "text": "Let's take this offline and sync up on it later.\n---\ntake this offline\nsync up on it"
+   },
+   {
+    "cid": "a42b0bbf",
+    "text": "Let's touch base on this offline.\n---\ntouch base\ntake this offline"
+   },
+   {
+    "cid": "8a0c98e1",
+    "text": "Let's talk about this offline.\n\n---\ntalk about this offline"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sc15/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个问题我们线下再对一下吧。",
+  "candidates": [
+   {
+    "cid": "ef68e787",
+    "text": "Let's take this offline and go over it then.\n---\ntake this offline"
+   },
+   {
+    "cid": "13694fa6",
+    "text": "Let's go over this offline.\n---\ngo over this offline"
+   },
+   {
+    "cid": "a7d191f8",
+    "text": "Let's take this offline and sort it out.\n---\ntake this offline\nsort it out"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sc16/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我先跟进一下，有消息马上告诉你。",
+  "candidates": [
+   {
+    "cid": "f15fbe3d",
+    "text": "I'll look into it and let you know as soon as I hear anything.\n---\nlook into it\nas soon as I hear anything"
+   },
+   {
+    "cid": "4b19d379",
+    "text": "I'll follow up on it and let you know as soon as I hear anything.\n---\nfollow up on it\nas soon as I hear"
+   },
+   {
+    "cid": "f64c5f15",
+    "text": "Let me follow up on it first, and I'll let you know as soon as I hear back.\n---\nfollow up on it\nas soon as I hear back"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sc16/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我先跟进一下，有消息马上告诉你。",
+  "candidates": [
+   {
+    "cid": "1d7d51bc",
+    "text": "I'll follow up on it and let you know as soon as I hear anything.\n---\nfollow up on it\nas soon as I hear anything"
+   },
+   {
+    "cid": "723025b6",
+    "text": "I’ll follow up and let you know as soon as I hear anything.\n---\nfollow up\nas soon as I hear anything"
+   },
+   {
+    "cid": "045f91fc",
+    "text": "Let me follow up on it, and I'll let you know as soon as I hear anything.\n---\nfollow up on it\nas soon as I hear"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sc17/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个需求有点不合理，工期太紧了。",
+  "candidates": [
+   {
+    "cid": "88fe3bac",
+    "text": "Honestly, this request feels kinda unreasonable. The timeline's way too tight.\n---\nway too tight\nkinda unreasonable"
+   },
+   {
+    "cid": "e95522f7",
+    "text": "This requirement's a bit unreasonable. The timeline's too tight.\n---\na bit unreasonable\ntimeline's too tight"
+   },
+   {
+    "cid": "cb671c4c",
+    "text": "Tbh this request is a bit unrealistic. The timeline's way too tight.\n---\na bit unrealistic\nway too tight"
+   }
+  ],
+  "scene": "work chat with a manager"
+ },
+ {
+  "item": "sc17/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个需求有点不合理，工期太紧了。",
+  "candidates": [
+   {
+    "cid": "ab0f90a0",
+    "text": "This ask is a bit unrealistic. The timeline is way too tight.\n---\nThis ask\nway too tight"
+   },
+   {
+    "cid": "c5e76c83",
+    "text": "This request is a bit unreasonable, and the timeline is too tight.\n---\na bit unreasonable\nthe timeline is too tight"
+   },
+   {
+    "cid": "dd06b68f",
+    "text": "This request isn't very realistic. The timeline is too tight.\n---\nisn't very realistic\ntimeline is too tight"
+   }
+  ],
+  "scene": "work chat with a manager"
+ },
+ {
+  "item": "sc18/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我们的方法在小数据集上效果更好，但是训练时间更长。",
+  "candidates": [
+   {
+    "cid": "1f8395dd",
+    "text": "Our method does better on smaller datasets, but it takes longer to train.\n---\ndoes better on\ntakes longer to train"
+   },
+   {
+    "cid": "80db7168",
+    "text": "Our method works better on smaller datasets, but it takes longer to train.\n\n---\nworks better on\ntakes longer to train"
+   },
+   {
+    "cid": "fd1eeab3",
+    "text": "Our method performs better on smaller datasets, but takes longer to train.\n---\ntakes longer to train"
+   }
+  ],
+  "scene": "explaining research results to a colleague"
+ },
+ {
+  "item": "sc18/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我们的方法在小数据集上效果更好，但是训练时间更长。",
+  "candidates": [
+   {
+    "cid": "8c4fa066",
+    "text": "Our method does better on small datasets, but the trade-off is longer training time.\n---\nthe trade-off is\ndoes better on"
+   },
+   {
+    "cid": "b4b5d5ca",
+    "text": "Our method performs better on small datasets, but it takes longer to train.\n\n---\nperforms better on\ntakes longer to train"
+   },
+   {
+    "cid": "9698ed0f",
+    "text": "Our method performs better on small datasets but takes longer to train.\n---\ntakes longer to train"
+   }
+  ],
+  "scene": "explaining research results to a colleague"
+ },
+ {
+  "item": "sc19/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "老师，我想请问一下，这周能不能约个时间聊聊我的论文？",
+  "candidates": [
+   {
+    "cid": "41e3584e",
+    "text": "Hi Professor, I was wondering if we could set up a time this week to talk about my thesis.\n---\nI was wondering if\nset up a time"
+   },
+   {
+    "cid": "6882e58b",
+    "text": "Hi Professor, I was wondering if we could find a time to chat about my paper this week? Just let me know what works for you. Thanks so much!\n---\nfind a time to chat\nlet me know what works for you"
+   },
+   {
+    "cid": "0d0f96be",
+    "text": "Hi Professor, I was wondering if we could find a time this week to chat about my thesis?\n---\nI was wondering if\nfind a time"
+   }
+  ],
+  "scene": "message to a professor"
+ },
+ {
+  "item": "sc19/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "老师，我想请问一下，这周能不能约个时间聊聊我的论文？",
+  "candidates": [
+   {
+    "cid": "29bda4a4",
+    "text": "Hi Professor, would you have time this week to meet and talk about my thesis?\n---\nwould you have time"
+   },
+   {
+    "cid": "e9f171bc",
+    "text": "Hi Professor, would you have time this week to discuss my paper?\n---\nwould you have time"
+   },
+   {
+    "cid": "44af3b1b",
+    "text": "Hi Professor, would you have time this week to meet and talk through my paper?\n---\nhave time this week\ntalk through"
+   }
+  ],
+  "scene": "message to a professor"
+ },
+ {
+  "item": "sc20/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "不好意思打扰了，想跟您确认一下面试的时间。",
+  "candidates": [
+   {
+    "cid": "faf150e2",
+    "text": "Hi, sorry to bother you. I just wanted to confirm the time for the interview.\n\n---\nsorry to bother you\nconfirm the time"
+   },
+   {
+    "cid": "99cc8c49",
+    "text": "Hi, sorry to bother you! I just wanted to confirm the time for my interview.\n---\nsorry to bother you\njust wanted to confirm"
+   },
+   {
+    "cid": "7827a0db",
+    "text": "Sorry to bother you. I just wanted to confirm the time for the interview.\n---\nSorry to bother you\njust wanted to confirm"
+   }
+  ],
+  "scene": "email to a recruiter"
+ },
+ {
+  "item": "sc20/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "不好意思打扰了，想跟您确认一下面试的时间。",
+  "candidates": [
+   {
+    "cid": "6601c465",
+    "text": "Hi, sorry to bother you. I just wanted to confirm the time of the interview.\n\n---\nsorry to bother you\nconfirm the time"
+   },
+   {
+    "cid": "70c77d1d",
+    "text": "Hello, sorry to bother you. I just wanted to confirm the time for my interview.\n---\nsorry to bother you\njust wanted to confirm"
+   },
+   {
+    "cid": "8b06dd9c",
+    "text": "Hello, sorry to bother you. Could you confirm the time of my interview?\n---\nsorry to bother you\nconfirm the time"
+   }
+  ],
+  "scene": "email to a recruiter"
+ },
+ {
+  "item": "sc21/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "麻烦你帮我看一下这个行不行，辛苦了！",
+  "candidates": [
+   {
+    "cid": "57fae9d7",
+    "text": "Mind taking a look at this and letting me know if it works? Really appreciate it!\n---\nMind taking a look\nReally appreciate it"
+   },
+   {
+    "cid": "70b8598b",
+    "text": "Could you take a look at this and let me know if it works? Thanks so much!\n---\ntake a look\nlet me know"
+   },
+   {
+    "cid": "a5ed307b",
+    "text": "Could you take a look at this and let me know if it works? Thanks so much, I really appreciate it!\n---\ntake a look at\nlet me know if it works"
+   }
+  ],
+  "scene": "asking a colleague for a favor"
+ },
+ {
+  "item": "sc21/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "麻烦你帮我看一下这个行不行，辛苦了！",
+  "candidates": [
+   {
+    "cid": "c6c2e8bd",
+    "text": "Could you take a look at this and let me know if it works? Thanks so much!\n---\ntake a look at\nlet me know if it works"
+   },
+   {
+    "cid": "bd3ce2e0",
+    "text": "Could you take a quick look and let me know if this works? Really appreciate it!\n---\ntake a quick look\nReally appreciate it"
+   },
+   {
+    "cid": "58a1f362",
+    "text": "Could you take a look at this and let me know if it works? I appreciate your help!\n---\ntake a look\nI appreciate your help"
+   }
+  ],
+  "scene": "asking a colleague for a favor"
+ },
+ {
+  "item": "sc22/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "下次我请你吃饭，这次真的谢谢你。",
+  "candidates": [
+   {
+    "cid": "1fd071f8",
+    "text": "Dinner's on me next time. Seriously, thanks so much for this.\n---\non me\nthanks so much"
+   },
+   {
+    "cid": "d5d998e0",
+    "text": "Seriously, thank you so much. Next meal's on me!\n---\nNext meal's on me\nSeriously, thank you so much"
+   },
+   {
+    "cid": "d3efeb46",
+    "text": "Thanks so much for this, seriously. Next meal's on me.\n\n---\nNext meal's on me\nThanks so much for this"
+   }
+  ],
+  "scene": "thanking a friend"
+ },
+ {
+  "item": "sc22/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "下次我请你吃饭，这次真的谢谢你。",
+  "candidates": [
+   {
+    "cid": "e360f1d3",
+    "text": "Thank you so much for this. Next meal's on me.\n---\nNext meal's on me\nThank you so much for this"
+   },
+   {
+    "cid": "09d01afe",
+    "text": "Dinner’s on me next time. I really appreciate your help with this.\n---\nDinner’s on me\nappreciate your help"
+   },
+   {
+    "cid": "c8911d15",
+    "text": "Seriously, thank you. Next time, dinner's on me.\n---\ndinner's on me"
+   }
+  ],
+  "scene": "thanking a friend"
+ },
+ {
+  "item": "sc23/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我就不去了，你们玩得开心。",
+  "candidates": [
+   {
+    "cid": "0eaccbda",
+    "text": "I'm gonna sit this one out. Have fun, guys!\n---\nsit this one out"
+   },
+   {
+    "cid": "b8bba258",
+    "text": "I'm gonna sit this one out, but you guys have fun!\n---\nsit this one out"
+   },
+   {
+    "cid": "4fa2c235",
+    "text": "I'm gonna sit this one out, but have fun, you guys!\n---\nsit this one out\nhave fun"
+   }
+  ],
+  "scene": "declining to join friends"
+ },
+ {
+  "item": "sc23/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我就不去了，你们玩得开心。",
+  "candidates": [
+   {
+    "cid": "96d2f71d",
+    "text": "I'm going to sit this one out. You guys have fun.\n---\nsit this one out\nhave fun"
+   },
+   {
+    "cid": "408d47ac",
+    "text": "I'll sit this one out. Have fun, everyone!\n---\nsit this one out"
+   },
+   {
+    "cid": "d114ea69",
+    "text": "I'm going to sit this one out, but you guys have fun.\n---\nsit this one out"
+   }
+  ],
+  "scene": "declining to join friends"
+ },
+ {
+  "item": "sc24/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "恭喜恭喜！太为你高兴了。",
+  "candidates": [
+   {
+    "cid": "68028266",
+    "text": "Congrats! I'm so happy for you!\n---\nhappy for you"
+   },
+   {
+    "cid": "6ed23730",
+    "text": "Congrats!! I'm so happy for you!\n---\nso happy for you"
+   },
+   {
+    "cid": "b68f69ec",
+    "text": "Congrats! I'm so happy for you!\n---\nCongrats\nso happy for you"
+   }
+  ],
+  "scene": "congratulating a friend"
+ },
+ {
+  "item": "sc24/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "恭喜恭喜！太为你高兴了。",
+  "candidates": [
+   {
+    "cid": "559f4cde",
+    "text": "Congrats! I'm genuinely thrilled for you.\n---\nthrilled for you"
+   },
+   {
+    "cid": "098f1863",
+    "text": "Congratulations! I'm so happy for you.\n---\nI'm so happy for you"
+   },
+   {
+    "cid": "f9514bd0",
+    "text": "Congratulations! I’m so happy for you.\n---\nhappy for you"
+   }
+  ],
+  "scene": "congratulating a friend"
+ },
+ {
+  "item": "sc25/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这天气热得我怀疑人生。",
+  "candidates": [
+   {
+    "cid": "3a4a85ca",
+    "text": "This heat is making me question my life choices.\n---\nmaking me question my life choices"
+   },
+   {
+    "cid": "d400a605",
+    "text": "This heat is legit making me question my life choices 🥵\n---\nquestion my life choices"
+   },
+   {
+    "cid": "ad2e0534",
+    "text": "It's so hot out I'm questioning my entire existence.\n---\nquestioning my entire existence"
+   }
+  ],
+  "scene": "complaining about the weather"
+ },
+ {
+  "item": "sc25/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这天气热得我怀疑人生。",
+  "candidates": [
+   {
+    "cid": "65e21822",
+    "text": "This heat is making me question my life choices.\n\n---\nmaking me question my life choices"
+   },
+   {
+    "cid": "5df079c7",
+    "text": "This heat has me questioning all my life choices.\n---\nquestioning all my life choices"
+   },
+   {
+    "cid": "ca5e2615",
+    "text": "This heat has me questioning my life choices.\n---\nquestioning my life choices"
+   }
+  ],
+  "scene": "complaining about the weather"
+ },
+ {
+  "item": "sc26/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "他讲了半天，我一句都没听懂。",
+  "candidates": [
+   {
+    "cid": "a020cbe4",
+    "text": "He went on and on, and I didn't understand a word he said.\n---\nwent on and on\ndidn't understand a word"
+   },
+   {
+    "cid": "a486e9d1",
+    "text": "He talked for like an hour and I didn't understand a word of it.\n\n---\ndidn't understand a word"
+   },
+   {
+    "cid": "85602fe0",
+    "text": "He talked for like ages and I didn't catch a single word lol\n---\ntalked for like ages\ndidn't catch a single word"
+   }
+  ],
+  "scene": "after a confusing lecture"
+ },
+ {
+  "item": "sc26/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "他讲了半天，我一句都没听懂。",
+  "candidates": [
+   {
+    "cid": "a57a6ed3",
+    "text": "He went on and on, and I didn't understand a single word of it.\n---\nwent on and on\na single word"
+   },
+   {
+    "cid": "50dbc1b8",
+    "text": "He talked for ages, and I didn't understand a single word.\n---\ntalked for ages\na single word"
+   },
+   {
+    "cid": "d5baf419",
+    "text": "He went on and on, and I didn't understand a word he said.\n---\nwent on and on\ndidn't understand a word"
+   }
+  ],
+  "scene": "after a confusing lecture"
+ }
+]

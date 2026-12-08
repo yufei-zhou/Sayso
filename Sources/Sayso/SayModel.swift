@@ -277,7 +277,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         for voice in Voice.allCases {
             tasks.append(Task { [weak self] in
                 do {
-                    try await OpenAIClient.stream(model: model, instructions: Prompts.instructions(mode: mode, voice: voice),
+                    try await APIClient.stream(model: model, instructions: Prompts.instructions(mode: mode, voice: voice),
                                                   input: Prompts.input(mode: mode, voice: voice, text: text, note: note)) { delta in
                         await MainActor.run {
                             guard let self, self.generation == gen else { return }
@@ -308,7 +308,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
             grammarStreaming = true
             tasks.append(Task { [weak self] in
                 do {
-                    try await OpenAIClient.stream(model: model, instructions: Prompts.grammar, input: text, emptyIsAnAnswer: true) { delta in
+                    try await APIClient.stream(model: model, instructions: Prompts.grammar, input: text, emptyIsAnAnswer: true) { delta in
                         await MainActor.run {
                             guard let self, self.generation == gen else { return }
                             self.mark("grammar", first: true)

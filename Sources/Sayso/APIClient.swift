@@ -8,13 +8,13 @@ enum APIError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .noKey: "No OpenAI API key yet."
-        case .badKey: "OpenAI rejected the API key."
+        case .noKey: "No API key yet."
+        case .badKey: "\(Provider.current.name) rejected the API key."
         case .cutOff: "The answer was cut off. Press ↩ to try again."
-        case .http(429, let message): message.isEmpty ? "OpenAI is busy (too many requests). Try again in a moment." : message
+        case .http(429, let message): message.isEmpty ? "\(Provider.current.name) is busy (too many requests). Try again in a moment." : message
         case .http(let code, let message) where code >= 500:
-            "OpenAI had a problem (HTTP \(code)). Press ↩ to try again." + (message.isEmpty ? "" : "\n" + message)
-        case .http(let code, let message): message.isEmpty ? "OpenAI returned HTTP \(code)." : message
+            "\(Provider.current.name) had a problem (HTTP \(code)). Press ↩ to try again." + (message.isEmpty ? "" : "\n" + message)
+        case .http(let code, let message): message.isEmpty ? "\(Provider.current.name) returned HTTP \(code)." : message
         }
     }
 
@@ -34,22 +34,24 @@ enum APIError: LocalizedError {
         case .notConnectedToInternet, .networkConnectionLost, .dataNotAllowed:
             return "You're offline. Press ↩ to try again once you're connected."
         case .timedOut:
-            return "OpenAI took too long to answer. Press ↩ to try again."
+            return "\(Provider.current.name) took too long to answer. Press ↩ to try again."
         case .cannotFindHost, .cannotConnectToHost, .dnsLookupFailed:
-            return "Couldn't reach OpenAI. Press ↩ to try again."
+            return "Couldn't reach \(Provider.current.name). Press ↩ to try again."
         case .secureConnectionFailed, .serverCertificateUntrusted, .serverCertificateHasBadDate:
-            return "Couldn't open a secure connection to OpenAI (a VPN or proxy may be in the way)."
+            return "Couldn't open a secure connection to \(Provider.current.name) (a VPN or proxy may be in the way)."
         default:
             return url.localizedDescription
         }
     }
 }
 
-/// Streams text from the OpenAI Responses API.
-enum OpenAIClient {
+/// Streams text from the OpenAI Responses API or the Claude Messages API, whichever the saved key belongs to.
+enum APIClient {
     /// `SAYSO_API_BASE` points the app at a local mock server when testing error handling.
-    private static let base = ProcessInfo.processInfo.environment["SAYSO_API_BASE"] ?? "https://api.openai.com"
-    private static let endpoint = URL(string: base + "/v1/responses")!
+    private static func base(_ provider: Provider) -> String {
+        ProcessInfo.processInfo.environment["SAYSO_API_BASE"]
+            ?? (provider == .openai ? "https://api.openai.com" : "https://api.anthropic.com")
+    }
 
     private static let session: URLSession = {
         let config = URLSessionConfiguration.default
@@ -61,12 +63,12 @@ enum OpenAIClient {
 
     /// Opens the TLS connection ahead of time, so the first real request doesn't pay for the handshake.
     static func warmUp() {
-        var request = URLRequest(url: URL(string: base + "/v1/models?limit=1")!)
+        var request = URLRequest(url: URL(string: base(.current) + "/v1/models?limit=1")!)
         request.httpMethod = "HEAD"
         session.dataTask(with: request).resume()
     }
 
-    /// OpenAI sends requests that begin with the same text to the same machines (that is how its prompt cache
+    /// (OpenAI only.) OpenAI sends requests that begin with the same text to the same machines (that is how its prompt cache
     /// works). When those machines are backed up, every request of that kind waits, for seconds, while the same
     /// request with a different beginning is answered at once. So each request starts with one of these invisible
     /// prefixes, picked at random, and a request that is slow to start gets a second try down another route.
@@ -104,13 +106,14 @@ enum OpenAIClient {
     /// answer (the grammar check finding nothing) rather than a reason to try again.
     static func stream(model: ModelOption, instructions: String, input: Any, emptyIsAnAnswer: Bool = false,
                        onDelta: @escaping @Sendable (String) async -> Void) async throws {
-        let body = try requestBody(model: model, instructions: instructions, input: input)
-        let prefixes = routes.shuffled()
+        let provider = Provider.current
+        let body = requestBody(provider: provider, model: model, instructions: instructions, input: input)
+        let prefixes = provider == .openai ? routes.shuffled() : ["", ""]
         let race = Race()
 
         @Sendable func attempt(_ id: Int) async throws -> Outcome {
             do {
-                try await single(body: body, instructionsPrefix: prefixes[id]) { delta in
+                try await single(provider: provider, body: body, instructionsPrefix: prefixes[id]) { delta in
                     // Only one try delivers; the other stops as soon as it would have something to say.
                     guard await race.claim(id) else { throw CancellationError() }
                     await onDelta(delta)
@@ -176,24 +179,84 @@ enum OpenAIClient {
         }
     }
 
-    private static func requestBody(model: ModelOption, instructions: String, input: Any) throws -> [String: Any] {
-        ["model": model.id, "instructions": instructions, "input": input, "stream": true, "store": false,
-         "reasoning": ["effort": model.effort]]
+    private static func requestBody(provider: Provider, model: ModelOption, instructions: String, input: Any) -> [String: Any] {
+        guard provider == .anthropic else {
+            return ["model": model.id, "instructions": instructions, "input": input, "stream": true, "store": false,
+                    "reasoning": ["effort": model.effort]]
+        }
+        let messages = input as? [[String: String]] ?? [["role": "user", "content": input as? String ?? ""]]
+        var body: [String: Any] = ["model": model.id, "max_tokens": 4096, "system": instructions, "messages": messages,
+                                   "stream": true, "output_config": ["effort": model.effort]]
+        if let thinking = model.thinking { body["thinking"] = ["type": thinking] }
+        // If a safety check declines a harmless text, the API answers with another model instead of stopping.
+        if model.id.hasPrefix("claude-opus") || model.id.hasPrefix("claude-sonnet") { body["fallbacks"] = "default" }
+        return body
+    }
+
+    private static func request(provider: Provider, key: String, body: [String: Any], instructionsPrefix: String) throws -> URLRequest {
+        var body = body
+        var request: URLRequest
+        switch provider {
+        case .openai:
+            body["instructions"] = instructionsPrefix + (body["instructions"] as? String ?? "")
+            request = URLRequest(url: URL(string: base(provider) + "/v1/responses")!)
+            request.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization")
+        case .anthropic:
+            request = URLRequest(url: URL(string: base(provider) + "/v1/messages")!)
+            request.setValue(key, forHTTPHeaderField: "x-api-key")
+            request.setValue("2023-06-01", forHTTPHeaderField: "anthropic-version")
+            if body["fallbacks"] != nil { request.setValue("server-side-fallback-2026-07-01", forHTTPHeaderField: "anthropic-beta") }
+        }
+        request.httpMethod = "POST"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+        return request
+    }
+
+    /// What one streamed event means, for either API.
+    private enum Event {
+        case text(String), done, cutOff, failed(String), ignore
+    }
+
+    private static func parse(_ event: [String: Any], provider: Provider) -> Event {
+        guard let type = event["type"] as? String else { return .ignore }
+        let errorMessage = { (error: Any?) in (error as? [String: Any])?["message"] as? String ?? "The response failed." }
+        switch provider {
+        case .openai:
+            switch type {
+            case "response.output_text.delta": return (event["delta"] as? String).map(Event.text) ?? .ignore
+            case "error": return .failed(errorMessage(event["error"]))
+            case "response.failed": return .failed(errorMessage((event["response"] as? [String: Any])?["error"]))
+            case "response.refusal.done": return .failed("OpenAI declined to answer this text.")
+            case "response.completed": return .done
+            case "response.incomplete": return .cutOff
+            default: return .ignore
+            }
+        case .anthropic:
+            switch type {
+            case "content_block_delta":
+                guard let delta = event["delta"] as? [String: Any], delta["type"] as? String == "text_delta" else { return .ignore }
+                return (delta["text"] as? String).map(Event.text) ?? .ignore
+            case "message_delta":
+                switch (event["delta"] as? [String: Any])?["stop_reason"] as? String {
+                case "max_tokens": return .cutOff
+                case "refusal": return .failed("Claude declined to answer this text.")
+                default: return .ignore
+                }
+            case "message_stop": return .done
+            case "error": return .failed(errorMessage(event["error"]))
+            default: return .ignore
+            }
+        }
     }
 
     /// One request. `onDelta` may throw to stop it.
-    private static func single(body: [String: Any], instructionsPrefix: String,
+    private static func single(provider: Provider, body: [String: Any], instructionsPrefix: String,
                                onDelta: @escaping @Sendable (String) async throws -> Void) async throws {
         // `SAYSO_API_KEY` (tests only) skips the Keychain.
         let testKey = ProcessInfo.processInfo.environment["SAYSO_API_KEY"]
-        guard let key = testKey.map({ $0.isEmpty ? nil : $0 }) ?? Keychain.readKey() else { throw APIError.noKey }
-        var body = body
-        body["instructions"] = instructionsPrefix + (body["instructions"] as? String ?? "")
-        var request = URLRequest(url: endpoint)
-        request.httpMethod = "POST"
-        request.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization")
-        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+        guard let key = testKey.map({ $0.isEmpty ? nil : $0 }) ?? Keychain.readKey(provider) else { throw APIError.noKey }
+        let request = try request(provider: provider, key: key, body: body, instructionsPrefix: instructionsPrefix)
 
         let (bytes, response) = try await session.bytes(for: request)
         let status = (response as? HTTPURLResponse)?.statusCode ?? 0
@@ -209,22 +272,20 @@ enum OpenAIClient {
         for try await line in bytes.lines {
             try Task.checkCancellation()
             guard line.hasPrefix("data:"),
-                  let event = try? JSONSerialization.jsonObject(with: Data(line.dropFirst(5).utf8)) as? [String: Any],
-                  let type = event["type"] as? String else { continue }
-            switch type {
-            case "response.output_text.delta":
-                if let delta = event["delta"] as? String { received = true; try await onDelta(delta) }
-            case "error", "response.failed":
-                let error = (event["error"] as? [String: Any]) ?? ((event["response"] as? [String: Any])?["error"] as? [String: Any])
-                throw APIError.http(status, error?["message"] as? String ?? "The response failed.")
-            case "response.refusal.done":
-                throw APIError.http(status, "OpenAI declined to answer this text.")
-            case "response.completed":
+                  let event = try? JSONSerialization.jsonObject(with: Data(line.dropFirst(5).utf8)) as? [String: Any]
+            else { continue }
+            switch parse(event, provider: provider) {
+            case .text(let delta):
+                received = true
+                try await onDelta(delta)
+            case .failed(let message):
+                throw APIError.http(status, message)
+            case .done:
                 completed = true
-            case "response.incomplete":
+            case .cutOff:
                 completed = true
                 if !received { throw APIError.http(status, "The answer was cut off before any text arrived.") }
-            default:
+            case .ignore:
                 break
             }
         }

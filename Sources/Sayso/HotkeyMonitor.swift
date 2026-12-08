@@ -79,7 +79,7 @@ final class HotkeyMonitor {
                 DispatchQueue.main.async { self.onTrigger?() }
             } else {
                 lastModifierTap = now
-                OpenAIClient.warmUp()
+                APIClient.warmUp()
             }
         } else {
             // Another modifier joined in, or this one was part of a combination.
@@ -130,7 +130,7 @@ final class HotkeyMonitor {
             DispatchQueue.main.async { self.onTrigger?() }
         } else {
             lastPress = now
-            OpenAIClient.warmUp()
+            APIClient.warmUp()
         }
     }
 }

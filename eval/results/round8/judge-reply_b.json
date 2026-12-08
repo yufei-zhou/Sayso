@@ -1,0 +1,804 @@
+[
+ {
+  "item": "sr06/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Can you give me a rough estimate of when the migration will be done?",
+  "candidates": [
+   {
+    "cid": "44a82600",
+    "text": "Roughly two more weeks, but I can't promise that yet since we haven't started testing. I'll have a firmer date once we're into it.\n---\ncan't promise that yet\na firmer date"
+   },
+   {
+    "cid": "1ac59899",
+    "text": "My best estimate is another two weeks, but that’s tentative since we haven’t started testing yet.\n---\nMy best estimate\nthat’s tentative"
+   },
+   {
+    "cid": "3ca1ae0a",
+    "text": "Probably about two more weeks, but I can't say for sure since testing hasn't started yet. I'll have a firmer date once we're into it.\n\n---\ncan't say for sure\nfirmer date"
+   }
+  ],
+  "note": "大概还要两周，但不太确定，因为测试还没开始",
+  "scene": "work chat from your manager"
+ },
+ {
+  "item": "sr07/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Hi Yufei, thanks for your application. Are you available for a 30-minute call next week to discuss the role?",
+  "candidates": [
+   {
+    "cid": "756f315d",
+    "text": "Hi,\n\nThanks so much for reaching out! I'd love to chat about the role. I'm available Wednesday or Thursday afternoon next week, so just let me know whatever time works best for you.\n\nLooking forward to speaking with you!\n---\nThanks so much for reaching out\nwhatever time works best for you"
+   },
+   {
+    "cid": "d391aa66",
+    "text": "Hi, thanks for reaching out! I’m available Wednesday or Thursday afternoon next week for a 30-minute call. Please let me know what works best for you.\n---\nthanks for reaching out\nwhat works best for you"
+   },
+   {
+    "cid": "f3b92283",
+    "text": "Hi,\n\nThanks for getting back to me! Yes, I'm available next week, and Wednesday or Thursday afternoon would work best for me. Just let me know what time suits you.\n\n---\nwould work best for me\nlet me know what time suits you"
+   }
+  ],
+  "note": "有空，周三周四下午都可以",
+  "scene": "email from a recruiter"
+ },
+ {
+  "item": "sr07/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Hi Yufei, thanks for your application. Are you available for a 30-minute call next week to discuss the role?",
+  "candidates": [
+   {
+    "cid": "7afee5e1",
+    "text": "Hi,\n\nThank you for reaching out. I’m available Wednesday or Thursday afternoon next week and would be happy to discuss the role.\n---\nThank you for reaching out"
+   },
+   {
+    "cid": "dafe79e1",
+    "text": "Hi,\n\nThanks for reaching out. I'd be glad to set up a call. I'm available Wednesday or Thursday afternoon next week, so please let me know what time works best for you.\n---\nI'd be glad to\nwhat time works best for you"
+   },
+   {
+    "cid": "9e67001b",
+    "text": "Hi,\n\nThanks for getting back to me. Yes, I'm available next week, and Wednesday or Thursday afternoon would both work for me. Let me know which suits you best.\n\n---\nwould both work for me\nLet me know which suits you best"
+   }
+  ],
+  "note": "有空，周三周四下午都可以",
+  "scene": "email from a recruiter"
+ },
+ {
+  "item": "sr08/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "we're getting drinks after work on friday, you in?",
+  "candidates": [
+   {
+    "cid": "064fe363",
+    "text": "I'm down! Just lmk where you end up and I'll head over.\n---\nI'm down\nhead over"
+   },
+   {
+    "cid": "e7c6c0cf",
+    "text": "I'm in! Sounds fun, just lmk where and when.\n---\nI'm in\nlmk where and when"
+   },
+   {
+    "cid": "ebf65849",
+    "text": "Yeah, I'm down! Thanks for the invite.\n---\nI'm down\nThanks for the invite"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr08/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "we're getting drinks after work on friday, you in?",
+  "candidates": [
+   {
+    "cid": "c41f9702",
+    "text": "Count me in. What time are you meeting?\n---\nCount me in"
+   },
+   {
+    "cid": "6adc5b43",
+    "text": "I'm in. Just tell me where and I'll be there.\n---\nI'm in\nI'll be there"
+   },
+   {
+    "cid": "06698eda",
+    "text": "I'm in. Just say where and when.\n\n---\nI'm in\nsay where and when"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr09/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "I failed my driving test again 😩 third time",
+  "candidates": [
+   {
+    "cid": "30305a65",
+    "text": "Ah man, I'm sorry, that really sucks. Third time's frustrating, but don't beat yourself up, you'll get it next time. Want to grab food or something to cheer you up?\n---\ndon't beat yourself up\nthat really sucks"
+   },
+   {
+    "cid": "86141170",
+    "text": "Ugh, I’m sorry. Don’t beat yourself up over it—failing again doesn’t mean you won’t get there.\n---\nbeat yourself up\nget there"
+   },
+   {
+    "cid": "92fa6421",
+    "text": "Ugh, that's rough, I'm sorry 😩 Third time's gotta be the charm next round though, you're so close.\n\n---\nthat's rough\nthird time's gotta be the charm"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr09/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "I failed my driving test again 😩 third time",
+  "candidates": [
+   {
+    "cid": "627e499f",
+    "text": "Oh no, third time, that's rough. In fairness, plenty of people need a few tries, so don't let it get to you. Do you know what tripped you up this time?\n---\nIn fairness\ntripped you up"
+   },
+   {
+    "cid": "75f51db0",
+    "text": "Oh no, that’s so frustrating. I’m sorry it didn’t go your way this time.\n---\ndidn’t go your way"
+   },
+   {
+    "cid": "3aeb54da",
+    "text": "Oh no, third time? That's brutal. For the record, plenty of people need a few tries, and you'll nail it next time.\n---\nThat's brutal\nyou'll nail it"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr10/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "omg I just got engaged!!!",
+  "candidates": [
+   {
+    "cid": "7962efcb",
+    "text": "OMG congratulations!! I'm so happy for you, that's amazing news! 🎉\n---\nso happy for you\nthat's amazing news"
+   },
+   {
+    "cid": "304cd173",
+    "text": "OMG congrats!! I'm so happy for you, that's huge news! Tell me everything 🥹\n---\nso happy for you\nTell me everything"
+   },
+   {
+    "cid": "363c3324",
+    "text": "Omg congrats!!! I'm so happy for you—tell me everything!\n---\nI'm so happy for you\ntell me everything"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr10/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "omg I just got engaged!!!",
+  "candidates": [
+   {
+    "cid": "e40114ee",
+    "text": "Oh my God, congratulations! That's amazing news, I'm so happy for you two!\n\n---\namazing news\nso happy for you"
+   },
+   {
+    "cid": "79b157f1",
+    "text": "Wait, what?! Congratulations, that's huge news! I'm so happy for you. I want to hear the whole story.\n---\nthat's huge news\nI want to hear the whole story"
+   },
+   {
+    "cid": "05a9a731",
+    "text": "Oh my God, congratulations! I’m so happy for you!\n---\nso happy for you"
+   }
+  ],
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr11/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "can I borrow your charger? mine died",
+  "candidates": [
+   {
+    "cid": "009d8a12",
+    "text": "Yeah, no worries! Just get it back to me before 5—I’m heading out then.\n---\nno worries\nheading out"
+   },
+   {
+    "cid": "97bd182d",
+    "text": "Yeah, sure, just need it back before I head out at five.\n---\nhead out\njust need it back"
+   },
+   {
+    "cid": "450d01b5",
+    "text": "Sure, go for it. Just make sure I get it back before 5, I'm heading out then.\n---\ngo for it\nheading out"
+   }
+  ],
+  "note": "可以，但我五点要走，之前还我",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr11/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "can I borrow your charger? mine died",
+  "candidates": [
+   {
+    "cid": "623a7d8b",
+    "text": "Sure, just have it back to me before five. I'm heading out then.\n---\nhave it back to me\nheading out"
+   },
+   {
+    "cid": "30974a7c",
+    "text": "Sure, just get it back to me before five. I’m heading out then.\n---\nget it back to me\nheading out"
+   },
+   {
+    "cid": "18a1295d",
+    "text": "Sure, go for it. Just get it back to me before five, since I'm heading out then.\n---\ngo for it\nheading out"
+   }
+  ],
+  "note": "可以，但我五点要走，之前还我",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr12/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "what did you think of the movie?",
+  "candidates": [
+   {
+    "cid": "7f65722a",
+    "text": "It was just okay tbh. The first half dragged, but the ending was pretty good.\n---\njust okay\nThe first half dragged"
+   },
+   {
+    "cid": "eda52681",
+    "text": "Honestly, it was kinda meh. The first half dragged a lot, but the ending was pretty good.\n---\nkinda meh\ndragged a lot"
+   },
+   {
+    "cid": "1fdb53ea",
+    "text": "It was kinda mid tbh. The first half really dragged, but the ending made up for it.\n---\nreally dragged\nmade up for it"
+   }
+  ],
+  "note": "一般，前半段太慢了，但结尾不错",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr12/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "what did you think of the movie?",
+  "candidates": [
+   {
+    "cid": "90cabae9",
+    "text": "It was just okay. The first half dragged, but the ending was good.\n---\njust okay\nThe first half dragged"
+   },
+   {
+    "cid": "69d6513a",
+    "text": "Honestly, it was just okay. The first half dragged, but the ending made up for it.\n---\njust okay\ndragged\nmade up for it"
+   },
+   {
+    "cid": "44136a87",
+    "text": "It was fine. The first half really dragged, but the ending made up for a lot of it.\n---\nreally dragged\nmade up for"
+   }
+  ],
+  "note": "一般，前半段太慢了，但结尾不错",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr13/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Hello, I will need to come by on Wednesday morning to check the boiler. Will someone be home?",
+  "candidates": [
+   {
+    "cid": "8d0dd61c",
+    "text": "Hi, thanks for letting me know. No one will be home Wednesday morning, but would Thursday work for you instead?\n\n---\nthanks for letting me know\nwould Thursday work for you"
+   },
+   {
+    "cid": "2484ea66",
+    "text": "Hi, thanks for letting me know! Unfortunately I won't be home Wednesday morning. Would Thursday work for you instead?\n---\nthanks for letting me know\nWould Thursday work for you"
+   },
+   {
+    "cid": "e096018e",
+    "text": "Hi, no one will be home on Wednesday morning. Would Thursday work instead?\n---\nWould Thursday work instead"
+   }
+  ],
+  "note": "周三上午不在，周四可以吗",
+  "scene": "message from your landlord"
+ },
+ {
+  "item": "sr13/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Hello, I will need to come by on Wednesday morning to check the boiler. Will someone be home?",
+  "candidates": [
+   {
+    "cid": "d8a696d8",
+    "text": "Hi, no one will be home Wednesday morning. Would Thursday work instead?\n\n---\nno one will be home\nWould Thursday work instead"
+   },
+   {
+    "cid": "d6d3ece5",
+    "text": "Hi, I won't be home Wednesday morning, unfortunately. Would Thursday work for you instead?\n---\nWould Thursday work for you\nwon't be home"
+   },
+   {
+    "cid": "f3476713",
+    "text": "Hello, no one will be home on Wednesday morning. Would Thursday work instead?\n---\nWould Thursday work instead"
+   }
+  ],
+  "note": "周三上午不在，周四可以吗",
+  "scene": "message from your landlord"
+ },
+ {
+  "item": "sr14/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Who used my milk? There's like nothing left 🙄",
+  "candidates": [
+   {
+    "cid": "ce423070",
+    "text": "My bad, that was me. I'll pick up a new bottle tonight to make it up to you.\n\n---\nMy bad\nmake it up to you"
+   },
+   {
+    "cid": "ef362ccf",
+    "text": "That was me, my bad. I'll grab a bottle tonight to replace it.\n---\nmy bad\ngrab a bottle"
+   },
+   {
+    "cid": "99ecb879",
+    "text": "My bad, that was me 😅 I'll grab you a new one tonight.\n---\nMy bad, that was me\ngrab you a new one"
+   }
+  ],
+  "note": "是我，抱歉，今晚买一瓶还你",
+  "scene": "roommates' group chat"
+ },
+ {
+  "item": "sr14/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Who used my milk? There's like nothing left 🙄",
+  "candidates": [
+   {
+    "cid": "7c651667",
+    "text": "That was me, sorry. I'll pick up a new carton tonight to replace it.\n---\npick up\nreplace it"
+   },
+   {
+    "cid": "0e66be11",
+    "text": "That was me, sorry. I’ll pick up a new bottle for you tonight.\n---\nThat was me\npick up"
+   },
+   {
+    "cid": "abb7bbac",
+    "text": "That was me, sorry. I'll pick up a new one tonight and put it back.\n---\nThat was me\npick up a new one"
+   }
+  ],
+  "note": "是我，抱歉，今晚买一瓶还你",
+  "scene": "roommates' group chat"
+ },
+ {
+  "item": "sr15/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Do you want to work on the project together this weekend?",
+  "candidates": [
+   {
+    "cid": "c0d27e86",
+    "text": "Yeah, I'm down! Saturday's kinda packed for me though, so does Sunday work for you?\n---\nI'm down\ndoes Sunday work for you"
+   },
+   {
+    "cid": "dd420164",
+    "text": "Yeah, I'm down! Sunday’s the only day I’m free, though—does that work for you?\n---\nI'm down\ndoes that work for you"
+   },
+   {
+    "cid": "b8aa94ce",
+    "text": "Yeah, I'm down! I'm only free on Sunday though, does that work for you?\n---\nI'm down\nonly free on Sunday"
+   }
+  ],
+  "note": "想，但是只有周日有空",
+  "scene": "message from a classmate"
+ },
+ {
+  "item": "sr15/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Do you want to work on the project together this weekend?",
+  "candidates": [
+   {
+    "cid": "6dd306cc",
+    "text": "I'd love to, but Sunday's the only day I'm free. Does that work for you?\n---\nI'd love to\nthe only day I'm free"
+   },
+   {
+    "cid": "bd083e3a",
+    "text": "Definitely, but Saturday's out for me. Does Sunday work for you?\n---\nSaturday's out for me\nDoes Sunday work for you"
+   },
+   {
+    "cid": "043692dd",
+    "text": "I'd love to, but Sunday is the only day I'm free. Does that work for you?\n---\nI'd love to\nDoes that work for you"
+   }
+  ],
+  "note": "想，但是只有周日有空",
+  "scene": "message from a classmate"
+ },
+ {
+  "item": "sr16/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Hi, is the bike still available? Could you do 80 euros?",
+  "candidates": [
+   {
+    "cid": "c08a393e",
+    "text": "Hey, yep, it's still available! I can't really go below 90 though, so lmk if that works for you.\n---\ngo below 90\nif that works for you"
+   },
+   {
+    "cid": "60f1b6b5",
+    "text": "Hi, yes, it’s still available! The lowest I can go is 90 euros.\n---\nThe lowest I can go"
+   },
+   {
+    "cid": "93deb0df",
+    "text": "Hi! Yep, it's still available. 90 is the lowest I can go, though.\n\n---\nstill available\nthe lowest I can go"
+   }
+  ],
+  "note": "还在，最低90",
+  "scene": "message from a stranger about something you're selling"
+ },
+ {
+  "item": "sr16/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Hi, is the bike still available? Could you do 80 euros?",
+  "candidates": [
+   {
+    "cid": "77a65fe6",
+    "text": "Hi, yes, it's still available. I can't go below 90, though. 90 is my lowest.\n\nHmm, slightly redundant. Better: \"Hi, yes, it's still available. The lowest I can go is 90, though.\"\n\nHi, yes, it's still available. The lowest I can go is 90, though.\n---\nThe lowest I can go"
+   },
+   {
+    "cid": "9415b534",
+    "text": "Hi, yes, it’s still available. The lowest I can go is €90.\n---\nThe lowest I can go"
+   },
+   {
+    "cid": "9e28eb3f",
+    "text": "Hi, yes, it's still available. The lowest I can go is 90, though.\n\n---\nthe lowest I can go"
+   }
+  ],
+  "note": "还在，最低90",
+  "scene": "message from a stranger about something you're selling"
+ },
+ {
+  "item": "sr17/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "I think me and Tom are breaking up. I don't really know what to do.",
+  "candidates": [
+   {
+    "cid": "f459422e",
+    "text": "I'm so sorry. You don't have to figure it all out right now—I'm here if you wanna talk.\n---\nfigure it all out\nI'm here if you wanna talk"
+   },
+   {
+    "cid": "a85b04bf",
+    "text": "Oh no, I'm so sorry. That sounds really hard. Do you wanna talk about it? I'm here whenever you need me.\n---\nI'm here whenever you need me\nDo you wanna talk about it"
+   },
+   {
+    "cid": "6fef7560",
+    "text": "Oh no, I'm so sorry. That's really rough. Do you wanna talk about it? I'm here for you, whatever you need.\n---\nThat's really rough\nI'm here for you"
+   }
+  ],
+  "scene": "text from a close friend"
+ },
+ {
+  "item": "sr17/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "I think me and Tom are breaking up. I don't really know what to do.",
+  "candidates": [
+   {
+    "cid": "5eb5ef0b",
+    "text": "I'm so sorry. You don't have to figure it all out right now. Do you want to talk about what happened?\n---\nfigure it all out"
+   },
+   {
+    "cid": "2d1cd30e",
+    "text": "I'm so sorry. That's a lot to carry. You don't have to figure it all out tonight. Do you want to talk it through, or would it help if I just came over?\n---\nfigure it all out\ntalk it through"
+   },
+   {
+    "cid": "19bdef1f",
+    "text": "I'm so sorry, that's a lot to be dealing with. Do you want to talk it through tonight? I'm around if you do.\n\n---\ntalk it through\nI'm around"
+   }
+  ],
+  "scene": "text from a close friend"
+ },
+ {
+  "item": "sr18/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Thanks for covering for me last week, you're a lifesaver",
+  "candidates": [
+   {
+    "cid": "3d7be79e",
+    "text": "No worries at all, happy to help! Hope everything worked out okay.\n---\nNo worries at all\nhappy to help"
+   },
+   {
+    "cid": "215403f5",
+    "text": "Anytime, no worries at all! I know you'd do the same for me.\n---\nAnytime, no worries at all\nyou'd do the same for me"
+   },
+   {
+    "cid": "92743383",
+    "text": "No worries, happy to help!\n---\nNo worries\nhappy to help"
+   }
+  ],
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr18/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Thanks for covering for me last week, you're a lifesaver",
+  "candidates": [
+   {
+    "cid": "799b74c1",
+    "text": "Of course. Happy to help.\n---\nHappy to help"
+   },
+   {
+    "cid": "1b9ca3e1",
+    "text": "Anytime, happy to help. Hope everything's sorted out on your end.\n\n---\nAnytime, happy to help\nsorted out"
+   },
+   {
+    "cid": "33eceacf",
+    "text": "Anytime. You'd have done the same for me, so we're square.\n---\nYou'd have done the same\nwe're square"
+   }
+  ],
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "sr19/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "We're sorry for the inconvenience. We can offer you a refund or a replacement. Which would you prefer?",
+  "candidates": [
+   {
+    "cid": "004edd6a",
+    "text": "I'd prefer a refund, please. Thanks for your help.\n---\nThanks for your help"
+   },
+   {
+    "cid": "7de816e9",
+    "text": "Hi,\n\nThanks for getting back to me. I'd prefer a refund, please. Could you let me know how long it'll take to process?\n\n---\ngetting back to me\nhow long it'll take to process"
+   },
+   {
+    "cid": "e64a1a01",
+    "text": "Hi, thanks for getting back to me. I'd prefer a refund, please. Let me know if you need anything else from me to process it.\n\n---\nI'd prefer a refund\nLet me know if you need anything"
+   }
+  ],
+  "note": "要退款",
+  "scene": "email from customer support"
+ },
+ {
+  "item": "sr19/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "We're sorry for the inconvenience. We can offer you a refund or a replacement. Which would you prefer?",
+  "candidates": [
+   {
+    "cid": "e5bc34fe",
+    "text": "Hi, thanks for getting back to me. I'd like a refund, please. Let me know if you need anything else from me to process it.\n\n---\nI'd like a refund\nLet me know if you need anything else"
+   },
+   {
+    "cid": "46747356",
+    "text": "Hi, I'd like to go with a refund, please.\n---\ngo with a refund"
+   },
+   {
+    "cid": "f659448f",
+    "text": "Hi,\n\nThanks for getting back to me. I'd prefer a refund, please. Could you let me know when I should expect it to go through?\n\n---\nI'd prefer a refund\ngo through"
+   }
+  ],
+  "note": "要退款",
+  "scene": "email from customer support"
+ },
+ {
+  "item": "sr20/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Happy birthday Yufei!! 🎂🎉 hope you have an amazing day",
+  "candidates": [
+   {
+    "cid": "cc6588fe",
+    "text": "Thank you!! That's so sweet of you, I really appreciate it 🥰\n---\nThat's so sweet of you\nI really appreciate it"
+   },
+   {
+    "cid": "62cc2bf3",
+    "text": "Aww, thanks so much!! 🥰\n---\nthanks so much"
+   },
+   {
+    "cid": "72b96c7d",
+    "text": "Aww thank you so much!! Means a lot 🥰\n---\nMeans a lot"
+   }
+  ],
+  "scene": "friends' group chat"
+ },
+ {
+  "item": "sr20/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Happy birthday Yufei!! 🎂🎉 hope you have an amazing day",
+  "candidates": [
+   {
+    "cid": "d3fdbf76",
+    "text": "Thank you so much!! That really made my morning 🎉\n\n---\nmade my morning"
+   },
+   {
+    "cid": "7c81b578",
+    "text": "Thank you!! That’s so sweet of you.\n---\nso sweet of you"
+   },
+   {
+    "cid": "2babfb31",
+    "text": "Thank you! That's really sweet of you, I appreciate it. 🎉\n---\nThat's really sweet of you"
+   }
+  ],
+  "scene": "friends' group chat"
+ },
+ {
+  "item": "sr21/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "The results look promising, but I'm not convinced by the evaluation. Have you compared against a stronger baseline?",
+  "candidates": [
+   {
+    "cid": "705efd4a",
+    "text": "Not yet, but that's a fair point. I'll add two stronger baselines next week.\n---\nthat's a fair point"
+   },
+   {
+    "cid": "ccf119cf",
+    "text": "Not yet, but I'll add comparisons against two stronger baselines next week. That's a fair point about the evaluation.\n---\nThat's a fair point"
+   },
+   {
+    "cid": "972c0c9b",
+    "text": "Not yet, but I'm planning to add two stronger baselines next week. Good call, thanks for flagging it.\n\n---\nGood call\nthanks for flagging it"
+   }
+  ],
+  "note": "还没有，下周会加上两个更强的 baseline",
+  "scene": "feedback from your professor in a chat"
+ },
+ {
+  "item": "sr21/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "The results look promising, but I'm not convinced by the evaluation. Have you compared against a stronger baseline?",
+  "candidates": [
+   {
+    "cid": "86840f72",
+    "text": "Not yet. That's a fair point, and I'll add two stronger baselines next week.\n\n---\nThat's a fair point\nNot yet"
+   },
+   {
+    "cid": "858a5589",
+    "text": "Not yet. I’ll add comparisons against two stronger baselines next week.\n---\ncomparisons against"
+   },
+   {
+    "cid": "6d8104b0",
+    "text": "Not yet, but that's a fair point. I'll add two stronger baselines next week so we can see whether the results hold up.\n---\nthat's a fair point\nhold up"
+   }
+  ],
+  "note": "还没有，下周会加上两个更强的 baseline",
+  "scene": "feedback from your professor in a chat"
+ },
+ {
+  "item": "sr22/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Thinking of doing a board game night at mine on Saturday. Bring snacks?",
+  "candidates": [
+   {
+    "cid": "bea3a22f",
+    "text": "Ah, can't make it Saturday, I've got a deadline I need to crunch on. Count me in next time though!\n\n---\ncan't make it\nCount me in"
+   },
+   {
+    "cid": "12eff534",
+    "text": "Ugh, I'm gonna have to sit this one out, I've got a deadline to crunch for that weekend. Def count me in next time though!\n---\nsit this one out\ncount me in next time"
+   },
+   {
+    "cid": "97b48ead",
+    "text": "Ah, can't make it Saturday—I've got a deadline to hit. Count me in next time!\n---\ncan't make it\nCount me in"
+   }
+  ],
+  "note": "去不了，那天要赶 deadline，下次一定",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr22/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Thinking of doing a board game night at mine on Saturday. Bring snacks?",
+  "candidates": [
+   {
+    "cid": "b89b0b61",
+    "text": "I'm out this Saturday, unfortunately. I'm up against a deadline. Count me in next time, though, and I'll bring the snacks.\n\n---\nup against a deadline\nCount me in next time"
+   },
+   {
+    "cid": "8f2e89a5",
+    "text": "Sounds fun, but I can't make it. I'm stuck finishing a deadline that day. Count me in next time, though!\n\n---\ncan't make it\nCount me in next time"
+   },
+   {
+    "cid": "ad441d8c",
+    "text": "I can’t make it Saturday. I’ve got a deadline to meet, but count me in next time.\n---\ncan’t make it\ncount me in"
+   }
+  ],
+  "note": "去不了，那天要赶 deadline，下次一定",
+  "scene": "text from a friend"
+ },
+ {
+  "item": "sr23/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "How was your vacation? You went to Japan, right?",
+  "candidates": [
+   {
+    "cid": "3823c8c0",
+    "text": "It was great! Ate so much good food, it was just way too hot though.\n---\nway too hot\nAte so much"
+   },
+   {
+    "cid": "e20d7f18",
+    "text": "Yeah, Japan! It was great—ate a ton, but man, it was way too hot.\n---\nate a ton\nway too hot"
+   },
+   {
+    "cid": "dec8dabf",
+    "text": "It was awesome! Ate way too much, but it was crazy hot the whole time lol.\n---\nate way too much\ncrazy hot the whole time"
+   }
+  ],
+  "note": "很好，吃了很多，就是太热了",
+  "scene": "small talk from a colleague"
+ },
+ {
+  "item": "sr23/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "How was your vacation? You went to Japan, right?",
+  "candidates": [
+   {
+    "cid": "63a6ef28",
+    "text": "It was great, I ate my way through the whole country. The heat was brutal, though.\n---\nate my way through\nbrutal, though"
+   },
+   {
+    "cid": "6196035f",
+    "text": "Yes, Japan! It was great. I ate a ton, but the heat was a bit much.\n---\nate a ton\na bit much"
+   },
+   {
+    "cid": "c1a68b38",
+    "text": "It was great, thanks. I ate my way through the whole trip. The only downside was the heat, which was brutal.\n---\nate my way through\nThe only downside was"
+   }
+  ],
+  "note": "很好，吃了很多，就是太热了",
+  "scene": "small talk from a colleague"
+ },
+ {
+  "item": "sr24/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Honestly I felt a bit left out when you guys went without telling me.",
+  "candidates": [
+   {
+    "cid": "e89e9b36",
+    "text": "I'm sorry we left you out—that wasn't intentional. We'll make sure to loop you in next time.\n---\nloop you in"
+   },
+   {
+    "cid": "61f2daa1",
+    "text": "Ah man, I'm really sorry, we def didn't mean to leave you out. That's totally on us, and you're 100% coming next time.\n---\ndidn't mean to leave you out\nThat's totally on us"
+   },
+   {
+    "cid": "aea72dfa",
+    "text": "Ah man, I'm really sorry, that wasn't on purpose at all. I should've looped you in, and next time I'll make sure you're invited.\n\n---\nlooped you in\nwasn't on purpose"
+   }
+  ],
+  "note": "道歉，不是故意的，下次一定叫上",
+  "scene": "text from a friend who is upset with you"
+ },
+ {
+  "item": "sr24/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Honestly I felt a bit left out when you guys went without telling me.",
+  "candidates": [
+   {
+    "cid": "a5778d25",
+    "text": "I'm really sorry, that wasn't on purpose at all. I should've thought to loop you in, and next time I'll make sure you're invited.\n\n---\nloop you in\nwasn't on purpose"
+   },
+   {
+    "cid": "492ad2c4",
+    "text": "I'm really sorry, that's on us. Leaving you out wasn't intentional, but I completely get why it felt that way. Next time, you're the first person I'm texting.\n---\nthat's on us\nI get why it felt that way"
+   },
+   {
+    "cid": "599637e7",
+    "text": "I'm sorry we left you out. It wasn't intentional, and we'll make sure to include you next time.\n---\nleft you out\nmake sure to"
+   }
+  ],
+  "note": "道歉，不是故意的，下次一定叫上",
+  "scene": "text from a friend who is upset with you"
+ }
+]

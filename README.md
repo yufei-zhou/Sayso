@@ -10,7 +10,7 @@ dry) and **Chill** (relaxed, like texting a friend) — and highlights the 1–2
   ("say yes but I'm late", "委婉拒绝").
 - **中 → En**: write it in Chinese, get what a native would actually say.
 
-It uses the OpenAI API with your own key, stored in the Keychain.
+It uses the OpenAI API or the Claude API with your own key, stored in the Keychain. The key decides which: a key starting with `sk-ant-` uses Claude, any other uses OpenAI, and the model setting lists that company's models.
 
 ## 安装 / 更新
 
@@ -23,7 +23,7 @@ curl -fsSL https://raw.githubusercontent.com/yufei-zhou/Sayso/main/install.sh | 
 第一次打开时：
 
 1. 按提示在「系统设置 → 隐私与安全性」里允许 Sayso 使用 **辅助功能**（读取你选中的文字）和 **输入监控**（识别双击 ⌘ 的快捷键）。
-2. 设置窗口会自动打开，填入你自己的 OpenAI API Key（只保存在本机钥匙串里）。
+2. 设置窗口会自动打开，填入你自己的 OpenAI 或 Claude API Key（只保存在本机钥匙串里）。`sk-ant-` 开头的 key 用 Claude，其他用 OpenAI，模型选项跟着变。
 
 以后更新时，这些权限和 Key 都会保留。
 
