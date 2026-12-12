@@ -53,6 +53,10 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     @Published private(set) var issues: [GrammarIssue] = []
     @Published var grammarRaw = ""
     @Published var grammarStreaming = false
+    /// When the fixes row last opened; the panel animates the growth that follows instead of jumping.
+    private(set) var fixesOpenedAt: Date?
+    /// Set while a rerun of the same sentence still shows the previous fixes.
+    private var keepingFixes = false
     @Published var notice: String?
     /// The notice is about the API key, so it offers a way to Settings.
     @Published var noticeOpensSettings = false
@@ -254,7 +258,10 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         notice = nil
         noticeOpensSettings = false
         keyProblem = false
-        issues = []
+        // Running the same sentence again keeps its fixes showing until the new check says otherwise, so the row
+        // doesn't close and slide open again.
+        keepingFixes = mode == .polish && input == resultsFor && !issues.isEmpty
+        if !keepingFixes { issues = [] }
         grammarRaw = ""
         resultsFor = input
         resultsNote = note
@@ -425,6 +432,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         tasks = []
         for voice in Voice.allCases where outputs[voice]?.streaming == true { outputs[voice]?.streaming = false }
         grammarStreaming = false
+        keepingFixes = false
     }
 
     private func appendGrammar(_ delta: String) {
@@ -442,8 +450,19 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
                   !issue.wrong.isEmpty, issue.wrong != issue.fix, resultsFor.contains(issue.wrong) else { return nil }
             return issue
         }
+        if keepingFixes {
+            guard final || !parsed.isEmpty else { return }
+            keepingFixes = false
+        }
         if parsed != issues {
-            issues = parsed
+            if issues.isEmpty, !parsed.isEmpty, marksAreCurrent {
+                // The fixes row opens now (it isn't held open while checking): slide it in, and let the panel grow
+                // with it instead of jumping.
+                fixesOpenedAt = Date()
+                withAnimation(.easeOut(duration: 0.2)) { issues = parsed }
+            } else {
+                issues = parsed
+            }
             applyMarks()
         }
     }

@@ -8,7 +8,7 @@ Everything here runs in the background (`open -g`), never touches the clipboard,
    (restore with `defaults delete local.nano.Sayso; defaults import local.nano.Sayso backup.plist`).
 2. `python3 Scripts/test/mock_api.py &` — a local stand-in for the OpenAI Responses API and the Claude Messages API on port 8765.
    Put a tag in the text to pick a scenario: `#401 #429 #500 #empty #failed #halffail #drop #slow #lag #long`;
-   Claude only: `#529 #refuse #maxtok`. Claude requests are logged with their model, thinking and effort settings.
+   `#glag` holds the grammar check for 2.5 s; Claude only: `#529 #refuse #maxtok`. Claude requests are logged with their model, thinking and effort settings.
    "I goes" in Polish mode returns one grammar issue.
 3. `Scripts/test/launch.sh` — runs the installed app with `SAYSO_DEBUG_HOOKS=1` (and `SAYSO_TEST_PASTEBOARD` if set), the mock API and a fake key.
    The fake key decides the provider like a real one: `Scripts/test/launch.sh sk-ant-test-0000000000000000000000` tests Claude.

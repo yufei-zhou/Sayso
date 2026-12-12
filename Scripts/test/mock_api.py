@@ -57,6 +57,7 @@ class H(BaseHTTPRequestHandler):
             SEEN[(body["instructions"].strip()[:4000], text)] = seen + 1
             if seen == 0: time.sleep(7)
         if "#lag" in text and not grammar: time.sleep(1.5)
+        if grammar and "#glag" in text: time.sleep(2.5)
         if grammar:
             lines = ""
             if "I goes" in text: lines += json.dumps({"wrong": "I goes", "fix": "I go", "why": "First person takes the base verb."}) + "\n"

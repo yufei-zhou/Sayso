@@ -168,12 +168,15 @@ private struct InputSection: View {
                     .padding(.top, 10)
                     .padding(.horizontal, 5)
             }
-            if model.mode == .polish, !model.issues.isEmpty || (model.isRunning && model.marksAreCurrent) {
+            // Only when there is something to fix: no row is held open while the check runs, so a sentence without
+            // mistakes never shows a gap. The first fix slides the row open (SayModel animates that change).
+            if model.mode == .polish, !model.issues.isEmpty {
                 fixes
                     .opacity(model.marksAreCurrent ? 1 : 0.38)
                     .frame(maxWidth: .infinity, minHeight: 18, alignment: .topLeading)
                     .padding(.top, 8)
                     .padding(.horizontal, 5)
+                    .transition(.opacity)
             }
         }
         .padding(.horizontal, 15)

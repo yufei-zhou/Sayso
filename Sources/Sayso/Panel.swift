@@ -115,6 +115,7 @@ final class PanelController: NSObject, NSWindowDelegate {
 
     /// Keeps the top edge fixed and makes the window as tall as its content. Once answer text is streaming in it only
     /// grows, so nothing jumps under the reader; before the first text arrives, and once the answers finish, it may shrink.
+    /// The grammar fixes row appears only when there is a fix, so a sentence without mistakes never shows an empty row.
     private var lastContentHeight: CGFloat = 0
     private func fit(contentHeight: CGFloat, allowShrink: Bool) {
         lastContentHeight = contentHeight
@@ -124,8 +125,10 @@ final class PanelController: NSObject, NSWindowDelegate {
         var frame = panel.frame
         let shrinkOK = allowShrink && (!model.isRunning || model.awaitingText)
         guard abs(height - frame.height) >= 1, shrinkOK || height > frame.height else { return }
-        // Growing follows the text line by line; shrinking is a short animation, so it never reads as a jump.
-        let animate = height < frame.height
+        // Growing follows the text line by line; shrinking, and the grammar fixes row sliding open, are a short
+        // animation, so they never read as a jump.
+        let sliding = model.fixesOpenedAt.map { Date().timeIntervalSince($0) < 0.3 } ?? false
+        let animate = height < frame.height || sliding
         frame.origin.y += frame.height - height
         frame.size.height = height
         frame.origin.y = max(frame.origin.y, visible.minY + 8)
