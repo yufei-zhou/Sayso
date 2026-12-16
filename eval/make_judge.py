@@ -7,8 +7,10 @@ Judges write eval/results/scores-<same suffix>.json; aggregate.py combines them.
 import json, os, random, sys, uuid
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = os.path.join(ROOT, "eval", "results")
-meta = {it["id"]: it for fn in ("dataset.json", "holdout.json", "scenarios.json")
+LANG = os.environ.get("SAYSO_EVAL_LANG", "en")
+R = os.path.join(ROOT, "eval", "results", *([LANG] if LANG != "en" else []))
+SETS = ("dataset.json", "holdout.json", "scenarios.json") if LANG == "en" else (f"{LANG}/items.json",)
+meta = {it["id"]: it for fn in SETS
         for items in json.load(open(os.path.join(ROOT, "eval", fn))).values() for it in items}
 notes = {i: it.get("note", "") for i, it in meta.items()}
 
@@ -28,7 +30,7 @@ for tag in sys.argv[1:]:
         if meta.get(rec["id"], {}).get("scene"):
             entry["scene"] = meta[rec["id"]]["scene"]
         cid = uuid.uuid4().hex[:8]
-        key[cid] = {"cfg": cfg, "id": rec["id"], "style": rec["style"]}
+        key[cid] = {"cfg": cfg, "id": rec["id"], "style": rec["style"], "mode": rec["mode"]}
         entry["candidates"].append({"cid": cid, "text": rec["text"]})
 
 groups = {}

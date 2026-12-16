@@ -35,8 +35,9 @@ struct PanelView: View {
 
     private var content: some View {
             VStack(spacing: 0) {
-                ModeSwitch(selection: model.mode) { model.pick($0) }
+                ModeSwitch(selection: model.mode, language: model.language) { model.pick($0) }
                     .frame(maxWidth: .infinity)
+                    .overlay(alignment: .leading) { LanguageButton(model: model).padding(.leading, 12.5) }
                     .overlay(alignment: .trailing) { HeaderButtons(model: model).padding(.trailing, 12) }
                     .padding(.top, 14)
                     .padding(.bottom, 6)
@@ -102,6 +103,28 @@ private struct HeaderButtons: View {
     }
 }
 
+/// EN / FR: which language Sayso answers in. A quiet label that matches the icons on the other side.
+private struct LanguageButton: View {
+    @ObservedObject var model: SayModel
+    @State private var hover = false
+
+    var body: some View {
+        Button { withAnimation(.snappy(duration: 0.22)) { model.toggleLanguage() } } label: {
+            Text(model.language.label)
+                .font(.system(size: 10.5, weight: .semibold))
+                .tracking(0.6)
+                .contentTransition(.opacity)
+                .frame(width: 28, height: 24)
+                .foregroundStyle(hover ? Color.ink : Color.inkSecondary)
+                .background(RoundedRectangle(cornerRadius: 6).fill(hover ? Color.well : .clear))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .help(model.language == .en ? "Switch to French (⌘L)" : "Switch to English (⌘L)")
+        .onHover { hover = $0 }
+    }
+}
+
 private struct IconButton: View {
     let symbol: String
     var active = false
@@ -127,6 +150,7 @@ private struct IconButton: View {
 /// Polish / Reply / 中 → En, like the Chat / Code switch in the Claude app.
 private struct ModeSwitch: View {
     let selection: Mode
+    let language: Language
     let pick: (Mode) -> Void
     @Namespace private var pill
 
@@ -134,7 +158,8 @@ private struct ModeSwitch: View {
         HStack(spacing: 2) {
             ForEach(Mode.allCases, id: \.self) { mode in
                 let on = mode == selection
-                Text(mode.title)
+                Text(mode.title(language))
+                    .contentTransition(.opacity)
                     .font(.system(size: 12, weight: on ? .medium : .regular))
                     .foregroundStyle(on ? Color.ink : Color.inkSecondary)
                     .padding(.horizontal, 14)
@@ -161,7 +186,7 @@ private struct InputSection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            InputTextView(model: model, placeholder: model.mode.placeholder)
+            InputTextView(model: model, placeholder: model.mode.placeholder(model.language))
                 .frame(height: model.inputHeight)
             if model.mode == .reply {
                 NoteField(model: model)

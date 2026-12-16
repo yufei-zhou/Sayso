@@ -1,0 +1,614 @@
+[
+ {
+  "item": "fc01/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我今天状态不太好，脑子转不动。",
+  "candidates": [
+   {
+    "cid": "a4e7aa6f",
+    "text": "Je suis pas au top aujourd'hui, j'arrive pas à réfléchir.\n---\npas au top\nj'arrive pas à réfléchir"
+   },
+   {
+    "cid": "1a4caf36",
+    "text": "Je suis pas au top aujourd'hui, j'arrive pas à réfléchir.\n---\npas au top\nj'arrive pas à réfléchir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc01/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我今天状态不太好，脑子转不动。",
+  "candidates": [
+   {
+    "cid": "42050332",
+    "text": "Je suis pas en forme aujourd’hui, j’ai le cerveau au ralenti.\n---\npas en forme\nle cerveau au ralenti"
+   },
+   {
+    "cid": "e6abbc18",
+    "text": "Je suis pas en forme aujourd’hui, j’arrive pas à réfléchir.\n---\npas en forme\nj’arrive pas à réfléchir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc02/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "别提了，今天倒霉透了。",
+  "candidates": [
+   {
+    "cid": "bcf6fe80",
+    "text": "M'en parle pas, j'ai vraiment pas eu de bol aujourd'hui.\n---\nM'en parle pas\npas eu de bol"
+   },
+   {
+    "cid": "e5c6f220",
+    "text": "M'en parle pas, aujourd'hui, j'ai vraiment pas de chance.\n---\nM'en parle pas\nj'ai vraiment pas de chance"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc02/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "别提了，今天倒霉透了。",
+  "candidates": [
+   {
+    "cid": "20af271f",
+    "text": "M'en parle pas, aujourd'hui, tout va de travers.\n---\nM'en parle pas\ntout va de travers"
+   },
+   {
+    "cid": "2492cbaf",
+    "text": "M’en parle pas, aujourd’hui, j’ai vraiment pas de chance.\n---\nM’en parle pas\nj’ai vraiment pas de chance"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc03/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我有点纠结，不知道该选哪个。",
+  "candidates": [
+   {
+    "cid": "e7278a97",
+    "text": "J'hésite un peu, je sais pas lequel choisir.\n---\nJ'hésite un peu\nje sais pas lequel choisir"
+   },
+   {
+    "cid": "810d9a36",
+    "text": "J'hésite un peu, je sais pas lequel choisir.\n---\nJ'hésite un peu\nje sais pas lequel choisir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc03/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我有点纠结，不知道该选哪个。",
+  "candidates": [
+   {
+    "cid": "20a92807",
+    "text": "J'hésite un peu, je sais pas lequel choisir.\n---\nje sais pas lequel choisir"
+   },
+   {
+    "cid": "1f15963b",
+    "text": "J'hésite un peu, je sais pas lequel choisir.\n---\nJ'hésite un peu\nje sais pas lequel choisir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc04/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这家店真的绝了，下次一定还来。",
+  "candidates": [
+   {
+    "cid": "3355f6a6",
+    "text": "Franchement, cette boutique est trop bien, je reviendrai, c'est sûr !\n---\nest trop bien\nc'est sûr"
+   },
+   {
+    "cid": "96d12f81",
+    "text": "Cette boutique est trop bien, je reviendrai, c'est sûr !\n---\nc'est sûr"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc04/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这家店真的绝了，下次一定还来。",
+  "candidates": [
+   {
+    "cid": "6c224f70",
+    "text": "Franchement, cet endroit est génial. Je reviendrai, c'est sûr.\n---\nc'est sûr"
+   },
+   {
+    "cid": "44c137ec",
+    "text": "Cette boutique est vraiment géniale, je reviendrai, c'est sûr !\n---\nc'est sûr"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc05/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个我今天下班前搞定，你放心。",
+  "candidates": [
+   {
+    "cid": "190c9c23",
+    "text": "Je m'en occupe avant de finir le boulot aujourd'hui, t'inquiète.\n---\nJe m'en occupe\nfinir le boulot"
+   },
+   {
+    "cid": "8a48cd1a",
+    "text": "Je m'en occupe avant de finir ma journée, t'inquiète.\n---\nJe m'en occupe\nt'inquiète"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fc05/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个我今天下班前搞定，你放心。",
+  "candidates": [
+   {
+    "cid": "d000ed0d",
+    "text": "Je m’en occupe et ce sera fait avant la fin de ma journée, t’inquiète pas.\n---\nJe m’en occupe\nt’inquiète pas"
+   },
+   {
+    "cid": "715c1f1a",
+    "text": "Je m'en occupe avant de finir ma journée, t'inquiète pas.\n---\nJe m'en occupe\nt'inquiète pas"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fc06/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "老师您好，我想请问一下下周三的课能不能请假，我那天要去医院复查。",
+  "candidates": [
+   {
+    "cid": "5f2dc323",
+    "text": "Bonjour,\n\nJe voulais savoir s’il serait possible de m’absenter du cours de mercredi prochain. J’ai un rendez-vous de suivi à l’hôpital ce jour-là.\n\nMerci beaucoup pour votre compréhension.\n---\nm’absenter du cours\nun rendez-vous de suivi"
+   },
+   {
+    "cid": "ba33f975",
+    "text": "Bonjour,\n\nJe voulais savoir si je pouvais m’absenter du cours mercredi prochain. J’ai un rendez-vous de contrôle à l’hôpital ce jour-là.\n\nMerci beaucoup pour votre compréhension.\nBien cordialement,\n---\nJe voulais savoir si\nm’absenter du cours"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fc06/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "老师您好，我想请问一下下周三的课能不能请假，我那天要去医院复查。",
+  "candidates": [
+   {
+    "cid": "99db140e",
+    "text": "Bonjour,\n\nSerait-il possible de m’absenter du cours de mercredi prochain ? J’ai un rendez-vous de suivi à l’hôpital ce jour-là.\n\nMerci d’avance,\n---\nm’absenter du cours\nun rendez-vous de suivi"
+   },
+   {
+    "cid": "f7d2cbf9",
+    "text": "Bonjour,\n\nEst-ce que je pourrais m’absenter du cours de mercredi prochain ? J’ai un rendez-vous de contrôle à l’hôpital ce jour-là.\n\nMerci d’avance,\n---\nm’absenter du cours\nun rendez-vous de contrôle"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fc07/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "您好，我房间的暖气坏了，能不能麻烦您找人来修一下？",
+  "candidates": [
+   {
+    "cid": "68176dbf",
+    "text": "Bonjour,\nLe chauffage de ma chambre ne fonctionne plus. Pourriez-vous faire venir quelqu’un pour le réparer ?\nMerci beaucoup pour votre aide.\n---\nne fonctionne plus\nfaire venir quelqu’un"
+   },
+   {
+    "cid": "0a97bfd4",
+    "text": "Bonjour,\nLe chauffage de ma chambre ne marche plus. Est-ce que vous pouvez faire venir quelqu’un pour le réparer ?\nMerci beaucoup pour votre aide.\n---\nne marche plus\nfaire venir quelqu’un"
+   }
+  ],
+  "scene": "message to the landlord"
+ },
+ {
+  "item": "fc07/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "您好，我房间的暖气坏了，能不能麻烦您找人来修一下？",
+  "candidates": [
+   {
+    "cid": "5ba72ce8",
+    "text": "Bonjour,\n\nLe chauffage de ma chambre ne fonctionne plus. Pourriez-vous faire venir quelqu’un pour le réparer ?\n\nMerci d’avance,\n---\nne fonctionne plus\nfaire venir quelqu’un"
+   },
+   {
+    "cid": "7485183f",
+    "text": "Bonjour, le chauffage de ma chambre ne fonctionne plus. Est-ce que vous pouvez envoyer quelqu’un pour le réparer ?\n---\nne fonctionne plus\nenvoyer quelqu’un"
+   }
+  ],
+  "scene": "message to the landlord"
+ },
+ {
+  "item": "fc08/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "最近太卷了，我想躺平。",
+  "candidates": [
+   {
+    "cid": "99b06519",
+    "text": "En ce moment, tout le monde se tue au boulot. Moi, j'ai juste envie de plus rien faire.\n---\nse tue au boulot\nplus rien faire"
+   },
+   {
+    "cid": "2aa09362",
+    "text": "En ce moment, tout le monde se tue au boulot, moi j’ai juste envie de lever le pied.\n---\nse tue au boulot\nlever le pied"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc08/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "最近太卷了，我想躺平。",
+  "candidates": [
+   {
+    "cid": "05e0ceeb",
+    "text": "En ce moment, tout le monde se tue au boulot. Moi, j’ai envie de lever le pied.\n---\nse tue au boulot\nlever le pied"
+   },
+   {
+    "cid": "df4269c7",
+    "text": "En ce moment, tout le monde se tue au boulot. Moi, j'ai juste envie de lever le pied.\n---\nse tue au boulot\nlever le pied"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc09/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "笑死，他居然真的去了。",
+  "candidates": [
+   {
+    "cid": "01aba67b",
+    "text": "Mdr, il y est vraiment allé !\n---\nil y est vraiment allé"
+   },
+   {
+    "cid": "99d55816",
+    "text": "Mdr, il y est vraiment allé !\n---\nil y est vraiment allé"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc09/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "笑死，他居然真的去了。",
+  "candidates": [
+   {
+    "cid": "c932a45c",
+    "text": "Mort de rire, il y est vraiment allé !\n---\nMort de rire"
+   },
+   {
+    "cid": "eb4ae250",
+    "text": "Ça me fait trop rire, il y est vraiment allé !\n---\nÇa me fait trop rire"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc10/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我不太在乎这些，比较佛系。",
+  "candidates": [
+   {
+    "cid": "3fd93523",
+    "text": "Tout ça, ça m'est un peu égal. Je me prends pas la tête.\n---\nça m'est un peu égal\nJe me prends pas la tête"
+   },
+   {
+    "cid": "c61a2910",
+    "text": "Tout ça, ça m'importe pas trop. Je me prends pas la tête.\n---\nJe me prends pas la tête"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc10/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我不太在乎这些，比较佛系。",
+  "candidates": [
+   {
+    "cid": "844306db",
+    "text": "Tout ça, ça m'importe pas trop. Je me prends pas la tête.\n---\nça m'importe pas trop\nJe me prends pas la tête"
+   },
+   {
+    "cid": "d6567db7",
+    "text": "Tout ça, ça m'importe pas tellement. Je me prends pas la tête.\n---\nça m'importe pas tellement\nJe me prends pas la tête"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc11/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "不好意思，刚才在开会，没看到消息。",
+  "candidates": [
+   {
+    "cid": "5b9175b5",
+    "text": "Pardon, j’étais en réunion, j’ai pas vu ton message.\n---\nj’étais en réunion\nj’ai pas vu ton message"
+   },
+   {
+    "cid": "47ea70d2",
+    "text": "Pardon, j'étais en réunion, j'avais pas vu ton message.\n---\nj'étais en réunion\nj'avais pas vu ton message"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fc11/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "不好意思，刚才在开会，没看到消息。",
+  "candidates": [
+   {
+    "cid": "146812b9",
+    "text": "Pardon, j’étais en réunion, je viens de voir ton message.\n---\nj’étais en réunion\nje viens de voir"
+   },
+   {
+    "cid": "2b3e8bbb",
+    "text": "Pardon, j’étais en réunion, j’ai pas vu ton message.\n---\nj’étais en réunion"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fc12/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "你先忙，不急。",
+  "candidates": [
+   {
+    "cid": "ccc48c61",
+    "text": "T'inquiète, finis ce que t'as à faire, ça presse pas.\n---\nça presse pas"
+   },
+   {
+    "cid": "db6e488b",
+    "text": "Je te laisse, prends ton temps.\n---\nJe te laisse\nprends ton temps"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc12/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "你先忙，不急。",
+  "candidates": [
+   {
+    "cid": "fd977b69",
+    "text": "Je te laisse, prends ton temps.\n---\nJe te laisse\nprends ton temps"
+   },
+   {
+    "cid": "6da37659",
+    "text": "Je te laisse, prends ton temps.\n---\nJe te laisse\nprends ton temps"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc13/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "I'm so done with this week, can't wait for the weekend.",
+  "candidates": [
+   {
+    "cid": "39bb15d5",
+    "text": "J'en ai trop marre de cette semaine, vivement le week-end !\n---\nJ'en ai trop marre\nvivement le week-end"
+   },
+   {
+    "cid": "03a64b70",
+    "text": "J'en ai marre de cette semaine, vivement le week-end !\n---\nJ'en ai marre\nvivement le week-end"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc13/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "I'm so done with this week, can't wait for the weekend.",
+  "candidates": [
+   {
+    "cid": "e6d3fb29",
+    "text": "J’en ai vraiment marre de cette semaine, vivement le week-end !\n---\nJ’en ai vraiment marre\nvivement le week-end"
+   },
+   {
+    "cid": "c1a70c11",
+    "text": "J'en ai marre de cette semaine, vivement le week-end !\n---\nJ'en ai marre\nvivement le week-end"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc14/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "您好，我上周订的包裹到现在还没收到，能帮我查一下吗？",
+  "candidates": [
+   {
+    "cid": "aafcf0f6",
+    "text": "Bonjour,\n\nJe n’ai toujours pas reçu le colis que j’ai commandé la semaine dernière. Est-ce que vous pouvez vérifier où il en est ?\n\nMerci d’avance.\n---\nJe n’ai toujours pas reçu\noù il en est"
+   },
+   {
+    "cid": "e4b7fb92",
+    "text": "Bonjour,\nJe n’ai toujours pas reçu le colis que j’ai commandé la semaine dernière. Pourriez-vous vérifier où il en est ?\nMerci d’avance.\n---\nJe n’ai toujours pas reçu\noù il en est"
+   }
+  ],
+  "scene": "email to customer service"
+ },
+ {
+  "item": "fc14/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "您好，我上周订的包裹到现在还没收到，能帮我查一下吗？",
+  "candidates": [
+   {
+    "cid": "16679c26",
+    "text": "Bonjour,\n\nJe n’ai toujours pas reçu le colis que j’ai commandé la semaine dernière. Est-ce que vous pouvez vérifier où il en est ?\n\nMerci d’avance,\n---\nJe n’ai toujours pas reçu\noù il en est"
+   },
+   {
+    "cid": "5d4f4cbf",
+    "text": "Bonjour,\n\nJe n’ai toujours pas reçu le colis que j’ai commandé la semaine dernière. Pourriez-vous vérifier où il en est ?\n\nMerci d’avance,\n---\nJe n’ai toujours pas reçu\noù il en est"
+   }
+  ],
+  "scene": "email to customer service"
+ },
+ {
+  "item": "fc15/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "社死了，在地铁上叫错人名字了。",
+  "candidates": [
+   {
+    "cid": "9b6c4ea7",
+    "text": "La honte de ma vie, j'ai appelé quelqu'un par le mauvais prénom dans le métro.\n---\nLa honte de ma vie\npar le mauvais prénom"
+   },
+   {
+    "cid": "0166e8fd",
+    "text": "La honte, j’ai appelé quelqu’un par le mauvais prénom dans le métro.\n---\nLa honte\npar le mauvais prénom"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc15/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "社死了，在地铁上叫错人名字了。",
+  "candidates": [
+   {
+    "cid": "8976aa25",
+    "text": "La honte, j’ai appelé quelqu’un par le mauvais prénom dans le métro.\n---\nLa honte\nappeler quelqu’un par le mauvais prénom"
+   },
+   {
+    "cid": "afb8c802",
+    "text": "La honte, j'ai appelé quelqu'un par le mauvais prénom dans le métro.\n---\nLa honte\npar le mauvais prénom"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc16/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "不好意思，请问去火车站怎么走？",
+  "candidates": [
+   {
+    "cid": "7ba8896b",
+    "text": "Excusez-moi, pour aller à la gare, s'il vous plaît ?\n---\npour aller à la gare"
+   },
+   {
+    "cid": "e947b66b",
+    "text": "Excusez-moi, pour aller à la gare, s'il vous plaît ?\n---\npour aller à la gare\nExcusez-moi"
+   }
+  ],
+  "scene": "asking a stranger in the street"
+ },
+ {
+  "item": "fc16/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "不好意思，请问去火车站怎么走？",
+  "candidates": [
+   {
+    "cid": "24865d1a",
+    "text": "Excusez-moi, pour aller à la gare, s'il vous plaît ?\n---\npour aller à la gare"
+   },
+   {
+    "cid": "d6df2d77",
+    "text": "Excusez-moi, pour aller à la gare, s'il vous plaît ?\n---\npour aller à la gare"
+   }
+  ],
+  "scene": "asking a stranger in the street"
+ },
+ {
+  "item": "fc17/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个价格有点离谱吧。",
+  "candidates": [
+   {
+    "cid": "0b48e0a8",
+    "text": "C'est un peu abusé comme prix, non ?\n---\nC'est un peu abusé"
+   },
+   {
+    "cid": "84fd87e1",
+    "text": "C'est un peu abusé comme prix, non ?\n---\nC'est un peu abusé"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc17/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个价格有点离谱吧。",
+  "candidates": [
+   {
+    "cid": "f7cb21f6",
+    "text": "C'est un peu abusé comme prix, non ?\n---\nun peu abusé\n"
+   },
+   {
+    "cid": "b68df177",
+    "text": "C'est un peu abusé, ce prix, non ?\n---\nC'est un peu abusé"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fc18/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个方案我觉得还有点问题，我们能不能再讨论一下？",
+  "candidates": [
+   {
+    "cid": "0b2ebe8c",
+    "text": "Je trouve qu’il y a encore quelques points à revoir dans cette proposition. On pourrait en rediscuter ?\n---\nquelques points à revoir\nOn pourrait en rediscuter"
+   },
+   {
+    "cid": "b49772c2",
+    "text": "Je pense qu’il y a encore quelques points à revoir dans cette proposition. Est-ce qu’on peut en rediscuter ?\n---\nquelques points à revoir\non peut en rediscuter"
+   }
+  ],
+  "scene": "work chat with your manager"
+ },
+ {
+  "item": "fc18/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个方案我觉得还有点问题，我们能不能再讨论一下？",
+  "candidates": [
+   {
+    "cid": "c63c2eb1",
+    "text": "Je trouve qu'il y a encore quelques points à revoir dans cette proposition. Est-ce qu'on pourrait en rediscuter ?\n---\nquelques points à revoir\nen rediscuter"
+   },
+   {
+    "cid": "571a7d93",
+    "text": "Je pense qu'il y a encore quelques points à revoir dans cette proposition. Est-ce qu'on peut en rediscuter ?\n---\nquelques points à revoir\nen rediscuter"
+   }
+  ],
+  "scene": "work chat with your manager"
+ }
+]

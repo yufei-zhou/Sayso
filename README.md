@@ -10,6 +10,10 @@ dry) and **Chill** (relaxed, like texting a friend) — and highlights the 1–2
   ("say yes but I'm late", "委婉拒绝").
 - **中 → En**: write it in Chinese, get what a native would actually say.
 
+**EN / FR** (top left, ⌘L) switches the whole app to French: the same three modes, voices, highlights and grammar
+check, with prompts written for everyday French from France (tu or vous, French email conventions). 中 → Fr also takes
+English.
+
 It uses the OpenAI API or the Claude API with your own key, stored in the Keychain. The key decides which: a key starting with `sk-ant-` uses Claude, any other uses OpenAI, and the model setting lists that company's models.
 
 ## 安装 / 更新
@@ -32,7 +36,7 @@ curl -fsSL https://raw.githubusercontent.com/yufei-zhou/Sayso/main/install.sh | 
 - 选中一段文字，快速连点两下 ⌘（只点 ⌘，不按别的键）。英文输入框里的文字进 Polish，别人的消息进 Reply，中文进 中→En。
 - 不选文字直接双击 ⌘：打开面板自己输入，↩ 生成，⇧↩ 换行。
 - 鼠标移到某个回答上：复制，或"替换原文"直接写回你选中的那段。
-- ⌘1 / ⌘2 / ⌘3 切换模式，⌘N 清空，⌘Y 历史记录，⌘, 设置，Esc 关闭。
+- ⌘1 / ⌘2 / ⌘3 切换模式，⌘L 或左上角的 EN / FR 切换英语和法语，⌘N 清空，⌘Y 历史记录，⌘, 设置，Esc 关闭。
 - 快捷键可以在设置里重新录制：单个组合（⌥Space）、连按两下的组合（⌃X X）、或单独双击某个修饰键（⌘、⌥、⌃、⇧）。旁边的 ↺ 恢复成双击 ⌘。
 - 退出：在设置或历史窗口里按 ⌘Q。
 

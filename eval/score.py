@@ -7,7 +7,8 @@ import json, os, statistics, sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-gold = {it["id"]: it for fn in ("dataset.json", "holdout.json") for it in json.load(open(os.path.join(ROOT, "eval", fn)))["polish"]}
+SETS = ("dataset.json", "holdout.json") if os.environ.get("SAYSO_EVAL_LANG", "en") == "en" else ("fr/items.json", "fr/holdout.json")
+gold = {it["id"]: it for fn in SETS for it in json.load(open(os.path.join(ROOT, "eval", fn)))["polish"]}
 
 
 def pct(xs, p):

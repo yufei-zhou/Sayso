@@ -1,0 +1,123 @@
+{
+ "polish": [
+  {
+   "id": "fh01",
+   "scene": "texting a friend",
+   "text": "Je n'ai pas encore reçu une réponse de la banque.",
+   "errors": [
+    [
+     "reçu une réponse",
+     "reçu de réponse"
+    ]
+   ]
+  },
+  {
+   "id": "fh02",
+   "scene": "texting a friend",
+   "text": "Tu as des nouvelles ? Je n'ai pas vu des messages de toi.",
+   "errors": [
+    [
+     "vu des messages",
+     "vu de messages"
+    ]
+   ]
+  },
+  {
+   "id": "fh03",
+   "scene": "texting a friend",
+   "text": "J'ai parlé à lui hier, il est d'accord.",
+   "errors": [
+    [
+     "parlé à lui",
+     "lui ai parlé"
+    ]
+   ]
+  },
+  {
+   "id": "fh04",
+   "scene": "texting a friend",
+   "text": "Je me demande qu'est-ce qu'il veut dire.",
+   "errors": [
+    [
+     "qu'est-ce qu'il",
+     "ce qu'il"
+    ]
+   ]
+  },
+  {
+   "id": "fh05",
+   "scene": "texting a friend",
+   "text": "Tu peux m'expliquer encore ? Je n'ai pas compris.",
+   "errors": [
+    [
+     "m'expliquer encore",
+     "me réexpliquer"
+    ]
+   ]
+  },
+  {
+   "id": "fh06",
+   "scene": "texting a friend",
+   "text": "Je suis arrivé en retard parce que le bus était en retard, mais ce n'était pas ma faute.",
+   "errors": []
+  },
+  {
+   "id": "fh07",
+   "scene": "texting a friend",
+   "text": "On n'a pas de lait, tu peux en acheter en rentrant ?",
+   "errors": []
+  },
+  {
+   "id": "fh08",
+   "scene": "texting a friend",
+   "text": "Je ne lui ai pas encore répondu, je le ferai ce soir.",
+   "errors": []
+  },
+  {
+   "id": "fh09",
+   "scene": "texting a friend",
+   "text": "Elle m'a dit qu'elle ne viendrait pas demain.",
+   "errors": []
+  },
+  {
+   "id": "fh10",
+   "scene": "texting a friend",
+   "text": "Ils sont partis tôt parce qu'il pleuvait.",
+   "errors": []
+  },
+  {
+   "id": "fh11",
+   "scene": "texting a friend",
+   "text": "Je ne sais pas si elle a reçu mon message.",
+   "errors": []
+  },
+  {
+   "id": "fh12",
+   "scene": "texting a friend",
+   "text": "Il faut que tu viens avec nous samedi !",
+   "errors": [
+    [
+     "tu viens",
+     "tu viennes"
+    ]
+   ]
+  },
+  {
+   "id": "fh13",
+   "scene": "texting a friend",
+   "text": "Nous avons visité la ville et nous sommes rentrés très fatigué.",
+   "errors": [
+    [
+     "rentrés très fatigué",
+     "rentrés très fatigués"
+    ]
+   ]
+  },
+  {
+   "id": "fh14",
+   "scene": "texting a friend",
+   "text": "Je suis d'accord avec toi, mais je pense qu'on devrait attendre un peu avant de décider.",
+   "errors": []
+  }
+ ]
+}

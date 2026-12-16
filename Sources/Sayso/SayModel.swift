@@ -40,6 +40,9 @@ struct GrammarIssue: Codable, Equatable, Hashable {
 @MainActor
 final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     @Published var mode: Mode = .polish
+    /// The language being learned; remembered across launches.
+    @Published private(set) var language: Language =
+        Language(rawValue: UserDefaults.standard.string(forKey: "language") ?? "") ?? .en
     @Published var input = ""
     /// Reply mode only: what the user wants to say back (Chinese or English, optional).
     @Published var note = "" {
@@ -95,7 +98,8 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         let input: String
         let note: String
     }
-    private var answers: [Mode: Answer] = [:]
+    private struct AnswerKey: Hashable { let language: Language; let mode: Mode }
+    private var answers: [AnswerKey: Answer] = [:]
     private var tasks: [Task<Void, Never>] = []
     /// Bumped by every run and cancel, so a stream that was cancelled can't write into the next run's results.
     private var generation = 0
@@ -202,9 +206,26 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         keepAnswer()
         mode = newMode
         modeChosenByUser = true
+        switched()
+    }
+
+    /// Switches between English and French. The text stays; the other language answers it (from memory if it
+    /// already has).
+    func pick(_ newLanguage: Language) {
+        guard newLanguage != language else { return }
+        keepAnswer()
+        language = newLanguage
+        UserDefaults.standard.set(newLanguage.rawValue, forKey: "language")
+        switched()
+    }
+
+    func toggleLanguage() { pick(language == .en ? Language.fr : .en) }
+
+    /// After the mode or language changed: show what it already said about this text, or ask again.
+    private func switched() {
         scheduleSave()
-        if let answer = answers[newMode], answer.input == input,
-           newMode != .reply || answer.note == note.trimmingCharacters(in: .whitespacesAndNewlines) {
+        if let answer = answers[AnswerKey(language: language, mode: mode)], answer.input == input,
+           mode != .reply || answer.note == note.trimmingCharacters(in: .whitespacesAndNewlines) {
             cancel()
             outputs = answer.outputs
             issues = answer.issues
@@ -226,7 +247,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     private func keepAnswer() {
         guard hasResults, !isRunning, input == resultsFor,
               outputs.values.allSatisfy({ $0.error == nil && !$0.raw.isEmpty }) else { return }
-        answers[mode] = Answer(outputs: outputs, issues: issues, grammarRaw: grammarRaw, input: resultsFor, note: resultsNote)
+        answers[AnswerKey(language: language, mode: mode)] = Answer(outputs: outputs, issues: issues, grammarRaw: grammarRaw, input: resultsFor, note: resultsNote)
     }
 
     static func containsChinese(_ text: String) -> Bool {
@@ -273,6 +294,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         }
         let model = AppSettings.shared.model
         let mode = mode
+        let language = language
         let gen = generation
         outputs = [.sharp: VoiceOutput(streaming: true), .chill: VoiceOutput(streaming: true)]
         runStarted = Date()
@@ -284,7 +306,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         for voice in Voice.allCases {
             tasks.append(Task { [weak self] in
                 do {
-                    try await APIClient.stream(model: model, instructions: Prompts.instructions(mode: mode, voice: voice),
+                    try await APIClient.stream(model: model, instructions: Prompts.instructions(mode: mode, voice: voice, language: language),
                                                   input: Prompts.input(mode: mode, voice: voice, text: text, note: note)) { delta in
                         await MainActor.run {
                             guard let self, self.generation == gen else { return }
@@ -315,7 +337,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
             grammarStreaming = true
             tasks.append(Task { [weak self] in
                 do {
-                    try await APIClient.stream(model: model, instructions: Prompts.grammar, input: text, emptyIsAnAnswer: true) { delta in
+                    try await APIClient.stream(model: model, instructions: Prompts.grammar(language), input: text, emptyIsAnAnswer: true) { delta in
                         await MainActor.run {
                             guard let self, self.generation == gen else { return }
                             self.mark("grammar", first: true)
@@ -377,7 +399,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
             let first = timing.first.map { String(format: "%.2f", $0) } ?? "-"
             return "\(name) first=\(first) done=\(String(format: "%.2f", timing.done ?? 0))"
         }.joined(separator: ", ")
-        if !report.isEmpty { DebugLog.write("run: mode=\(mode.rawValue) model=\(AppSettings.shared.model.name) chars=\(resultsFor.count) \(report)") }
+        if !report.isEmpty { DebugLog.write("run: mode=\(mode.rawValue) lang=\(language.rawValue) model=\(AppSettings.shared.model.name) chars=\(resultsFor.count) \(report)") }
         timings = [:]
         // The same failure in both columns reads better once, across the panel.
         if let first = outputs[.sharp]?.error, outputs[.sharp]?.body.isEmpty == true,
@@ -399,7 +421,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         let sharp = kept(.sharp), chill = kept(.chill)
         guard !(sharp.isEmpty && chill.isEmpty) else { return }
         recordedRun = true
-        HistoryStore.shared.record(HistoryEntry(mode: mode, input: resultsFor.trimmingCharacters(in: .whitespacesAndNewlines), note: resultsNote,
+        HistoryStore.shared.record(HistoryEntry(mode: mode, language: language, input: resultsFor.trimmingCharacters(in: .whitespacesAndNewlines), note: resultsNote,
                                                 sharp: sharp, chill: chill, grammar: grammarRaw))
     }
 
@@ -408,6 +430,10 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         cancel()
         replaceTarget = nil
         mode = entry.mode
+        if language != (entry.language ?? .en) {
+            language = entry.language ?? .en
+            UserDefaults.standard.set(language.rawValue, forKey: "language")
+        }
         modeChosenByUser = true
         input = entry.input
         note = entry.note
@@ -574,7 +600,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     }
 
     var debugState: [String: Any] {
-        ["mode": mode.rawValue, "input": input, "note": note, "resultsFor": resultsFor, "running": isRunning,
+        ["mode": mode.rawValue, "language": language.rawValue, "input": input, "note": note, "resultsFor": resultsFor, "running": isRunning,
          "notice": notice ?? NSNull(), "noticeOpensSettings": noticeOpensSettings,
          "sharp": outputs[.sharp].map { ["body": $0.body, "highlights": $0.highlights, "error": $0.error ?? NSNull(), "streaming": $0.streaming] } ?? NSNull(),
          "chill": outputs[.chill].map { ["body": $0.body, "highlights": $0.highlights, "error": $0.error ?? NSNull(), "streaming": $0.streaming] } ?? NSNull(),
@@ -586,6 +612,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
 
     private struct Saved: Codable {
         var mode: Mode
+        var language: Language?
         var input: String
         var note: String?
         var outputs: [String: VoiceOutput]
@@ -595,7 +622,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
     }
 
     func save() {
-        let saved = Saved(mode: mode, input: input, note: note,
+        let saved = Saved(mode: mode, language: language, input: input, note: note,
                           outputs: Dictionary(uniqueKeysWithValues: outputs.map { ($0.key.rawValue, $0.value) }),
                           grammarRaw: grammarRaw, resultsFor: resultsFor, resultsNote: resultsNote)
         if let data = try? JSONEncoder().encode(saved) { UserDefaults.standard.set(data, forKey: "state") }
@@ -605,6 +632,7 @@ final class SayModel: NSObject, ObservableObject, NSTextViewDelegate {
         guard let data = UserDefaults.standard.data(forKey: "state"),
               let saved = try? JSONDecoder().decode(Saved.self, from: data) else { return }
         mode = saved.mode
+        language = saved.language ?? language
         input = saved.input
         note = saved.note ?? ""
         outputs = Dictionary(uniqueKeysWithValues: saved.outputs.compactMap { key, value in

@@ -6,12 +6,14 @@ import glob, json, os, statistics as st, sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-R = os.path.join(HERE, "results")
+LANG = os.environ.get("SAYSO_EVAL_LANG", "en")
+R = os.path.join(HERE, "results", *([LANG] if LANG != "en" else []))
 key = json.load(open(os.path.join(R, "judge-key.json")))
 rows = [s for f in sorted(glob.glob(os.path.join(R, "scores-*.json"))) for s in json.load(open(f))]
-meta = {it["id"]: it for fn in ("dataset.json", "holdout.json", "scenarios.json")
+meta = {it["id"]: it for fn in (("dataset.json", "holdout.json", "scenarios.json") if LANG == "en" else (f"{LANG}/items.json",))
         for items in json.load(open(os.path.join(HERE, fn))).values() for it in items}
-FORMAL = ("professor", "supervisor", "recruiter", "landlord", "customer", "restaurant", "manager", "stranger")
+FORMAL = ("professor", "supervisor", "recruiter", "landlord", "customer", "restaurant", "manager", "stranger", "neighbor",
+          "office")
 
 
 def gate(s):
@@ -34,7 +36,7 @@ for s in rows:
     k = key[s["cid"]]
     scene = meta.get(k["id"], {}).get("scene", "")
     kind = "formal" if any(w in scene for w in FORMAL) else "casual"
-    for group in ("all", mode_of(k["id"]), k["style"], kind):
+    for group in ("all", k.get("mode") or mode_of(k["id"]), k["style"], kind):
         agg[(k["cfg"], group)].append(s)
 
 cfgs = sorted({c for c, _ in agg})
@@ -48,7 +50,8 @@ for c in cfgs:
         print(f"{c:8} {g:7} {len(xs):4} {pct(gate):6.0f} {st.mean(x['native'] for x in xs):7.2f} {pct(lambda x: x['native'] >= 4):8.0f}"
               f" {pct(lambda x: x['usable']):8.0f} {pct(lambda x: x['register']):8.0f} {pct(lambda x: x['tryhard']):9.0f}"
               f" {st.mean(x['learn'] for x in xs):6.2f} {st.mean(x['voice'] for x in xs):6.2f} {pct(lambda x: x['highlights_valid']):6.0f}"
-              f" {st.mean(map(composite, xs)):6.3f}")
+              f" {st.mean(map(composite, xs)):6.3f}"
+              + (f"  A2 {st.mean(x['level'] for x in xs):.2f}" if all('level' in x for x in xs) else ""))
     print()
 
 if "--notes" in sys.argv:

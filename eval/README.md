@@ -150,3 +150,42 @@ Sonnet's gate failures: added content the user didn't say (11, e.g. "fell behind
 date) and `[Name]` placeholders in emails (4); formal scenes passed only 75%. Opus has the same additions plus the
 leaks. Both are 7–8% below Sol, outside the 5% rule, even though the judges are Claude models. **Default stays
 gpt-6.1-sol.** Claude stays supported with Sonnet (thinking off) as its model.
+
+## French (2026-12-16)
+
+`SAYSO_EVAL_LANG=fr` points run.py, score.py, make_judge.py and aggregate_native.py at the French prompts
+(`prompts/fr`), the French items (`eval/fr/items.json`: polish 28 with gold grammar errors, 11 of them clean; reply 18;
+zh 18) and `eval/results/fr`. Judges use `eval/fr/JUDGE.md` (the same rubric, judged as a native speaker from France).
+`eval/fr/holdout.json` (14 sentences, 7 clean) checks the grammar prompt on errors it was not tuned on.
+
+Sol (gpt-6.1-sol, low), blind Claude judges, 128 outputs per version (v1 and v2 judged together):
+
+| version | score | gate | native | native ≥4 | learn | voice |
+|---|---|---|---|---|---|---|
+| v1 (first draft) | 0.796 | 94% | 4.41 | 87% | 4.02 | 4.16 |
+| v2 | 0.856 | 98% | 4.49 | 96% | 4.14 | 4.27 |
+
+(English, round 8: 0.855.) v2 fixed what the judges flagged in v1: gender agreement guessed for the user (« Désolé »,
+« convaincu ») — now follow the input, else wording without agreement; French email form (« Bonjour, », never
+« Cher Professeur », greeting and sign-off on their own lines); English calques in replies (« Avec plaisir, mais… »);
+bookish substitutes for words French people say in English at work (« échéance » for deadline); highlights copied from
+the message being answered. v3 (shipped, not judged again; spot-checked) keeps tu with a manager who uses tu and uses
+Madame/Monsieur only when the input shows which.
+
+A2 (the user's level, 2026-12-16): v4 adds a LEVEL section (the simplest way a native would say it, short sentences,
+no rare idioms or opaque slang), keeps Polish close to the user's own sentences, limits Chill to the most common casual
+words and asks for highlights an A2 learner can reuse at once. The judges gained a `level` field (fit for an A2 learner,
+1–5). v3 vs v4, judged together:
+
+| version | score | gate | native | learn | A2 fit |
+|---|---|---|---|---|---|
+| v3 | 0.814 | 95% | 4.39 | 4.20 | 4.26 |
+| v4 | 0.821 | 95% | 4.42 | 4.18 | 4.71 |
+
+v5 (shipped; not judged again) moves the gender rule into the voice files with concrete swaps (« pardon » for désolé,
+« j'ai déjà un truc » for je suis pris): words agreeing with an unknown user went from 3 real cases in v4 to 0 (checked
+by script and by hand). It also ends formal emails with « Bien cordialement, » and fixes the 佛系 / 笑死 examples.
+
+Grammar check: precision 1.00 throughout; recall 0.76 → 0.95 after adding the easy-to-miss list (pas de after a
+negation, object pronouns, « si non », re- verbs). Holdout: recall 0.86 → 1.00, no false alarms on the 7 clean sentences.
+TTFT p50 about 1.0 s, as in English.

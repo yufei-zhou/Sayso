@@ -14,6 +14,8 @@ struct HistoryEntry: Codable, Identifiable, Hashable {
     var id = UUID()
     var date = Date()
     var mode: Mode
+    /// nil in entries saved before French existed (they are English).
+    var language: Language?
     var input: String
     var note: String
     var sharp: String
@@ -45,9 +47,9 @@ final class HistoryStore: ObservableObject {
         }
     }
 
-    /// Asking again about the same text in the same mode replaces the earlier record.
+    /// Asking again about the same text in the same mode and language replaces the earlier record.
     func record(_ entry: HistoryEntry) {
-        entries.removeAll { $0.mode == entry.mode && $0.input == entry.input && $0.note == entry.note }
+        entries.removeAll { $0.mode == entry.mode && ($0.language ?? .en) == (entry.language ?? .en) && $0.input == entry.input && $0.note == entry.note }
         entries.insert(entry, at: 0)
         if entries.count > Self.limit { entries.removeLast(entries.count - Self.limit) }
         save()
@@ -188,7 +190,7 @@ private struct HistoryRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
             HStack(spacing: 8) {
-                Text(entry.mode.title)
+                Text((entry.language ?? .en) == .en ? entry.mode.title(.en) : "FR · " + entry.mode.title(.fr).replacingOccurrences(of: " → Fr", with: " →"))
                     .font(.system(size: 10.5, weight: .semibold))
                     .foregroundStyle(Color.inkSecondary)
                     .padding(.horizontal, 6)

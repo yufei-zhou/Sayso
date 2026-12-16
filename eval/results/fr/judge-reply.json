@@ -1,0 +1,632 @@
+[
+ {
+  "item": "fr01/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonjour Yufei, merci pour votre brouillon. Pourrions-nous nous voir jeudi à 14h pour en discuter ?",
+  "candidates": [
+   {
+    "cid": "b960c91b",
+    "text": "Bonjour,\n\nOui, jeudi à 14h, cela me convient. À jeudi !\n\nBien cordialement,\n---\ncela me convient"
+   },
+   {
+    "cid": "4eb7f456",
+    "text": "Bonjour,\n\nJeudi à 14h, cela me convient très bien. À jeudi !\n\nBien cordialement,\n---\ncela me convient très bien"
+   }
+  ],
+  "scene": "email from your professor"
+ },
+ {
+  "item": "fr01/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonjour Yufei, merci pour votre brouillon. Pourrions-nous nous voir jeudi à 14h pour en discuter ?",
+  "candidates": [
+   {
+    "cid": "f3f32b25",
+    "text": "Bonjour,\n\nJeudi à 14 h me convient très bien pour faire le point sur le brouillon.\n\nBien cordialement,\n---\nme convient très bien\nfaire le point"
+   },
+   {
+    "cid": "f84df674",
+    "text": "Bonjour,\n\nJeudi à 14h, cela me convient.\n\nBien cordialement,\n---\ncela me convient"
+   }
+  ],
+  "scene": "email from your professor"
+ },
+ {
+  "item": "fr02/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonjour, je suis malheureusement obligé d'annuler notre rendez-vous de demain. Mardi prochain vous conviendrait-il ?",
+  "candidates": [
+   {
+    "cid": "9afd26d5",
+    "text": "Bonjour,\n\nPas de souci, mardi prochain me convient. Je suis disponible toute la matinée.\n\nBonne journée,\n---\nPas de souci\nme convient"
+   },
+   {
+    "cid": "49050c5f",
+    "text": "Bonjour,\n\nAucun souci, mardi prochain me convient. Je suis disponible toute la matinée.\n\nBonne journée,\n---\nAucun souci\nme convient"
+   }
+  ],
+  "note": "可以，周二上午都行",
+  "scene": "email from your professor"
+ },
+ {
+  "item": "fr02/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonjour, je suis malheureusement obligé d'annuler notre rendez-vous de demain. Mardi prochain vous conviendrait-il ?",
+  "candidates": [
+   {
+    "cid": "89e39cf5",
+    "text": "Bonjour,\n\nAucun souci pour le report. Mardi prochain me convient, je suis disponible toute la matinée.\n\nBonne journée,\n---\nAucun souci pour le report\nme convient"
+   },
+   {
+    "cid": "c62a7b9e",
+    "text": "Bonjour,\n\nPas de souci, je suis disponible mardi prochain toute la matinée.\n\nBonne journée,\n---\nPas de souci\nje suis disponible"
+   }
+  ],
+  "note": "可以，周二上午都行",
+  "scene": "email from your professor"
+ },
+ {
+  "item": "fr03/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Salut, tu aurais le temps de relire ma PR aujourd'hui ? Ça bloque la mise en prod",
+  "candidates": [
+   {
+    "cid": "94e9e62a",
+    "text": "Je peux pas aujourd’hui, désolé, mais je peux regarder ça demain matin. Ça te va ?\n---\nÇa te va"
+   },
+   {
+    "cid": "ea8b7913",
+    "text": "Je vais pas pouvoir aujourd'hui, mais je peux m'en occuper demain matin.\n---\nJe vais pas pouvoir\nm'en occuper"
+   }
+  ],
+  "note": "今天没空，明天上午可以",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "fr03/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Salut, tu aurais le temps de relire ma PR aujourd'hui ? Ça bloque la mise en prod",
+  "candidates": [
+   {
+    "cid": "1fb5173d",
+    "text": "Je ne vais pas pouvoir aujourd’hui, mais je peux m’en occuper demain matin.\n---\nm’en occuper"
+   },
+   {
+    "cid": "873005ed",
+    "text": "Je n’ai pas le temps aujourd’hui, mais je peux m’en occuper demain matin.\n---\nje peux m’en occuper"
+   }
+  ],
+  "note": "今天没空，明天上午可以",
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "fr04/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Ce soir on se fait un resto avec les autres, tu viens ?",
+  "candidates": [
+   {
+    "cid": "969cac45",
+    "text": "Carrément, je suis partant ! On se retrouve où ?\n---\nOn se retrouve où"
+   },
+   {
+    "cid": "806e0502",
+    "text": "Carrément, je viens ! On se retrouve où et à quelle heure ?\n---\nOn se retrouve où"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr04/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Ce soir on se fait un resto avec les autres, tu viens ?",
+  "candidates": [
+   {
+    "cid": "6ee90f4b",
+    "text": "Oui, avec plaisir ! On se retrouve où et à quelle heure ?\n---\navec plaisir\nOn se retrouve où"
+   },
+   {
+    "cid": "4810356a",
+    "text": "Oui, compte sur moi ! On se retrouve où et à quelle heure ?\n---\ncompte sur moi"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr05/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "J'ai eu mon permis !!!",
+  "candidates": [
+   {
+    "cid": "483021cd",
+    "text": "Trop bien, félicitations ! Ça se fête !\n---\nÇa se fête"
+   },
+   {
+    "cid": "f6e45932",
+    "text": "Mais ouais, trop bien !! À toi la liberté 😎\n---\nÀ toi la liberté"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr05/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "J'ai eu mon permis !!!",
+  "candidates": [
+   {
+    "cid": "862c6420",
+    "text": "Bravo, à toi la liberté !\n---\nà toi la liberté"
+   },
+   {
+    "cid": "274a9d05",
+    "text": "Bravo !!! Ça se fête !\n---\nÇa se fête"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr06/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Mon grand-père est décédé hier soir...",
+  "candidates": [
+   {
+    "cid": "c3abd51d",
+    "text": "Oh non… Je pense fort à toi et à ta famille. Si t'as besoin de parler, hésite pas à m'appeler.\n---\nJe pense fort à toi\nhésite pas à m'appeler"
+   },
+   {
+    "cid": "715f4aab",
+    "text": "Ça me fait vraiment de la peine… Je pense fort à toi et à ta famille.\n---\nJe pense fort à toi"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr06/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Mon grand-père est décédé hier soir...",
+  "candidates": [
+   {
+    "cid": "65edefd9",
+    "text": "Ça me fait beaucoup de peine de l’apprendre. Je pense fort à toi et à ta famille.\n---\nÇa me fait beaucoup de peine\nJe pense fort à toi"
+   },
+   {
+    "cid": "57b57338",
+    "text": "Ça me fait beaucoup de peine. Je pense fort à toi et à ta famille.\n---\nÇa me fait beaucoup de peine\nJe pense fort à toi"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr07/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonjour, le plombier passera jeudi entre 9h et 12h pour la fuite. Serez-vous là ?",
+  "candidates": [
+   {
+    "cid": "37cafb46",
+    "text": "Bonjour,\n\nJ’ai cours jeudi matin. Serait-il possible de décaler le passage du plombier à l’après-midi ?\n\nMerci d’avance,\n---\nSerait-il possible de\ndécaler le passage"
+   },
+   {
+    "cid": "f5ebf73c",
+    "text": "Bonjour,\n\nJ’ai cours jeudi matin. Est-ce que ce serait possible de décaler le passage du plombier à l’après-midi ?\n\nMerci d’avance,\n---\nEst-ce que ce serait possible\ndécaler le passage"
+   }
+  ],
+  "note": "我那天上午有课，能不能改到下午",
+  "scene": "message from your landlord"
+ },
+ {
+  "item": "fr07/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonjour, le plombier passera jeudi entre 9h et 12h pour la fuite. Serez-vous là ?",
+  "candidates": [
+   {
+    "cid": "f4769e1c",
+    "text": "Bonjour,\n\nJe ne serai pas là jeudi matin, j’ai cours. Serait-il possible de décaler le passage à l’après-midi ?\n\nBonne journée,\n---\nSerait-il possible de\ndécaler le passage"
+   },
+   {
+    "cid": "4edd7d41",
+    "text": "Bonjour,\n\nJ’ai cours jeudi matin. Est-ce qu’on pourrait décaler le passage du plombier à l’après-midi ?\n\nBonne journée,\n---\nEst-ce qu’on pourrait décaler"
+   }
+  ],
+  "note": "我那天上午有课，能不能改到下午",
+  "scene": "message from your landlord"
+ },
+ {
+  "item": "fr08/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonjour, suite à votre candidature, nous aimerions vous proposer un entretien téléphonique la semaine prochaine. Quelles sont vos disponibilités ?",
+  "candidates": [
+   {
+    "cid": "bb6576cc",
+    "text": "Bonjour,\n\nMerci pour votre proposition. Je suis disponible mardi et mercredi après-midi pour un entretien téléphonique.\n\nBien cordialement,\n---\nJe suis disponible"
+   },
+   {
+    "cid": "c33df6f5",
+    "text": "Bonjour,\n\nJe suis disponible mardi et mercredi après-midi pour un entretien téléphonique. N’hésitez pas à me proposer un créneau.\n\nBien cordialement,\n---\nproposer un créneau"
+   }
+  ],
+  "note": "周二周三下午都可以",
+  "scene": "email from a recruiter"
+ },
+ {
+  "item": "fr08/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonjour, suite à votre candidature, nous aimerions vous proposer un entretien téléphonique la semaine prochaine. Quelles sont vos disponibilités ?",
+  "candidates": [
+   {
+    "cid": "67311d4b",
+    "text": "Bonjour,\n\nMerci pour votre proposition. Je suis disponible mardi et mercredi après-midi pour un entretien téléphonique.\n\nBien cordialement,\n---\nJe suis disponible"
+   },
+   {
+    "cid": "8a009946",
+    "text": "Bonjour,\n\nJe suis disponible mardi et mercredi après-midi pour un entretien téléphonique, à l’heure qui vous conviendra.\n\nBien cordialement,\n---\nà l’heure qui vous conviendra"
+   }
+  ],
+  "note": "周二周三下午都可以",
+  "scene": "email from a recruiter"
+ },
+ {
+  "item": "fr09/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Tu peux me prêter ton vélo ce week-end ?",
+  "candidates": [
+   {
+    "cid": "620a48cf",
+    "text": "Ça va pas être possible, j’en ai besoin ce week-end.\n---\nÇa va pas être possible"
+   },
+   {
+    "cid": "fcdd1f69",
+    "text": "Désolé, je vais en avoir besoin ce week-end, du coup je peux pas te le prêter.\n---\nje vais en avoir besoin"
+   }
+  ],
+  "note": "不行，我周末要用",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr09/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Tu peux me prêter ton vélo ce week-end ?",
+  "candidates": [
+   {
+    "cid": "f71ccdcc",
+    "text": "Ça va pas être possible, j’en ai besoin ce week-end.\n---\nÇa va pas être possible\nj’en ai besoin"
+   },
+   {
+    "cid": "c509a352",
+    "text": "Ça va pas être possible, je vais en avoir besoin ce week-end.\n---\nÇa va pas être possible\nen avoir besoin"
+   }
+  ],
+  "note": "不行，我周末要用",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr10/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Tu peux me faire un point sur l'avancement d'ici vendredi ?",
+  "candidates": [
+   {
+    "cid": "e878a77f",
+    "text": "Oui, je te prépare ça pour vendredi au plus tard.\n---\nje te prépare ça\nau plus tard"
+   },
+   {
+    "cid": "e0b0e98f",
+    "text": "Oui, je te fais un point d’ici vendredi pour te tenir au courant de l’avancement.\n---\nte tenir au courant"
+   }
+  ],
+  "scene": "work chat from your manager"
+ },
+ {
+  "item": "fr10/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Tu peux me faire un point sur l'avancement d'ici vendredi ?",
+  "candidates": [
+   {
+    "cid": "07e54fa9",
+    "text": "Oui, je te fais un point d’ici vendredi, sans faute.\n---\nsans faute"
+   },
+   {
+    "cid": "231ee996",
+    "text": "Oui, je te fais un point d’ici vendredi pour que tu aies une vue d’ensemble.\n---\nune vue d’ensemble"
+   }
+  ],
+  "scene": "work chat from your manager"
+ },
+ {
+  "item": "fr11/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Désolé j'ai complètement zappé notre rdv hier, je suis vraiment nul 😩",
+  "candidates": [
+   {
+    "cid": "92e8bea4",
+    "text": "T'inquiète, ça arrive ! On se cale ça un autre jour ?\n---\nT'inquiète\nOn se cale ça"
+   },
+   {
+    "cid": "0e9e43bb",
+    "text": "T'inquiète, ça arrive ! On se cale ça un autre jour ?\n---\nT'inquiète\nOn se cale ça"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr11/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Désolé j'ai complètement zappé notre rdv hier, je suis vraiment nul 😩",
+  "candidates": [
+   {
+    "cid": "7c93a261",
+    "text": "T’en fais pas, ça arrive ! On se cale ça un autre jour ?\n---\nT’en fais pas\nOn se cale ça"
+   },
+   {
+    "cid": "6d9873a3",
+    "text": "T’inquiète, ça arrive ! On se cale ça un autre jour ?\n---\nT’inquiète\nça arrive\n"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr12/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonsoir, excusez-moi, est-ce que vous pourriez baisser un peu la musique ? Mes enfants dorment.",
+  "candidates": [
+   {
+    "cid": "83294b18",
+    "text": "Oui, bien sûr, je baisse le son. Excusez-moi pour le bruit.\n---\nje baisse le son\nExcusez-moi pour le bruit"
+   },
+   {
+    "cid": "95717f94",
+    "text": "Bonsoir, excusez-moi, je baisse le son.\n---\nje baisse le son"
+   }
+  ],
+  "scene": "message from a neighbor"
+ },
+ {
+  "item": "fr12/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonsoir, excusez-moi, est-ce que vous pourriez baisser un peu la musique ? Mes enfants dorment.",
+  "candidates": [
+   {
+    "cid": "2c34afa5",
+    "text": "Bien sûr, excusez-moi pour le bruit. Je baisse le son.\n---\nJe baisse le son"
+   },
+   {
+    "cid": "fde3ffcd",
+    "text": "Bonsoir, excusez-moi pour le bruit. Je baisse le son.\n---\nexcusez-moi pour le bruit\nJe baisse le son"
+   }
+  ],
+  "scene": "message from a neighbor"
+ },
+ {
+  "item": "fr13/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Trop bien ta photo de Lisbonne ! C'était comment ?",
+  "candidates": [
+   {
+    "cid": "e7ef2639",
+    "text": "C'était trop bien, juste un peu trop chaud !\n---\nC'était trop bien"
+   },
+   {
+    "cid": "94e43cec",
+    "text": "C'était trop bien, mais il faisait vraiment trop chaud !\n---\nil faisait vraiment trop chaud"
+   }
+  ],
+  "note": "超棒，就是太热了",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr13/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Trop bien ta photo de Lisbonne ! C'était comment ?",
+  "candidates": [
+   {
+    "cid": "3175cd36",
+    "text": "C'était génial, mais il faisait vraiment trop chaud !\n---\nil faisait vraiment trop chaud"
+   },
+   {
+    "cid": "63239799",
+    "text": "C’était génial, mais il faisait vraiment trop chaud !\n---\nil faisait vraiment trop chaud"
+   }
+  ],
+  "note": "超棒，就是太热了",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr14/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Bonjour, nous avons bien reçu votre demande de remboursement. Pourriez-vous nous transmettre une copie de votre facture ?",
+  "candidates": [
+   {
+    "cid": "e2c6ca9b",
+    "text": "Bonjour,\n\nVous trouverez ci-joint une copie de ma facture.\n\nBonne journée,\n---\nVous trouverez ci-joint"
+   },
+   {
+    "cid": "af4f751e",
+    "text": "Bonjour,\n\nVous trouverez une copie de ma facture en pièce jointe.\n\nBonne journée,\n---\nen pièce jointe"
+   }
+  ],
+  "note": "附件里有",
+  "scene": "email from customer service"
+ },
+ {
+  "item": "fr14/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Bonjour, nous avons bien reçu votre demande de remboursement. Pourriez-vous nous transmettre une copie de votre facture ?",
+  "candidates": [
+   {
+    "cid": "e2b3c156",
+    "text": "Bonjour,\n\nVous trouverez ci-joint une copie de ma facture.\n\nBien cordialement,\n---\nVous trouverez ci-joint"
+   },
+   {
+    "cid": "54ee307d",
+    "text": "Bonjour,\n\nVous trouverez une copie de ma facture en pièce jointe.\n\nBonne journée,\n---\nen pièce jointe"
+   }
+  ],
+  "note": "附件里有",
+  "scene": "email from customer service"
+ },
+ {
+  "item": "fr15/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Merci pour ton aide sur le bug hier, t'es un sauveur !",
+  "candidates": [
+   {
+    "cid": "f54e205f",
+    "text": "T'inquiète, ça me fait plaisir !\n---\nT'inquiète\nça me fait plaisir"
+   },
+   {
+    "cid": "7cf8749d",
+    "text": "T'inquiète, ça fait plaisir de filer un coup de main !\n---\nT'inquiète\nfiler un coup de main"
+   }
+  ],
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "fr15/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Merci pour ton aide sur le bug hier, t'es un sauveur !",
+  "candidates": [
+   {
+    "cid": "c5f70791",
+    "text": "Avec plaisir, ça me fait plaisir d’avoir pu t’aider !\n---\nAvec plaisir\nça me fait plaisir"
+   },
+   {
+    "cid": "93a308d4",
+    "text": "Ça me fait plaisir, tu peux compter sur moi !\n---\nÇa me fait plaisir\ntu peux compter sur moi"
+   }
+  ],
+  "scene": "work chat from a colleague"
+ },
+ {
+  "item": "fr16/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "On se fait un ciné dimanche ?",
+  "candidates": [
+   {
+    "cid": "11cf17ba",
+    "text": "J'aurais bien aimé, mais je suis déjà pris dimanche. On se cale ça la semaine prochaine ?\n---\nJ'aurais bien aimé\nOn se cale ça"
+   },
+   {
+    "cid": "d826f884",
+    "text": "J'aurais bien aimé, mais je suis déjà pris dimanche. On se cale ça la semaine prochaine ?\n---\nJ'aurais bien aimé\nOn se cale ça"
+   }
+  ],
+  "note": "I'd love to but I'm already busy Sunday, maybe next week",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr16/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "On se fait un ciné dimanche ?",
+  "candidates": [
+   {
+    "cid": "ce4021f8",
+    "text": "J’aurais bien aimé, mais j’ai déjà quelque chose de prévu dimanche. On se fait ça la semaine prochaine ?\n---\nJ’aurais bien aimé\nquelque chose de prévu"
+   },
+   {
+    "cid": "9969853b",
+    "text": "J’aurais bien aimé, mais j’ai déjà quelque chose de prévu dimanche. On se cale ça la semaine prochaine ?\n---\nJ’aurais bien aimé\nOn se cale ça"
+   }
+  ],
+  "note": "I'd love to but I'm already busy Sunday, maybe next week",
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr17/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "Quelqu'un a les notes du cours de mardi ? J'étais malade",
+  "candidates": [
+   {
+    "cid": "1a778c47",
+    "text": "Oui, je les ai ! Je vous envoie ça dans le groupe dans un moment.\n---\nJe vous envoie ça\ndans un moment"
+   },
+   {
+    "cid": "2d0cb4cd",
+    "text": "Ouais, j'ai ça ! Je vous envoie ça dans le groupe d'ici peu.\n---\nd'ici peu"
+   }
+  ],
+  "note": "我有，等下发群里",
+  "scene": "group chat with classmates"
+ },
+ {
+  "item": "fr17/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "Quelqu'un a les notes du cours de mardi ? J'étais malade",
+  "candidates": [
+   {
+    "cid": "f22da72e",
+    "text": "Oui, je les ai, je vous les mets sur le groupe dans un moment.\n---\nje vous les mets\ndans un moment"
+   },
+   {
+    "cid": "a84686b2",
+    "text": "Oui, je les ai. Je les envoie dans le groupe dans un moment.\n---\ndans un moment"
+   }
+  ],
+  "note": "我有，等下发群里",
+  "scene": "group chat with classmates"
+ },
+ {
+  "item": "fr18/chill",
+  "mode": "reply",
+  "style": "chill",
+  "input": "J'ai raté mon exam, je suis dégoûté",
+  "candidates": [
+   {
+    "cid": "aff3124e",
+    "text": "Ah mince… C'est dur à encaisser. Si t'as envie d'en parler, hésite pas.\n---\nC'est dur à encaisser\nhésite pas"
+   },
+   {
+    "cid": "52923d22",
+    "text": "Ah mince, t'as de quoi avoir les boules… Si t'as envie d'en parler, je t'écoute.\n---\navoir les boules\nsi t'as envie d'en parler"
+   }
+  ],
+  "scene": "texting from a friend"
+ },
+ {
+  "item": "fr18/sharp",
+  "mode": "reply",
+  "style": "sharp",
+  "input": "J'ai raté mon exam, je suis dégoûté",
+  "candidates": [
+   {
+    "cid": "03d2580d",
+    "text": "Ah mince, c'est dur à encaisser. Tu veux en parler ?\n---\nc'est dur à encaisser\nTu veux en parler"
+   },
+   {
+    "cid": "aa4cb17e",
+    "text": "Ah mince, c’est dur à encaisser… Tu veux qu’on en parle ?\n---\ndur à encaisser"
+   }
+  ],
+  "scene": "texting from a friend"
+ }
+]

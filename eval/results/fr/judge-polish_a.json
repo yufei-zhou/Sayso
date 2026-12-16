@@ -1,0 +1,478 @@
+[
+ {
+  "item": "fp01/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Salut ! Je suis très excité pour le concert ce soir, tu viens avec nous ?",
+  "candidates": [
+   {
+    "cid": "46708ae6",
+    "text": "Salut ! J'ai trop hâte d'être au concert ce soir, tu viens avec nous ?\n---\nJ'ai trop hâte"
+   },
+   {
+    "cid": "9ace04d7",
+    "text": "Salut ! J'ai trop hâte d'aller au concert ce soir, tu viens avec nous ?\n---\nJ'ai trop hâte"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp01/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Salut ! Je suis très excité pour le concert ce soir, tu viens avec nous ?",
+  "candidates": [
+   {
+    "cid": "4acc0182",
+    "text": "Salut ! J'ai hâte d'être au concert ce soir, tu viens avec nous ?\n---\nJ'ai hâte d'être"
+   },
+   {
+    "cid": "6c24d87c",
+    "text": "Salut ! J’ai hâte d’être au concert ce soir, tu viens avec nous ?\n---\nJ’ai hâte d’être"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp02/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Bonjour, j'ai une question sur le projet, tu as du temps maintenant ? Si non, je peux attendre.",
+  "candidates": [
+   {
+    "cid": "8bffccaf",
+    "text": "Bonjour, j'ai une question sur le projet, t'as un moment ? Sinon, ça peut attendre.\n---\nt'as un moment\nça peut attendre"
+   },
+   {
+    "cid": "c6e4e785",
+    "text": "Bonjour, j'ai une question sur le projet, t'as un moment ? Sinon, je peux attendre.\n---\nt'as un moment"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp02/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Bonjour, j'ai une question sur le projet, tu as du temps maintenant ? Si non, je peux attendre.",
+  "candidates": [
+   {
+    "cid": "3a78b152",
+    "text": "Bonjour, j'ai une question sur le projet. Tu as un moment ? Sinon, ça peut attendre.\n---\nTu as un moment\nça peut attendre"
+   },
+   {
+    "cid": "7c401f44",
+    "text": "Bonjour, j'ai une question sur le projet. Tu as un moment ? Sinon, je peux attendre.\n---\nTu as un moment"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp03/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "J'ai fini la première version du script, mais il y a encore quelques problèmes avec les cas limites. Je vais continuer de le réparer demain.",
+  "candidates": [
+   {
+    "cid": "b2928683",
+    "text": "J'ai fini la première version du script, mais y a encore quelques soucis avec les cas limites. Je vais continuer à corriger ça demain.\n---\nquelques soucis\ncorriger ça"
+   },
+   {
+    "cid": "ded46df7",
+    "text": "J'ai fini la première version du script, mais y a encore quelques soucis avec les cas limites. Je vais continuer à corriger ça demain.\n---\ncorriger ça"
+   }
+  ],
+  "scene": "status update in a team chat"
+ },
+ {
+  "item": "fp03/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "J'ai fini la première version du script, mais il y a encore quelques problèmes avec les cas limites. Je vais continuer de le réparer demain.",
+  "candidates": [
+   {
+    "cid": "965029f9",
+    "text": "J'ai fini la première version du script, mais il reste quelques problèmes avec les cas limites. Je vais continuer à corriger les bugs demain.\n---\nil reste quelques problèmes\ncorriger les bugs"
+   },
+   {
+    "cid": "420f23ca",
+    "text": "J'ai terminé la première version du script, mais il reste quelques problèmes avec les cas limites. Je vais continuer à corriger ça demain.\n---\nil reste quelques problèmes\ncontinuer à corriger ça"
+   }
+  ],
+  "scene": "status update in a team chat"
+ },
+ {
+  "item": "fp04/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je suis allé au cinéma hier avec ma copine, le film était très ennuyé.",
+  "candidates": [
+   {
+    "cid": "36dcc939",
+    "text": "Je suis allé au ciné hier avec ma copine, on a vu un film ennuyeux à mourir.\n---\nennuyeux à mourir"
+   },
+   {
+    "cid": "7f129e7e",
+    "text": "Je suis allé au cinéma hier avec ma copine, on s'est ennuyés devant le film.\n---\non s'est ennuyés"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp04/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je suis allé au cinéma hier avec ma copine, le film était très ennuyé.",
+  "candidates": [
+   {
+    "cid": "b98e67b2",
+    "text": "Je suis allé au cinéma hier avec ma copine, le film était vraiment ennuyeux.\n---\n"
+   },
+   {
+    "cid": "c4923075",
+    "text": "Je suis allé au cinéma hier avec ma copine. Le film était ennuyeux à mourir.\n---\nennuyeux à mourir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp05/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Bonjour Monsieur Dupont, je veux vous demander si vous avez du temps cette semaine pour discuter de mon mémoire. Merci beaucoup.",
+  "candidates": [
+   {
+    "cid": "9fd3e6f8",
+    "text": "Bonjour Monsieur Dupont,\n\nJe voulais savoir si vous étiez disponible cette semaine pour discuter de mon mémoire.\n\nMerci beaucoup.\nBien cordialement,\n---\nJe voulais savoir si\nvous étiez disponible"
+   },
+   {
+    "cid": "73009296",
+    "text": "Bonjour Monsieur Dupont,\n\nJe voulais savoir si vous auriez un moment cette semaine pour discuter de mon mémoire.\n\nMerci beaucoup.\n---\nJe voulais savoir si\nvous auriez un moment"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fp05/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Bonjour Monsieur Dupont, je veux vous demander si vous avez du temps cette semaine pour discuter de mon mémoire. Merci beaucoup.",
+  "candidates": [
+   {
+    "cid": "10369446",
+    "text": "Bonjour Monsieur Dupont,\n\nJe voulais savoir si vous étiez disponible cette semaine pour discuter de mon mémoire.\n\nMerci beaucoup.\n---\nJe voulais savoir si\nvous étiez disponible"
+   },
+   {
+    "cid": "1c8b89a1",
+    "text": "Bonjour Monsieur Dupont,\n\nJe voulais savoir si vous seriez disponible cette semaine pour discuter de mon mémoire.\n\nMerci beaucoup.\n---\nJe voulais savoir si\nvous seriez disponible"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fp06/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Bonjour Madame, le chauffage dans ma chambre ne marche pas depuis trois jours. Est-ce que vous pouvez envoyer quelqu'un pour le réparer ? Merci.",
+  "candidates": [
+   {
+    "cid": "1eced8ef",
+    "text": "Bonjour Madame,\n\nLe chauffage de ma chambre ne fonctionne plus depuis trois jours. Serait-il possible d'envoyer quelqu'un pour le réparer ?\n\nMerci d'avance,\n---\nne fonctionne plus\nSerait-il possible"
+   },
+   {
+    "cid": "e5f0050a",
+    "text": "Bonjour Madame,\n\nLe chauffage de ma chambre ne fonctionne plus depuis trois jours. Serait-il possible de faire passer quelqu'un pour le réparer ?\n\nMerci d'avance.\n---\nSerait-il possible de\nfaire passer quelqu'un"
+   }
+  ],
+  "scene": "message to the landlord"
+ },
+ {
+  "item": "fp06/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Bonjour Madame, le chauffage dans ma chambre ne marche pas depuis trois jours. Est-ce que vous pouvez envoyer quelqu'un pour le réparer ? Merci.",
+  "candidates": [
+   {
+    "cid": "c5fa48cb",
+    "text": "Bonjour Madame,\n\nLe chauffage de ma chambre ne fonctionne plus depuis trois jours. Serait-il possible de faire venir quelqu’un pour le réparer ?\n\nMerci d’avance,\n---\nfaire venir quelqu’un"
+   },
+   {
+    "cid": "975b0781",
+    "text": "Bonjour Madame,\n\nLe chauffage de ma chambre est en panne depuis trois jours. Serait-il possible d'envoyer quelqu'un pour le réparer ?\n\nMerci d'avance.\n---\nest en panne\nSerait-il possible d'envoyer"
+   }
+  ],
+  "scene": "message to the landlord"
+ },
+ {
+  "item": "fp07/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Demain c'est mon anniversaire, je suis 25 ans ! Tu veux venir à ma fête samedi ?",
+  "candidates": [
+   {
+    "cid": "5ea4e354",
+    "text": "Demain c'est mon anniversaire, je fête mes 25 ans ! Ça te dit de venir à ma fête samedi ?\n---\nje fête mes 25 ans\nÇa te dit"
+   },
+   {
+    "cid": "8ba85033",
+    "text": "Demain, c'est mon anniversaire, je vais avoir 25 ans ! Ça te dit de venir à ma fête samedi ?\n---\nje vais avoir\nÇa te dit de"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp07/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Demain c'est mon anniversaire, je suis 25 ans ! Tu veux venir à ma fête samedi ?",
+  "candidates": [
+   {
+    "cid": "50c40f0c",
+    "text": "Demain, c'est mon anniversaire, j'ai 25 ans ! Ça te dit de venir à ma fête samedi ?\n---\nÇa te dit de"
+   },
+   {
+    "cid": "51d5290c",
+    "text": "Demain, c'est mon anniversaire, je vais avoir 25 ans ! Ça te dit de venir à ma fête samedi ?\n---\nje vais avoir 25 ans\nÇa te dit de venir"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp08/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Désolé pour la réponse tardive, j'étais occupé avec une deadline hier.",
+  "candidates": [
+   {
+    "cid": "05492d6d",
+    "text": "Désolé de répondre si tard, j'avais une deadline à tenir hier.\n---\nDésolé de répondre si tard\nune deadline à tenir"
+   },
+   {
+    "cid": "84b79f64",
+    "text": "Désolé de répondre si tard, j'avais une deadline à tenir hier.\n---\nune deadline à tenir"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp08/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Désolé pour la réponse tardive, j'étais occupé avec une deadline hier.",
+  "candidates": [
+   {
+    "cid": "3d50473a",
+    "text": "Désolé de répondre si tard, j'avais une deadline à tenir hier.\n---\nune deadline à tenir"
+   },
+   {
+    "cid": "39ebc8e4",
+    "text": "Désolé de répondre si tard, j'avais une deadline à tenir hier.\n---\nune deadline à tenir"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp09/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Il faut que je vais à la banque avant 17h, on peut se voir après ?",
+  "candidates": [
+   {
+    "cid": "def6f1b9",
+    "text": "Faut que je passe à la banque avant 17 h, on peut se capter après ?\n---\npasse à la banque\nse capter"
+   },
+   {
+    "cid": "37bf87d0",
+    "text": "Je dois passer à la banque avant 17 h. On peut se voir après ?\n---\npasser à la banque"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp09/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Il faut que je vais à la banque avant 17h, on peut se voir après ?",
+  "candidates": [
+   {
+    "cid": "ccef948f",
+    "text": "Je dois aller à la banque avant 17 h, on peut se voir après ?\n---\nJe dois aller"
+   },
+   {
+    "cid": "3cc7717e",
+    "text": "Il faut que j’aille à la banque avant 17 h. On peut se retrouver après ?\n---\nse retrouver après"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp10/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Est-ce que tu peux m'envoyer le fichier encore ? Je ne l'ai pas reçu.",
+  "candidates": [
+   {
+    "cid": "9a8d321f",
+    "text": "Tu peux me renvoyer le fichier, stp ? Je l'ai pas reçu.\n---\nme renvoyer le fichier"
+   },
+   {
+    "cid": "ef39fc92",
+    "text": "Tu peux me renvoyer le fichier stp ? Je l'ai pas reçu.\n---\nme renvoyer le fichier"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp10/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Est-ce que tu peux m'envoyer le fichier encore ? Je ne l'ai pas reçu.",
+  "candidates": [
+   {
+    "cid": "3e5585e4",
+    "text": "Est-ce que tu peux me renvoyer le fichier ? Je l'ai pas reçu.\n---\nme renvoyer le fichier"
+   },
+   {
+    "cid": "6ed22dda",
+    "text": "Tu peux me renvoyer le fichier ? Je l'ai pas reçu.\n---\nme renvoyer le fichier"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp11/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Hier j'ai allé au marché et j'ai acheté beaucoup des légumes.",
+  "candidates": [
+   {
+    "cid": "cc992acf",
+    "text": "Hier, je suis allé au marché et j'ai acheté plein de légumes.\n---\nplein de légumes"
+   },
+   {
+    "cid": "a807b497",
+    "text": "Hier, je suis allé au marché et j'ai acheté plein de légumes.\n---\nplein de légumes"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp11/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Hier j'ai allé au marché et j'ai acheté beaucoup des légumes.",
+  "candidates": [
+   {
+    "cid": "f3b25cae",
+    "text": "Hier, je suis allé au marché et j’ai fait le plein de légumes.\n---\nfait le plein de légumes"
+   },
+   {
+    "cid": "642864cc",
+    "text": "Hier je suis allé au marché et j'ai acheté plein de légumes.\n---\nplein de légumes"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp12/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je pense que cette solution fait plus du sens que l'autre.",
+  "candidates": [
+   {
+    "cid": "851579ff",
+    "text": "Je pense que cette solution a plus de sens que l'autre.\n---\na plus de sens"
+   },
+   {
+    "cid": "deb281c6",
+    "text": "Je trouve que cette solution a plus de sens que l'autre.\n---\na plus de sens"
+   }
+  ],
+  "scene": "discussion with a classmate"
+ },
+ {
+  "item": "fp12/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je pense que cette solution fait plus du sens que l'autre.",
+  "candidates": [
+   {
+    "cid": "0abe2456",
+    "text": "Je pense que cette solution a plus de sens que l'autre.\n---\na plus de sens"
+   },
+   {
+    "cid": "64dda2f7",
+    "text": "Je pense que cette solution a plus de sens que l'autre.\n---\na plus de sens"
+   }
+  ],
+  "scene": "discussion with a classmate"
+ },
+ {
+  "item": "fp13/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Bonjour, je voudrais savoir si c'est possible de changer mon groupe de TD. J'ai un conflit d'horaire avec un autre cours le mardi matin.",
+  "candidates": [
+   {
+    "cid": "c78ec646",
+    "text": "Bonjour,\n\nJe voulais savoir si c'était possible de changer de groupe de TD. J'ai un autre cours en même temps le mardi matin.\n\nBonne journée,\n---\nchanger de groupe\nen même temps"
+   },
+   {
+    "cid": "d95e5106",
+    "text": "Bonjour,\n\nJe voulais savoir s'il serait possible de changer de groupe de TD. J'ai un autre cours sur le même créneau le mardi matin.\n\nBonne journée,\n---\nchanger de groupe\nsur le même créneau"
+   }
+  ],
+  "scene": "email to the university office"
+ },
+ {
+  "item": "fp13/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Bonjour, je voudrais savoir si c'est possible de changer mon groupe de TD. J'ai un conflit d'horaire avec un autre cours le mardi matin.",
+  "candidates": [
+   {
+    "cid": "73c92feb",
+    "text": "Bonjour,\n\nJe voudrais savoir s'il est possible de changer de groupe de TD. J'ai un autre cours au même moment le mardi matin.\n\nMerci d'avance,\n---\nchanger de groupe\nau même moment"
+   },
+   {
+    "cid": "6109822e",
+    "text": "Bonjour,\n\nJe voulais savoir s’il serait possible de changer de groupe de TD. J’ai un autre cours sur le même créneau le mardi matin.\n\nMerci d’avance,\n---\nchanger de groupe\nsur le même créneau"
+   }
+  ],
+  "scene": "email to the university office"
+ },
+ {
+  "item": "fp14/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "La problème c'est que je n'ai pas encore trouvé un appart.",
+  "candidates": [
+   {
+    "cid": "dc2f6427",
+    "text": "Le souci, c'est que j'ai pas encore trouvé d'appart.\n---\nLe souci, c'est que"
+   },
+   {
+    "cid": "813605f3",
+    "text": "Le problème, c'est que j'ai toujours pas trouvé d'appart.\n---\nj'ai toujours pas trouvé"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp14/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "La problème c'est que je n'ai pas encore trouvé un appart.",
+  "candidates": [
+   {
+    "cid": "7b6a67f9",
+    "text": "Le problème, c'est que j'ai toujours pas trouvé d'appart.\n---\nj'ai toujours pas trouvé"
+   },
+   {
+    "cid": "f27b4ca9",
+    "text": "Le problème, c'est que j'ai toujours pas trouvé d'appart.\n---\nj'ai toujours pas trouvé"
+   }
+  ],
+  "scene": "texting a friend"
+ }
+]

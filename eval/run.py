@@ -10,7 +10,10 @@ import argparse, json, os, re, subprocess, sys, time, urllib.request, urllib.err
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROMPTS = os.environ.get("SAYSO_PROMPTS", os.path.join(ROOT, "prompts"))
+# SAYSO_EVAL_LANG=fr: French prompts (prompts/fr), French items (eval/fr/items.json), results in eval/results/fr.
+LANG = os.environ.get("SAYSO_EVAL_LANG", "en")
+PROMPTS = os.environ.get("SAYSO_PROMPTS", os.path.join(ROOT, "prompts", *([LANG] if LANG != "en" else [])))
+RESULTS = os.path.join(ROOT, "eval", "results", *([LANG] if LANG != "en" else []))
 
 
 def read(name):
@@ -164,7 +167,8 @@ def main():
     ap.add_argument("--effort", default="none", help="reasoning effort; '' to omit")
     ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--retry", action="store_true", help="rerun only the failed records of an existing <tag>.jsonl")
-    ap.add_argument("--sets", default="dataset.json,holdout.json", help="comma-separated item files in eval/")
+    ap.add_argument("--sets", default="dataset.json,holdout.json" if LANG == "en" else f"{LANG}/items.json",
+                    help="comma-separated item files in eval/")
     a = ap.parse_args()
 
     data = {}
@@ -183,8 +187,8 @@ def main():
 
     key = api_key() if any(not m.startswith("claude") for m in a.models) else ""
     claude_key = os.environ.get("SAYSO_CLAUDE_KEY", "")
-    os.makedirs(os.path.join(ROOT, "eval", "results"), exist_ok=True)
-    out_path = os.path.join(ROOT, "eval", "results", f"{a.tag}.jsonl")
+    os.makedirs(RESULTS, exist_ok=True)
+    out_path = os.path.join(RESULTS, f"{a.tag}.jsonl")
 
     def run(job):
         model, mode, style, it = job

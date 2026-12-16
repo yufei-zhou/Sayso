@@ -248,6 +248,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             let text = query["text"]
             if let text { panel.model.load(text: text, editable: nil) }
             if let mode = query["mode"].flatMap(Mode.init(rawValue:)) { panel.model.mode = mode }
+            if let language = query["lang"].flatMap(Language.init(rawValue:)) { panel.model.pick(language) }
             if let note = query["note"] { panel.model.note = note }
             panel.show(text: nil, editable: nil, takeFocus: false)
             if text != nil { panel.model.runSelection() }

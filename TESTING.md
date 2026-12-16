@@ -17,7 +17,7 @@ Everything here runs in the background (`open -g`), never touches the clipboard,
 4. When done: `pkill -x Sayso; open -g /Applications/Sayso.app` (a normal launch ignores every `sayso://` link).
 
 ## Hooks (`open -g "sayso://…"`, only with SAYSO_DEBUG_HOOKS=1)
-- `show?text=…&mode=polish|reply|zh&note=…` shows the panel without taking the keyboard and runs.
+- `show?text=…&mode=polish|reply|zh&lang=en|fr&note=…` shows the panel without taking the keyboard and runs.
 - `type?text=…` edits the input as if typed; `run`; `hide`; `key?k=n` (⌘N, ⌘1…);
   `keydown?code=36&mods=shift&focus=1` (a key press into the panel's focused view: 36 Return, 53 Esc, 48 Tab).
 - `state?path=…` writes the model and panel state as JSON; `snapshot?path=…` renders the panel to a PNG.

@@ -26,6 +26,8 @@ cp "$BIN" "$APP/Contents/MacOS/"
 cp Resources/Info.plist "$APP/Contents/"
 cp build/AppIcon.icns "$APP/Contents/Resources/"
 cp "$PROMPTS"/*.md "$APP/Contents/Resources/prompts/"
+mkdir -p "$APP/Contents/Resources/prompts/fr"
+cp "$PROMPTS"/fr/*.md "$APP/Contents/Resources/prompts/fr/"
 # A stable signing identity keeps the Input Monitoring, Accessibility and Keychain grants valid across rebuilds.
 if security find-identity -v -p codesigning | grep -q "$SIGN_ID"; then
   codesign --force --sign "$SIGN_ID" --identifier local.nano.Sayso "$APP"

@@ -70,6 +70,7 @@ final class PanelController: NSObject, NSWindowDelegate {
         case "1": model.pick(.polish)
         case "2": model.pick(.reply)
         case "3": model.pick(.zh)
+        case "l": model.toggleLanguage()
         case ",": AppDelegate.shared.showSettings()
         case "y": AppDelegate.shared.showHistory()
         case "r": model.run()
