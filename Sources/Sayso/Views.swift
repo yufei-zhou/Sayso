@@ -265,7 +265,7 @@ private struct VoiceColumn: View {
     private var tint: NSColor { voice == .sharp ? Theme.sharp : Theme.chill }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 7) {
             HStack(spacing: 8) {
                 HStack(spacing: 5) {
                     Image(systemName: voice == .sharp ? "sparkle" : "leaf")
@@ -339,7 +339,7 @@ private struct VoiceColumn: View {
         }
         .frame(maxWidth: .infinity, alignment: .topLeading)
         .padding(.horizontal, 20)
-        .padding(.top, 14)
+        .padding(.top, 10)
         .padding(.bottom, 20)
         .contentShape(Rectangle())
         .onHover { hovering = $0 }
