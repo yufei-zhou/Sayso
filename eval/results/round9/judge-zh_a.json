@@ -1,0 +1,594 @@
+[
+ {
+  "item": "hc01/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这周忙得脚不沾地，周末只想躺平。",
+  "candidates": [
+   {
+    "cid": "2937994d",
+    "text": "Been running around like crazy all week. This weekend I just wanna veg out.\n---\nrunning around like crazy\nveg out"
+   },
+   {
+    "cid": "c8df5db3",
+    "text": "This week's been insane, I've barely had a second to breathe. All I wanna do this weekend is lie around and do nothing.\n\n---\nbarely had a second to breathe\nlie around and do nothing"
+   }
+  ]
+ },
+ {
+  "item": "hc01/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这周忙得脚不沾地，周末只想躺平。",
+  "candidates": [
+   {
+    "cid": "21fdb33d",
+    "text": "This week was nonstop. All I want to do this weekend is crash and do absolutely nothing.\n---\nwas nonstop\ndo absolutely nothing"
+   },
+   {
+    "cid": "af9c4a4e",
+    "text": "I've been running around nonstop this week. All I want to do this weekend is lie around and do nothing.\n---\nrunning around nonstop\nlie around and do nothing"
+   }
+  ]
+ },
+ {
+  "item": "hc02/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "他说话老是绕弯子，听得我好累。",
+  "candidates": [
+   {
+    "cid": "97d989fb",
+    "text": "He never just says what he means, he always beats around the bush, and it's exhausting to listen to.\n\n---\nbeats around the bush\nit's exhausting to listen to"
+   },
+   {
+    "cid": "617b9b0e",
+    "text": "He's always beating around the bush. It's honestly so draining to listen to.\n---\nbeating around the bush\nso draining"
+   }
+  ]
+ },
+ {
+  "item": "hc02/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "他说话老是绕弯子，听得我好累。",
+  "candidates": [
+   {
+    "cid": "05f4ce76",
+    "text": "He never just says what he means, and listening to him is exhausting.\n---\nnever just says what he means\nexhausting"
+   },
+   {
+    "cid": "8d8f73db",
+    "text": "He never just gets to the point. It's exhausting to listen to.\n---\ngets to the point\nIt's exhausting"
+   }
+  ]
+ },
+ {
+  "item": "hc03/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "别急，慢慢来，我们时间还够。",
+  "candidates": [
+   {
+    "cid": "b774a28c",
+    "text": "No rush, take your time. We've got plenty of time.\n---\nNo rush\nplenty of time"
+   },
+   {
+    "cid": "6958c7f3",
+    "text": "No rush, take your time. We've got plenty of time.\n---\nNo rush\nWe've got plenty of time"
+   }
+  ]
+ },
+ {
+  "item": "hc03/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "别急，慢慢来，我们时间还够。",
+  "candidates": [
+   {
+    "cid": "6544ec4b",
+    "text": "No rush, take your time. We've got plenty of time.\n---\nNo rush\ntake your time"
+   },
+   {
+    "cid": "909e553e",
+    "text": "No rush, take your time. We've got plenty of time.\n---\nNo rush\nWe've got plenty of time"
+   }
+  ]
+ },
+ {
+  "item": "hc04/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个价格也太离谱了吧，我不买了。",
+  "candidates": [
+   {
+    "cid": "3b7e4ca5",
+    "text": "Okay, this price is just ridiculous. Yeah, I'm gonna pass.\n---\njust ridiculous\nI'm gonna pass"
+   },
+   {
+    "cid": "1d2bfc27",
+    "text": "That price is insane, I'm not getting it.\n---\nThat price is insane\nI'm not getting it"
+   }
+  ]
+ },
+ {
+  "item": "hc04/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个价格也太离谱了吧，我不买了。",
+  "candidates": [
+   {
+    "cid": "229e96d8",
+    "text": "That price is just ridiculous. Yeah, I'll pass.\n---\njust ridiculous\nI'll pass"
+   },
+   {
+    "cid": "719e61d3",
+    "text": "That price is ridiculous. I'm out.\n---\nThat price is ridiculous\nI'm out"
+   }
+  ]
+ },
+ {
+  "item": "hc05/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我就随口一说，你别当真。",
+  "candidates": [
+   {
+    "cid": "9ba4783b",
+    "text": "Just saying, don't take it seriously.\n\n---\nJust saying\ntake it seriously"
+   },
+   {
+    "cid": "6b903b0d",
+    "text": "I was just saying, don't take it too seriously.\n---\nI was just saying\ndon't take it too seriously"
+   }
+  ]
+ },
+ {
+  "item": "hc05/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我就随口一说，你别当真。",
+  "candidates": [
+   {
+    "cid": "525f662f",
+    "text": "I was just throwing that out there, so don't read too much into it.\n---\nthrowing that out there\nread too much into it"
+   },
+   {
+    "cid": "31511bf3",
+    "text": "Just thinking out loud, don't take it seriously.\n---\nthinking out loud\ntake it seriously"
+   }
+  ]
+ },
+ {
+  "item": "hc06/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这次面试我觉得稳了。",
+  "candidates": [
+   {
+    "cid": "bc0d5c20",
+    "text": "I think I nailed that interview, not gonna lie.\n---\nnailed that interview\nnot gonna lie"
+   },
+   {
+    "cid": "4e58f4c3",
+    "text": "I think I nailed this interview.\n---\nnailed this interview"
+   }
+  ]
+ },
+ {
+  "item": "hc06/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这次面试我觉得稳了。",
+  "candidates": [
+   {
+    "cid": "a0062cfb",
+    "text": "I think I nailed this interview.\n---\nI think I nailed"
+   },
+   {
+    "cid": "c4a5cb0d",
+    "text": "I think I nailed that interview.\n---\nnailed that interview"
+   }
+  ]
+ },
+ {
+  "item": "hc07/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "他俩最近好像在冷战。",
+  "candidates": [
+   {
+    "cid": "35fa80e4",
+    "text": "I think those two have been giving each other the silent treatment lately.\n---\ngiving each other the silent treatment"
+   },
+   {
+    "cid": "ab283b84",
+    "text": "Those two seem to be giving each other the silent treatment lately.\n---\ngiving each other the silent treatment"
+   }
+  ]
+ },
+ {
+  "item": "hc07/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "他俩最近好像在冷战。",
+  "candidates": [
+   {
+    "cid": "16e6e333",
+    "text": "Those two seem to be giving each other the silent treatment lately.\n---\ngiving each other the silent treatment"
+   },
+   {
+    "cid": "eb35e2ce",
+    "text": "Those two seem to be giving each other the silent treatment lately.\n---\ngiving each other the silent treatment"
+   }
+  ]
+ },
+ {
+  "item": "hc08/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "早知道会堵车，我就坐地铁了。",
+  "candidates": [
+   {
+    "cid": "97b4a377",
+    "text": "If I'd known there'd be this much traffic, I would've just taken the subway.\n---\nIf I'd known\nwould've just taken"
+   },
+   {
+    "cid": "256fdd1d",
+    "text": "Should've just taken the subway. Didn't know traffic was gonna be this bad.\n---\nShould've just taken\ntraffic was gonna be this bad"
+   }
+  ]
+ },
+ {
+  "item": "hc08/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "早知道会堵车，我就坐地铁了。",
+  "candidates": [
+   {
+    "cid": "1e9209c8",
+    "text": "If I'd known traffic was going to be this bad, I would've just taken the subway.\n---\nIf I'd known\nwould've just taken"
+   },
+   {
+    "cid": "87d26bb2",
+    "text": "If I'd known there'd be this much traffic, I would've just taken the subway.\n---\nI would've just taken\nthere'd be this much traffic"
+   }
+  ]
+ },
+ {
+  "item": "hc09/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个bug我修了一下午，结果是少了个分号，心态崩了。",
+  "candidates": [
+   {
+    "cid": "50bacd8c",
+    "text": "Spent the whole afternoon on this bug and it was just a missing semicolon. I'm so done, lol.\n---\nSpent the whole afternoon on\nI'm so done"
+   },
+   {
+    "cid": "615fd669",
+    "text": "Spent all afternoon on this bug and it turns out I was just missing a semicolon. I'm losing it 😭\n---\nit turns out\nI'm losing it"
+   }
+  ]
+ },
+ {
+  "item": "hc09/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个bug我修了一下午，结果是少了个分号，心态崩了。",
+  "candidates": [
+   {
+    "cid": "81801b46",
+    "text": "I spent the entire afternoon fighting this bug, and it turned out to be a missing semicolon. I'm losing my mind.\n---\nit turned out to be\nI'm losing my mind"
+   },
+   {
+    "cid": "ed3c76c5",
+    "text": "I spent the whole afternoon on this bug, and it turned out to be a missing semicolon. I'm done.\n---\nturned out to be\nI'm done"
+   }
+  ]
+ },
+ {
+  "item": "hc10/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "谢谢你帮我这么大的忙，改天请你吃饭。",
+  "candidates": [
+   {
+    "cid": "8e980a75",
+    "text": "Thanks so much for helping me out like this. Dinner's on me sometime.\n\n---\nDinner's on me\nhelping me out"
+   },
+   {
+    "cid": "1665db9d",
+    "text": "Thank you so much for helping me out, I really owe you one. Let me treat you to dinner sometime!\n---\nI really owe you one\ntreat you to dinner"
+   }
+  ]
+ },
+ {
+  "item": "hc10/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "谢谢你帮我这么大的忙，改天请你吃饭。",
+  "candidates": [
+   {
+    "cid": "b08eab2c",
+    "text": "Thank you, you really came through for me on this one. I owe you dinner.\n---\ncame through for me\nI owe you dinner"
+   },
+   {
+    "cid": "45654325",
+    "text": "I really appreciate the huge favor. Dinner's on me sometime soon.\n---\nDinner's on me\nhuge favor"
+   }
+  ]
+ },
+ {
+  "item": "sc01/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我今天状态不太好，脑子转不动。",
+  "candidates": [
+   {
+    "cid": "77e84d7d",
+    "text": "I'm kinda out of it today. My brain's just not working.\n---\nout of it\nbrain's just not working"
+   },
+   {
+    "cid": "fb1e785b",
+    "text": "I'm kinda off today, my brain's just not working.\n---\nkinda off today\nmy brain's just not working"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc01/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我今天状态不太好，脑子转不动。",
+  "candidates": [
+   {
+    "cid": "d912357f",
+    "text": "I'm a bit off today. My brain just isn't cooperating.\n---\na bit off today\nisn't cooperating"
+   },
+   {
+    "cid": "a449c31b",
+    "text": "I'm not firing on all cylinders today. My brain's just not working.\n---\nfiring on all cylinders\nnot working"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc02/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "别提了，今天倒霉透了。",
+  "candidates": [
+   {
+    "cid": "9832d652",
+    "text": "Don't even get me started, today has been the worst.\n---\nDon't even get me started\nthe worst"
+   },
+   {
+    "cid": "ffd9abfc",
+    "text": "Ugh, don't even get me started. I've had the worst luck today.\n---\ndon't even get me started\nhad the worst luck"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc02/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "别提了，今天倒霉透了。",
+  "candidates": [
+   {
+    "cid": "cc006ba1",
+    "text": "Ugh, don't even ask. Nothing has gone my way today.\n---\ndon't even ask\ngone my way"
+   },
+   {
+    "cid": "af092caa",
+    "text": "Don't even get me started, today has been a total disaster.\n---\nDon't even get me started\ntotal disaster"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc03/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我有点纠结，不知道该选哪个。",
+  "candidates": [
+   {
+    "cid": "24389440",
+    "text": "I'm kinda torn, idk which one to go with.\n---\nkinda torn\nwhich one to go with"
+   },
+   {
+    "cid": "6966c6e3",
+    "text": "I'm kinda torn, I can't decide which one to pick.\n---\nI'm kinda torn\ncan't decide which one"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc03/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我有点纠结，不知道该选哪个。",
+  "candidates": [
+   {
+    "cid": "d6a8e5ec",
+    "text": "I'm torn. I honestly can't decide which one to pick.\n---\nI'm torn\ncan't decide"
+   },
+   {
+    "cid": "feb75505",
+    "text": "I'm a little torn. I can't decide which one to go with.\n---\nI'm a little torn\nwhich one to go with"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "sc04/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "这个东西性价比很高，强烈推荐。",
+  "candidates": [
+   {
+    "cid": "d595dc3d",
+    "text": "Honestly, this is such a good deal for the price. Highly recommend!\n\n---\ngood deal for the price\nHighly recommend"
+   },
+   {
+    "cid": "f1912f19",
+    "text": "You get so much bang for your buck with this thing. Highly recommend!\n---\nbang for your buck\nHighly recommend"
+   }
+  ],
+  "scene": "recommending something to a friend"
+ },
+ {
+  "item": "sc04/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "这个东西性价比很高，强烈推荐。",
+  "candidates": [
+   {
+    "cid": "2c77da36",
+    "text": "It's a great value for the money. I highly recommend it.\n---\ngreat value for the money\nhighly recommend it"
+   },
+   {
+    "cid": "519164f4",
+    "text": "This thing is such a good value. Highly recommend it.\n---\ngood value\nHighly recommend"
+   }
+  ],
+  "scene": "recommending something to a friend"
+ },
+ {
+  "item": "sc05/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "你先忙，我不着急。",
+  "candidates": [
+   {
+    "cid": "2a06e73e",
+    "text": "Go do your thing, I'm in no rush.\n---\ndo your thing\nI'm in no rush"
+   },
+   {
+    "cid": "83ef8b21",
+    "text": "Take your time, no rush on my end.\n---\nTake your time\nno rush"
+   }
+  ],
+  "scene": "replying to a colleague"
+ },
+ {
+  "item": "sc05/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "你先忙，我不着急。",
+  "candidates": [
+   {
+    "cid": "2fb5ce98",
+    "text": "Go ahead and finish up, I'm in no rush.\n---\nin no rush\nfinish up"
+   },
+   {
+    "cid": "dea0788e",
+    "text": "Go take care of your thing. I'm in no rush.\n---\ntake care of\nI'm in no rush"
+   }
+  ],
+  "scene": "replying to a colleague"
+ },
+ {
+  "item": "sc06/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "随便吧，我都行。",
+  "candidates": [
+   {
+    "cid": "3655566b",
+    "text": "Whatever works, I'm good with anything.\n---\nWhatever works\nI'm good with"
+   },
+   {
+    "cid": "1ba73007",
+    "text": "Eh, whatever works. I'm good either way.\n---\nwhatever works\ngood either way"
+   }
+  ],
+  "scene": "deciding where to eat with friends"
+ },
+ {
+  "item": "sc06/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "随便吧，我都行。",
+  "candidates": [
+   {
+    "cid": "c4600079",
+    "text": "Whatever works for you, I'm fine with anything.\n---\nWhatever works for you\nI'm fine with anything"
+   },
+   {
+    "cid": "02fa45fe",
+    "text": "Up to you. I'm good with whatever.\n---\nUp to you\nI'm good with whatever"
+   }
+  ],
+  "scene": "deciding where to eat with friends"
+ },
+ {
+  "item": "sc07/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "我跟他不太熟，就见过一两次。",
+  "candidates": [
+   {
+    "cid": "dcd15c83",
+    "text": "I don't really know him that well. I've only met him like once or twice.\n---\ndon't really know him that well\nonce or twice"
+   },
+   {
+    "cid": "5a46c603",
+    "text": "I don't really know him that well, I've only met him once or twice.\n\n---\ndon't really know him\nonly met him once or twice"
+   }
+  ],
+  "scene": "talking about an acquaintance"
+ },
+ {
+  "item": "sc07/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "我跟他不太熟，就见过一两次。",
+  "candidates": [
+   {
+    "cid": "c8c6e618",
+    "text": "I don't really know him. I've only met him once or twice.\n---\nI don't really know him\nonly met him once or twice"
+   },
+   {
+    "cid": "db61e419",
+    "text": "I don't really know him. I've only met him in passing, once or twice.\n---\ndon't really know him\nin passing"
+   }
+  ],
+  "scene": "talking about an acquaintance"
+ },
+ {
+  "item": "sc08/chill",
+  "mode": "zh",
+  "style": "chill",
+  "input": "他说话总是拐弯抹角的，听得我很累。",
+  "candidates": [
+   {
+    "cid": "c6244c84",
+    "text": "He never just says what he means, and honestly it's exhausting trying to figure it out.\n---\nnever just says what he means\nexhausting"
+   },
+   {
+    "cid": "5bb96ee9",
+    "text": "He's always beating around the bush, and it's honestly exhausting to listen to.\n---\nbeating around the bush"
+   }
+  ],
+  "scene": "complaining to a friend"
+ },
+ {
+  "item": "sc08/sharp",
+  "mode": "zh",
+  "style": "sharp",
+  "input": "他说话总是拐弯抹角的，听得我很累。",
+  "candidates": [
+   {
+    "cid": "80ba846a",
+    "text": "He never just says what he means, and it wears me out trying to follow him.\n---\nnever just says what he means\nwears me out"
+   },
+   {
+    "cid": "17ca554e",
+    "text": "He can never just come out and say it. He's always talking around things, and it wears me out.\n---\ncome out and say it\nwears me out"
+   }
+  ],
+  "scene": "complaining to a friend"
+ }
+]

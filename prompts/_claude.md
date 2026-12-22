@@ -1,0 +1,1 @@
+Your answer is shown to the user exactly as you write it. Do any drafting and checking in your thinking, and write only the finished text, once: no second version, no correction, no comment on your own answer.

@@ -1,0 +1,917 @@
+[
+ {
+  "item": "hp01/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I'm agree that we need more time for testing.",
+  "candidates": [
+   {
+    "cid": "0047976f",
+    "text": "Yeah, I'm on the same page, we definitely need more time for testing.\n---\non the same page"
+   },
+   {
+    "cid": "bf3fd74f",
+    "text": "Yeah, I agree, we need more time for testing.\n---\nI agree"
+   },
+   {
+    "cid": "14fb36bf",
+    "text": "Yeah, I'm with you, we could definitely use more time for testing.\n---\nI'm with you\ncould definitely use"
+   }
+  ]
+ },
+ {
+  "item": "hp01/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I'm agree that we need more time for testing.",
+  "candidates": [
+   {
+    "cid": "f3d5fd12",
+    "text": "Agreed, we could definitely use more time for testing.\n---\ncould definitely use"
+   },
+   {
+    "cid": "9617c0e9",
+    "text": "Yeah, I agree. We could use more time for testing.\n---\nI agree\ncould use more time"
+   },
+   {
+    "cid": "a7f699ad",
+    "text": "I'm with you on that. We need more time for testing.\n---\nI'm with you on that"
+   }
+  ]
+ },
+ {
+  "item": "hp02/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Yesterday I lost my wallet, so I must to go to the police station today.",
+  "candidates": [
+   {
+    "cid": "7c0841bc",
+    "text": "I lost my wallet yesterday, so I've gotta head to the police station today 😩\n---\nI've gotta head to"
+   },
+   {
+    "cid": "5cd141be",
+    "text": "I lost my wallet yesterday, so I've gotta stop by the police station today.\n---\nstop by"
+   },
+   {
+    "cid": "28ff490e",
+    "text": "Lost my wallet yesterday, so I gotta go to the police station today.\n---\ngotta go to\nLost my wallet"
+   }
+  ]
+ },
+ {
+  "item": "hp02/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Yesterday I lost my wallet, so I must to go to the police station today.",
+  "candidates": [
+   {
+    "cid": "29a3483e",
+    "text": "I lost my wallet yesterday, so now I have to stop by the police station today and deal with that.\n---\nstop by\ndeal with that"
+   },
+   {
+    "cid": "f407bcbc",
+    "text": "I lost my wallet yesterday, so I have to go to the police station today.\n---\nhave to go to"
+   },
+   {
+    "cid": "b02f4edf",
+    "text": "I lost my wallet yesterday, so I've got to swing by the police station today.\n---\nI've got to\nswing by"
+   }
+  ]
+ },
+ {
+  "item": "hp03/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Do you mind to close the window? It's a bit cold.",
+  "candidates": [
+   {
+    "cid": "211cdc2e",
+    "text": "Mind closing the window? It's kinda chilly.\n---\nMind closing\nkinda chilly"
+   },
+   {
+    "cid": "47f2a329",
+    "text": "Do you mind closing the window? It's kinda cold in here.\n---\nDo you mind closing\nkinda cold in here"
+   },
+   {
+    "cid": "4ea127c3",
+    "text": "Hey, could you close the window? It's kinda chilly in here.\n---\nkinda chilly in here"
+   }
+  ]
+ },
+ {
+  "item": "hp03/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Do you mind to close the window? It's a bit cold.",
+  "candidates": [
+   {
+    "cid": "d5ba62c0",
+    "text": "Mind closing the window? It's a bit chilly.\n---\nMind closing the window\na bit chilly"
+   },
+   {
+    "cid": "3ada953c",
+    "text": "Would you mind closing the window? It's a little chilly in here.\n---\nWould you mind\na little chilly"
+   },
+   {
+    "cid": "28523125",
+    "text": "Would you mind closing the window? It's kind of cold in here.\n---\nWould you mind closing\nkind of cold in here"
+   }
+  ]
+ },
+ {
+  "item": "hp04/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "The movie was so touching that I almost cried, you should go to see it.",
+  "candidates": [
+   {
+    "cid": "c93dce53",
+    "text": "That movie got me so emotional I almost cried. You should go see it.\n---\ngot me so emotional\ngo see it"
+   },
+   {
+    "cid": "82560c8f",
+    "text": "That movie really hit me in the feels, I almost teared up ngl. You should definitely check it out.\n---\nteared up\ncheck it out"
+   },
+   {
+    "cid": "e0b8b68c",
+    "text": "That movie seriously got me, I almost teared up. You should totally go see it!\n---\nseriously got me\nteared up"
+   }
+  ]
+ },
+ {
+  "item": "hp04/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "The movie was so touching that I almost cried, you should go to see it.",
+  "candidates": [
+   {
+    "cid": "b869b2a7",
+    "text": "That movie really got to me. I was this close to crying. You've got to see it.\n---\nreally got to me\nthis close to crying"
+   },
+   {
+    "cid": "9123020e",
+    "text": "That movie really got to me. I was on the verge of tears. You have to go see it.\n---\nreally got to me\non the verge of tears"
+   },
+   {
+    "cid": "eb62af30",
+    "text": "That movie got me. I almost cried. You should go see it.\n---\ngot me\ngo see it"
+   }
+  ]
+ },
+ {
+  "item": "hp05/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Me and my roommate are planning a trip to Japan in next month.",
+  "candidates": [
+   {
+    "cid": "605d322f",
+    "text": "My roommate and I are gonna take a trip to Japan next month, we're working out the details rn.\n---\ntake a trip to\nworking out the details"
+   },
+   {
+    "cid": "7e8e7898",
+    "text": "So me and my roommate are putting together a trip to Japan next month.\n---\nputting together a trip"
+   },
+   {
+    "cid": "257c7744",
+    "text": "My roommate and I are heading to Japan next month!\n---\nheading to\nnext month"
+   }
+  ]
+ },
+ {
+  "item": "hp05/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Me and my roommate are planning a trip to Japan in next month.",
+  "candidates": [
+   {
+    "cid": "62d5f21a",
+    "text": "My roommate and I are putting together a trip to Japan for next month.\n---\nputting together a trip"
+   },
+   {
+    "cid": "24756b7c",
+    "text": "My roommate and I are putting together a trip to Japan for next month.\n---\nputting together a trip"
+   },
+   {
+    "cid": "473bbe3a",
+    "text": "My roommate and I are heading to Japan next month.\n---\nheading to\nnext month"
+   }
+  ]
+ },
+ {
+  "item": "hp06/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I have a good news for you!",
+  "candidates": [
+   {
+    "cid": "538be62e",
+    "text": "Got some good news for you!\n---\nGot some good news"
+   },
+   {
+    "cid": "6cec3bc7",
+    "text": "Hey, I've got some good news for you!\n---\nI've got some good news"
+   },
+   {
+    "cid": "8239f64a",
+    "text": "Got some good news for you!\n---\nGot some good news"
+   }
+  ]
+ },
+ {
+  "item": "hp06/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I have a good news for you!",
+  "candidates": [
+   {
+    "cid": "0de8f75c",
+    "text": "I've got good news for you!\n---\nI've got good news"
+   },
+   {
+    "cid": "2cf951f6",
+    "text": "I've got some good news for you!\n---\nI've got some good news"
+   },
+   {
+    "cid": "7daa5af5",
+    "text": "I've got some good news for you!\n---\nI've got some good news"
+   }
+  ]
+ },
+ {
+  "item": "hp07/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Sorry, I can't join today's call because I have a doctor appointment at 3pm.",
+  "candidates": [
+   {
+    "cid": "9f7ef529",
+    "text": "Sorry, I can't make today's call. I've got a doctor's appointment at 3.\n---\ncan't make today's call\nI've got a doctor's appointment"
+   },
+   {
+    "cid": "44a6054e",
+    "text": "Sorry, I can't make today's call, I've got a doctor's appointment at 3.\n---\ncan't make\nI've got"
+   },
+   {
+    "cid": "6488110d",
+    "text": "Sorry, I can't make today's call. I've got a doctor's appointment at 3.\n---\ncan't make\nI've got a"
+   }
+  ]
+ },
+ {
+  "item": "hp07/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Sorry, I can't join today's call because I have a doctor appointment at 3pm.",
+  "candidates": [
+   {
+    "cid": "91657762",
+    "text": "Sorry, I can't make today's call. I've got a doctor's appointment at 3.\n---\ncan't make today's call\nI've got"
+   },
+   {
+    "cid": "f9d430bb",
+    "text": "Sorry, I can't make today's call. I've got a doctor's appointment at 3.\n---\ncan't make\nI've got"
+   },
+   {
+    "cid": "0666d4c3",
+    "text": "Sorry, I can't make today's call. I've got a doctor's appointment at 3.\n---\ncan't make\nI've got a doctor's appointment"
+   }
+  ]
+ },
+ {
+  "item": "hp08/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "This is the most delicious pizza I have ever ate.",
+  "candidates": [
+   {
+    "cid": "acb4e17f",
+    "text": "This is the best pizza I've ever had, honestly.\n---\nthe best pizza I've ever had"
+   },
+   {
+    "cid": "ebdb6bb3",
+    "text": "Ngl, this is hands down the best pizza I've ever had.\n---\nhands down\nbest pizza I've ever had"
+   },
+   {
+    "cid": "b30cc500",
+    "text": "This is hands down the best pizza I've ever had.\n---\nhands down\nI've ever had"
+   }
+  ]
+ },
+ {
+  "item": "hp08/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "This is the most delicious pizza I have ever ate.",
+  "candidates": [
+   {
+    "cid": "47f08591",
+    "text": "This is hands down the best pizza I've ever had.\n---\nhands down\nI've ever had"
+   },
+   {
+    "cid": "4e6033cf",
+    "text": "This is hands down the best pizza I've ever had.\n---\nhands down"
+   },
+   {
+    "cid": "ba1043f9",
+    "text": "This is hands down the best pizza I've ever had.\n---\nhands down the best\nI've ever had"
+   }
+  ]
+ },
+ {
+  "item": "hp09/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Could you explain me how this function works?",
+  "candidates": [
+   {
+    "cid": "5df18030",
+    "text": "Can you walk me through how this function works?\n---\nwalk me through"
+   },
+   {
+    "cid": "44ac784d",
+    "text": "Could you walk me through how this function works?\n---\nwalk me through"
+   },
+   {
+    "cid": "ea8a64f9",
+    "text": "Hey, could you walk me through how this function works?\n---\nwalk me through"
+   }
+  ]
+ },
+ {
+  "item": "hp09/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Could you explain me how this function works?",
+  "candidates": [
+   {
+    "cid": "14fa9efd",
+    "text": "Could you walk me through how this function works?\n---\nwalk me through"
+   },
+   {
+    "cid": "672cb963",
+    "text": "Could you walk me through how this function works?\n---\nwalk me through"
+   },
+   {
+    "cid": "36373436",
+    "text": "Could you walk me through how this function works?\n---\nwalk me through"
+   }
+  ]
+ },
+ {
+  "item": "hp10/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I was very boring in the lecture so I played phone the whole time.",
+  "candidates": [
+   {
+    "cid": "6f814e73",
+    "text": "I was so bored in that lecture that I was on my phone the whole time, ngl.\n---\non my phone the whole time"
+   },
+   {
+    "cid": "ff3b7c64",
+    "text": "I was so bored in that lecture, I was just on my phone the whole time lol.\n---\non my phone\nthe whole time"
+   },
+   {
+    "cid": "316f3db1",
+    "text": "I was so bored in the lecture that I was on my phone the whole time.\n---\nso bored in the lecture that\non my phone the whole time"
+   }
+  ]
+ },
+ {
+  "item": "hp10/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I was very boring in the lecture so I played phone the whole time.",
+  "candidates": [
+   {
+    "cid": "e52e117a",
+    "text": "I was so bored in that lecture, I just sat on my phone the whole time.\n---\nsat on my phone"
+   },
+   {
+    "cid": "054f03cf",
+    "text": "I was bored out of my mind in the lecture, so I was on my phone the whole time.\n---\nbored out of my mind\non my phone"
+   },
+   {
+    "cid": "6207db1e",
+    "text": "I was so bored in that lecture that I was on my phone the entire time.\n---\nwas so bored\non my phone the entire time"
+   }
+  ]
+ },
+ {
+  "item": "hp11/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "We arrived to the airport two hours before the flight.",
+  "candidates": [
+   {
+    "cid": "5df983cd",
+    "text": "We got to the airport two hours before our flight.\n---\ngot to the airport"
+   },
+   {
+    "cid": "b870541f",
+    "text": "We got to the airport two hours before our flight.\n---\ngot to the airport\ntwo hours before"
+   },
+   {
+    "cid": "0463f46d",
+    "text": "We got to the airport two hours before our flight.\n---\ngot to the airport"
+   }
+  ]
+ },
+ {
+  "item": "hp11/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "We arrived to the airport two hours before the flight.",
+  "candidates": [
+   {
+    "cid": "44e72c97",
+    "text": "We got to the airport two hours ahead of our flight.\n---\ngot to the airport\nahead of our flight"
+   },
+   {
+    "cid": "e921eedb",
+    "text": "We got to the airport two hours before our flight.\n---\ngot to the airport\ntwo hours before"
+   },
+   {
+    "cid": "c9c3c71f",
+    "text": "We got to the airport two hours ahead of our flight.\n---\ngot to the airport\nahead of our flight"
+   }
+  ]
+ },
+ {
+  "item": "hp12/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Thanks for your help, it's very kind for you.",
+  "candidates": [
+   {
+    "cid": "ffcc2fa5",
+    "text": "Thanks so much for helping me out, that's really sweet of you!\n---\nhelping me out\nthat's really sweet of you"
+   },
+   {
+    "cid": "6db71bc7",
+    "text": "Thanks for the help, that's really nice of you.\n---\nthat's really nice of you\nThanks for the help"
+   },
+   {
+    "cid": "4d574fb0",
+    "text": "Thanks for helping me out, that's really sweet of you!\n---\nhelping me out\nsweet of you"
+   }
+  ]
+ },
+ {
+  "item": "hp12/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Thanks for your help, it's very kind for you.",
+  "candidates": [
+   {
+    "cid": "e9e40ebe",
+    "text": "Thanks for your help, that's really kind of you.\n---\nthat's really kind of you"
+   },
+   {
+    "cid": "04a7f893",
+    "text": "Thanks for your help, I really appreciate it.\n---\nI really appreciate it"
+   },
+   {
+    "cid": "f1c3754f",
+    "text": "Thanks for your help, that's really kind of you.\n---\nthat's really kind of you"
+   }
+  ]
+ },
+ {
+  "item": "hp13/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I'm thinking about whether I should accept the offer or not, it's a difficult decision.",
+  "candidates": [
+   {
+    "cid": "83f4f665",
+    "text": "I'm trying to figure out whether to take the offer or not. It's a tough call.\n---\ntake the offer\ntough call"
+   },
+   {
+    "cid": "fff3e6e5",
+    "text": "I'm still on the fence about the offer, tbh. It's a tough call.\n---\non the fence about\na tough call"
+   },
+   {
+    "cid": "ed4a9e81",
+    "text": "I'm kinda going back and forth on whether to take the offer. It's a tough call.\n---\ngoing back and forth\na tough call"
+   }
+  ]
+ },
+ {
+  "item": "hp13/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I'm thinking about whether I should accept the offer or not, it's a difficult decision.",
+  "candidates": [
+   {
+    "cid": "d4c13d35",
+    "text": "I'm trying to decide whether to take the offer. It's a tough call.\n---\ntake the offer\nIt's a tough call"
+   },
+   {
+    "cid": "6c825bae",
+    "text": "I'm going back and forth on whether to take the offer. It's a tough call.\n---\ngoing back and forth\ntough call"
+   },
+   {
+    "cid": "2c6c62d7",
+    "text": "I'm going back and forth on whether to take the offer. It's a tough call.\n---\ngoing back and forth on\na tough call"
+   }
+  ]
+ },
+ {
+  "item": "hp14/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Let me know if there's anything I can do to help.",
+  "candidates": [
+   {
+    "cid": "cbd32802",
+    "text": "Lmk if there's anything I can do to help.\n---\nLmk if there's anything"
+   },
+   {
+    "cid": "4ae09bb4",
+    "text": "If you need a hand with anything, just give me a shout.\n---\nneed a hand with\ngive me a shout"
+   },
+   {
+    "cid": "96666f81",
+    "text": "Lmk if I can help out with anything!\n\n---\nhelp out with"
+   }
+  ]
+ },
+ {
+  "item": "hp14/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Let me know if there's anything I can do to help.",
+  "candidates": [
+   {
+    "cid": "cf3f845b",
+    "text": "If there's anything I can do, just say the word.\n---\njust say the word"
+   },
+   {
+    "cid": "7fbcbdf4",
+    "text": "If there's anything I can do, just say the word.\n---\njust say the word"
+   },
+   {
+    "cid": "9525115a",
+    "text": "Tell me if there's anything I can do.\n---\nTell me if there's anything I can do"
+   }
+  ]
+ },
+ {
+  "item": "hp15/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I moved to Paris two years ago. At first I can't speak any French and everything was hard, but now I'm used to live here and I really enjoy it.",
+  "candidates": [
+   {
+    "cid": "79f6848f",
+    "text": "I moved to Paris two years ago. At first I couldn't speak a word of French and everything was a struggle, but now I'm used to living here and I'm really loving it.\n---\ncouldn't speak a word of\neverything was a struggle"
+   },
+   {
+    "cid": "9a850c4b",
+    "text": "I moved to Paris two years ago. At first I couldn't speak any French and everything was a struggle, but now I'm used to living here and I really love it.\n---\nat first\nused to living here"
+   },
+   {
+    "cid": "bf3bb097",
+    "text": "I moved to Paris two years ago. I couldn't speak a word of French at first and everything was a struggle, but I've gotten used to living here and I'm really loving it now.\n---\ncouldn't speak a word of\ngotten used to living here"
+   }
+  ]
+ },
+ {
+  "item": "hp15/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I moved to Paris two years ago. At first I can't speak any French and everything was hard, but now I'm used to live here and I really enjoy it.",
+  "candidates": [
+   {
+    "cid": "909dad33",
+    "text": "I moved to Paris two years ago. At first I didn't speak a word of French and everything was a struggle, but I've settled in now and I really love it here.\n---\ndidn't speak a word of\nsettled in"
+   },
+   {
+    "cid": "b2dbf6a7",
+    "text": "I moved to Paris two years ago. At first I couldn't speak a word of French and everything was a struggle, but now I'm used to living here and I'm really enjoying it.\n---\ncouldn't speak a word of\neverything was a struggle"
+   },
+   {
+    "cid": "9d754380",
+    "text": "I moved to Paris two years ago. At first I couldn't speak a word of French and everything was a struggle, but I've gotten used to living here and I really love it.\n\n---\ncouldn't speak a word of\ngotten used to living here"
+   }
+  ]
+ },
+ {
+  "item": "sp01/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Hi, I have a question about the pipeline, do you have time now? If no, I can wait.",
+  "candidates": [
+   {
+    "cid": "c7085ff5",
+    "text": "Hey, got a question about the pipeline. Do you have a sec? If not, no worries, I can wait.\n---\nDo you have a sec\nno worries"
+   },
+   {
+    "cid": "4cc42a46",
+    "text": "Hey, got a quick question about the pipeline. Do you have a sec? If not, no rush.\n---\nDo you have a sec\nno rush"
+   },
+   {
+    "cid": "43a0a506",
+    "text": "Hey, got a sec? I have a quick question about the pipeline. No rush if you're tied up rn.\n---\ngot a sec\nif you're tied up"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sp01/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Hi, I have a question about the pipeline, do you have time now? If no, I can wait.",
+  "candidates": [
+   {
+    "cid": "3ae132f9",
+    "text": "Hey, got a sec to talk about the pipeline? If not, no rush.\n---\ngot a sec\nno rush"
+   },
+   {
+    "cid": "c99f008d",
+    "text": "Hi, I have a question about the pipeline. Do you have a minute? If not, no rush.\n---\nDo you have a minute\nno rush"
+   },
+   {
+    "cid": "e51d86c8",
+    "text": "Hi, I've got a question about the pipeline. Do you have a few minutes? If not, no rush.\n---\nDo you have a few minutes\nno rush"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "sp02/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I finished the first version of the script, but there is still some problems with the edge cases. I will continue to fix it tomorrow.",
+  "candidates": [
+   {
+    "cid": "3eb0889b",
+    "text": "Got a first draft of the script done, but it's still kinda buggy with some edge cases. I'll pick it back up tomorrow.\n---\npick it back up\nfirst draft"
+   },
+   {
+    "cid": "68f317ab",
+    "text": "Finished the first version of the script, but there are still some issues with the edge cases. I'll keep working on it tomorrow.\n---\nFinished the first version\nkeep working on it"
+   },
+   {
+    "cid": "9852c7cb",
+    "text": "Got the first version of the script done, but it's still kinda choking on some edge cases. I'll pick it back up tomorrow.\n---\nchoking on\npick it back up"
+   }
+  ],
+  "scene": "status update in a team chat"
+ },
+ {
+  "item": "sp02/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I finished the first version of the script, but there is still some problems with the edge cases. I will continue to fix it tomorrow.",
+  "candidates": [
+   {
+    "cid": "b8844098",
+    "text": "The first draft of the script is done, but there are still a few edge cases to iron out. I'll pick it back up tomorrow.\n---\niron out\npick it back up"
+   },
+   {
+    "cid": "56965f16",
+    "text": "I've got a first version of the script done, but it's still tripping up on some edge cases. I'll pick it back up tomorrow.\n---\ntripping up on\npick it back up"
+   },
+   {
+    "cid": "0c66133f",
+    "text": "I've got the first version of the script done, but there are still some edge cases that don't work. I'll pick it back up tomorrow.\n---\ngot the first version of the script done\npick it back up"
+   }
+  ],
+  "scene": "status update in a team chat"
+ },
+ {
+  "item": "sp03/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I don't agree with this approach, because it will make the code more complicated and difficult to maintain.",
+  "candidates": [
+   {
+    "cid": "4ed74fc8",
+    "text": "I'm not really sold on this approach tbh. It's gonna make the code more complicated and a pain to maintain.\n---\nnot really sold on\na pain to maintain"
+   },
+   {
+    "cid": "5ecb6f6d",
+    "text": "I'm not really sold on this approach, tbh. It's gonna make the code more complicated and a pain to maintain.\n---\nnot really sold on\na pain to maintain"
+   },
+   {
+    "cid": "3ecf2778",
+    "text": "Not sure about this approach, tbh. It'll make the code way more complicated and harder to maintain.\n---\nNot sure about\nharder to maintain"
+   }
+  ],
+  "scene": "disagreeing in a team discussion"
+ },
+ {
+  "item": "sp03/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I don't agree with this approach, because it will make the code more complicated and difficult to maintain.",
+  "candidates": [
+   {
+    "cid": "d6c4f471",
+    "text": "I'm not sold on this approach. It'll overcomplicate the code and make it a pain to maintain.\n---\nI'm not sold on\na pain to maintain"
+   },
+   {
+    "cid": "52b19b95",
+    "text": "I'm not sold on this approach. It's going to make the code more complicated and a pain to maintain.\n---\nI'm not sold on\na pain to maintain"
+   },
+   {
+    "cid": "c784a5da",
+    "text": "I'm not sold on this approach. It'll make the code more complicated and harder to maintain.\n---\nI'm not sold on\nharder to maintain"
+   }
+  ],
+  "scene": "disagreeing in a team discussion"
+ },
+ {
+  "item": "sp04/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Sorry I didn't understand what you mean by 'ablation' here, can you explain more?",
+  "candidates": [
+   {
+    "cid": "e7a38a44",
+    "text": "Sorry, I'm not quite following what you mean by \"ablation\" here. Could you walk me through it a bit more?\n---\nnot quite following\nwalk me through it"
+   },
+   {
+    "cid": "ea6705db",
+    "text": "Sorry, I'm not following what you mean by \"ablation\" here. Can you explain a bit more?\n---\nI'm not following\nexplain a bit more"
+   },
+   {
+    "cid": "a8cea8fd",
+    "text": "Sorry, I'm not totally following what you mean by \"ablation\" here. Could you explain a bit more?\n---\nI'm not totally following\nexplain a bit more"
+   }
+  ],
+  "scene": "asking a colleague to clarify"
+ },
+ {
+  "item": "sp04/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Sorry I didn't understand what you mean by 'ablation' here, can you explain more?",
+  "candidates": [
+   {
+    "cid": "803759b1",
+    "text": "Sorry, I'm not following what you mean by \"ablation\" here. Could you unpack that a bit?\n---\nI'm not following\nunpack that a bit"
+   },
+   {
+    "cid": "4b2197aa",
+    "text": "Sorry, I'm not following what you mean by \"ablation\" here. Could you explain a bit more?\n---\nI'm not following\nCould you explain a bit more"
+   },
+   {
+    "cid": "726e023a",
+    "text": "Sorry, I'm not quite following what you mean by \"ablation\" here. Could you walk me through it?\n---\nnot quite following\nwalk me through it"
+   }
+  ],
+  "scene": "asking a colleague to clarify"
+ },
+ {
+  "item": "sp05/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Can we change the meeting to Thursday? I have a class conflict on Wednesday afternoon.",
+  "candidates": [
+   {
+    "cid": "79726adb",
+    "text": "Any chance we can move the meeting to Thursday? I've got a class on Wednesday afternoon.\n---\nAny chance we can\nI've got a class"
+   },
+   {
+    "cid": "23d047c7",
+    "text": "Would it be possible to move the meeting to Thursday? I've got a class that conflicts with it on Wednesday afternoon.\n---\nWould it be possible to\nmove the meeting to"
+   },
+   {
+    "cid": "232ea55a",
+    "text": "Any chance we could move the meeting to Thursday? I've got class Wednesday afternoon, so I can't make it then.\n---\nAny chance we could\ncan't make it"
+   }
+  ],
+  "scene": "rescheduling a meeting with a colleague"
+ },
+ {
+  "item": "sp05/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Can we change the meeting to Thursday? I have a class conflict on Wednesday afternoon.",
+  "candidates": [
+   {
+    "cid": "23cad92a",
+    "text": "Could we move the meeting to Thursday? I have a class on Wednesday afternoon.\n---\nmove the meeting to\nhave a class on"
+   },
+   {
+    "cid": "2617c00e",
+    "text": "Could we move the meeting to Thursday? I have a class that conflicts with it on Wednesday afternoon.\n---\nmove the meeting to\nconflicts with"
+   },
+   {
+    "cid": "2896b813",
+    "text": "Could we move the meeting to Thursday? I've got a class that clashes with it Wednesday afternoon.\n---\nCould we move\nclashes with it"
+   }
+  ],
+  "scene": "rescheduling a meeting with a colleague"
+ },
+ {
+  "item": "sp06/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I think there is a bug in your function, when the input is empty it will crash.",
+  "candidates": [
+   {
+    "cid": "c5e062f6",
+    "text": "Pretty sure there's a bug in your function. It crashes when the input is empty.\n---\nPretty sure there's a bug\nIt crashes when"
+   },
+   {
+    "cid": "44e10e7b",
+    "text": "I think your function has a bug. It'll crash if the input's empty.\n---\nhas a bug"
+   },
+   {
+    "cid": "840b352e",
+    "text": "I think there's a bug in your function. It blows up when the input's empty.\n---\nblows up when"
+   }
+  ],
+  "scene": "pointing out a bug to a colleague"
+ },
+ {
+  "item": "sp06/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "I think there is a bug in your function, when the input is empty it will crash.",
+  "candidates": [
+   {
+    "cid": "75de55a3",
+    "text": "I think there's a bug in your function. It crashes when the input is empty.\n---\nI think there's a bug in\nIt crashes when"
+   },
+   {
+    "cid": "396c6551",
+    "text": "I think there's a bug in your function. It blows up on empty input.\n---\nblows up\non empty input"
+   },
+   {
+    "cid": "dad34d50",
+    "text": "I think there's a bug in your function: it blows up when the input is empty.\n---\nblows up"
+   }
+  ],
+  "scene": "pointing out a bug to a colleague"
+ },
+ {
+  "item": "sp07/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Thanks for your help yesterday, it saved me a lot of times.",
+  "candidates": [
+   {
+    "cid": "b143d588",
+    "text": "Thanks for helping me out yesterday, you saved me a ton of time!\n---\nhelping me out\nsaved me a ton of time"
+   },
+   {
+    "cid": "e1137b29",
+    "text": "Thanks for helping me out yesterday, you seriously saved me a ton of time!\n---\nhelping me out\na ton of time"
+   },
+   {
+    "cid": "e99fe76a",
+    "text": "Thanks for your help yesterday, you saved me a ton of time.\n---\nsaved me a ton of time"
+   }
+  ],
+  "scene": "thanking a colleague"
+ },
+ {
+  "item": "sp07/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Thanks for your help yesterday, it saved me a lot of times.",
+  "candidates": [
+   {
+    "cid": "ff6dd585",
+    "text": "Thanks for your help yesterday, it saved me a ton of time.\n---\nsaved me a ton of time"
+   },
+   {
+    "cid": "d8584ad8",
+    "text": "Thanks for your help yesterday, you saved me a ton of time.\n---\nsaved me a ton of time"
+   },
+   {
+    "cid": "7b2ba62a",
+    "text": "Thanks for helping me out yesterday, you saved me a ton of time.\n---\nhelping me out\nsaved me a ton of time"
+   }
+  ],
+  "scene": "thanking a colleague"
+ },
+ {
+  "item": "sp08/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "I will be late for 10 minutes, please start without me.",
+  "candidates": [
+   {
+    "cid": "0bd06305",
+    "text": "Gonna be like 10 minutes late, so go ahead and start without me!\n---\ngo ahead and start"
+   },
+   {
+    "cid": "891f890e",
+    "text": "Gonna be like 10 minutes late, go ahead and start without me.\n---\ngonna be like 10 minutes late\ngo ahead and start without me"
+   },
+   {
+    "cid": "9139a574",
+    "text": "Running about 10 minutes late, go ahead and start without me.\n---\nRunning about 10 minutes late\ngo ahead and start"
+   }
+  ],
+  "scene": "message to the team before a meeting"
+ }
+]

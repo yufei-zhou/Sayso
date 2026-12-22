@@ -73,8 +73,9 @@ enum APIClient {
     /// request with a different beginning is answered at once. So each request starts with one of these invisible
     /// prefixes, picked at random, and a request that is slow to start gets a second try down another route.
     private static let routes = ["", "\n", "\n\n", " ", "  ", "\t", "\n\n\n", " \n"]
-    /// How long to wait for the first text before trying a second route (answers normally start in about 1 s).
-    private static let hedgeDelay: TimeInterval = 2.0
+    /// How long to wait for the first text before trying a second route. OpenAI normally starts in about 1 s; Claude
+    /// thinks first, for 1 s (English) to 2 s (French).
+    private static func hedgeDelay(_ provider: Provider) -> TimeInterval { provider == .openai ? 2 : 4 }
 
     /// Decides which of the two tries gets to deliver: the first one that has text.
     private actor Race {
@@ -110,6 +111,7 @@ enum APIClient {
         let body = requestBody(provider: provider, model: model, instructions: instructions, input: input)
         let prefixes = provider == .openai ? routes.shuffled() : ["", ""]
         let race = Race()
+        let hedgeDelay = hedgeDelay(provider)
 
         @Sendable func attempt(_ id: Int) async throws -> Outcome {
             do {
@@ -187,7 +189,6 @@ enum APIClient {
         let messages = input as? [[String: String]] ?? [["role": "user", "content": input as? String ?? ""]]
         var body: [String: Any] = ["model": model.id, "max_tokens": 4096, "system": instructions, "messages": messages,
                                    "stream": true, "output_config": ["effort": model.effort]]
-        if let thinking = model.thinking { body["thinking"] = ["type": thinking] }
         // If a safety check declines a harmless text, the API answers with another model instead of stopping.
         if model.id.hasPrefix("claude-opus") || model.id.hasPrefix("claude-sonnet") { body["fallbacks"] = "default" }
         return body

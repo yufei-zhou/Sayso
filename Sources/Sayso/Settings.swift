@@ -102,18 +102,16 @@ struct ModelOption: Identifiable, Hashable {
     let id: String
     let name: String
     let effort: String
-    /// Claude only: the `thinking` type to send (nil leaves the model's default).
-    var thinking: String? = nil
 
     static let openai = [
         ModelOption(id: "gpt-6.1-sol", name: "Sol", effort: "low"),
         ModelOption(id: "gpt-6.1-terra", name: "Terra", effort: "low"),
         ModelOption(id: "gpt-6-luna", name: "Luna", effort: "none"),
     ]
-    /// Thinking off: with adaptive thinking at low effort Claude sometimes drafts out loud in the answer. Opus (leaks)
-    /// and Haiku (broken format) were left out; see eval/README.md, round 8.
+    /// Sonnet 5.6 always thinks; `_claude.md` and medium effort keep its drafting out of the answer (at low it still
+    /// leaked). Opus 5.6 leaked too without being better, and Haiku broke the format; see eval/README.md, rounds 8 and 9.
     static let anthropic = [
-        ModelOption(id: "claude-sonnet-5-5", name: "Sonnet", effort: "low", thinking: "between_tools"),
+        ModelOption(id: "claude-sonnet-5-6", name: "Sonnet", effort: "medium"),
     ]
 
     static func options(for provider: Provider) -> [ModelOption] { provider == .openai ? openai : anthropic }
@@ -136,7 +134,9 @@ final class AppSettings: ObservableObject {
 
     private static func modelKey(_ provider: Provider) -> String { provider == .openai ? "model" : "model.\(provider.rawValue)" }
     private static func savedModel(_ provider: Provider) -> String {
-        UserDefaults.standard.string(forKey: modelKey(provider)) ?? ModelOption.options(for: provider)[0].id
+        // A model that is no longer offered (replaced by a newer one) falls back to the first.
+        let options = ModelOption.options(for: provider), saved = UserDefaults.standard.string(forKey: modelKey(provider))
+        return options.first { $0.id == saved }?.id ?? options[0].id
     }
 
     /// Called after a key is saved: switches to that key's provider and its remembered model.

@@ -21,8 +21,8 @@ def read(name):
         return f.read().strip()
 
 
-def build_prompt(mode, style):
-    """Compose task + voice + format; keep only lines tagged for this style."""
+def build_prompt(mode, style, claude=False):
+    """Compose task + voice + format (+ the Claude-only line, as in the app); keep only lines tagged for this style."""
     if style is None:
         return read("grammar.md")
     lines = []
@@ -33,7 +33,11 @@ def build_prompt(mode, style):
                 lines.append(m.group(2))
         else:
             lines.append(line)
-    return "\n".join(lines) + "\n\n" + read(f"_{style}.md") + "\n\n" + read("_format.md")
+    prompt = "\n".join(lines) + "\n\n" + read(f"_{style}.md") + "\n\n" + read("_format.md")
+    if claude:
+        with open(os.path.join(ROOT, "prompts", "_claude.md"), encoding="utf-8") as f:
+            prompt += "\n\n" + f.read().strip()
+    return prompt
 
 
 def build_input(mode, style, text):
@@ -194,7 +198,7 @@ def main():
         model, mode, style, it = job
         user = build_input(mode, style, user_turn(mode, it)) if style else it["text"]
         if model.startswith("claude"):
-            res = stream_claude(claude_key, model, build_prompt(mode, style), user)
+            res = stream_claude(claude_key, model, build_prompt(mode, style, claude=True), user)
         else:
             res = stream(key, model, build_prompt(mode, style), user, a.effort)
         return {"model": model, "mode": mode, "style": style or "grammar", "id": it["id"],

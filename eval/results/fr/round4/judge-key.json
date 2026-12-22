@@ -1,0 +1,1538 @@
+{
+ "835dbf2a": {
+  "cfg": "sonnet55",
+  "id": "fp01",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "c9a1eb2b": {
+  "cfg": "sonnet55",
+  "id": "fp01",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "ff65eeb3": {
+  "cfg": "sonnet55",
+  "id": "fp02",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "f275d3fb": {
+  "cfg": "sonnet55",
+  "id": "fp02",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "83cfc34c": {
+  "cfg": "sonnet55",
+  "id": "fp03",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "9345951c": {
+  "cfg": "sonnet55",
+  "id": "fp03",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "a018cf43": {
+  "cfg": "sonnet55",
+  "id": "fp04",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "dd128488": {
+  "cfg": "sonnet55",
+  "id": "fp04",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "2c8514b7": {
+  "cfg": "sonnet55",
+  "id": "fp05",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ac27ca44": {
+  "cfg": "sonnet55",
+  "id": "fp05",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "ef5a6f45": {
+  "cfg": "sonnet55",
+  "id": "fp06",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "4f67a2ae": {
+  "cfg": "sonnet55",
+  "id": "fp06",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "1bb2f5b2": {
+  "cfg": "sonnet55",
+  "id": "fp07",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "264549ee": {
+  "cfg": "sonnet55",
+  "id": "fp07",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "abe65916": {
+  "cfg": "sonnet55",
+  "id": "fp08",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "f8f59e6c": {
+  "cfg": "sonnet55",
+  "id": "fp08",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "288d4568": {
+  "cfg": "sonnet55",
+  "id": "fp09",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "38ecc628": {
+  "cfg": "sonnet55",
+  "id": "fp09",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "4e57f061": {
+  "cfg": "sonnet55",
+  "id": "fp10",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "6f6e7e5d": {
+  "cfg": "sonnet55",
+  "id": "fp10",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "324edf79": {
+  "cfg": "sonnet55",
+  "id": "fp11",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "644d82bc": {
+  "cfg": "sonnet55",
+  "id": "fp11",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "c04431ab": {
+  "cfg": "sonnet55",
+  "id": "fp12",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ebff320e": {
+  "cfg": "sonnet55",
+  "id": "fp12",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "2277a50d": {
+  "cfg": "sonnet55",
+  "id": "fp13",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "0384c489": {
+  "cfg": "sonnet55",
+  "id": "fp13",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "5e722bba": {
+  "cfg": "sonnet55",
+  "id": "fp14",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "3908662d": {
+  "cfg": "sonnet55",
+  "id": "fp14",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "f287d827": {
+  "cfg": "sonnet55",
+  "id": "fp15",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "18bd257c": {
+  "cfg": "sonnet55",
+  "id": "fp15",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "df42a96a": {
+  "cfg": "sonnet55",
+  "id": "fp16",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ecc0de88": {
+  "cfg": "sonnet55",
+  "id": "fp16",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "e3d1cfa4": {
+  "cfg": "sonnet55",
+  "id": "fp17",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "c693149d": {
+  "cfg": "sonnet55",
+  "id": "fp17",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "1fffa66e": {
+  "cfg": "sonnet55",
+  "id": "fp18",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "b5ad9416": {
+  "cfg": "sonnet55",
+  "id": "fp18",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "cb711a85": {
+  "cfg": "sonnet55",
+  "id": "fp19",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "84a71179": {
+  "cfg": "sonnet55",
+  "id": "fp19",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "411b1feb": {
+  "cfg": "sonnet55",
+  "id": "fp20",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "4abcc064": {
+  "cfg": "sonnet55",
+  "id": "fp20",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "f1ef0246": {
+  "cfg": "sonnet55",
+  "id": "fp21",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "9a2193a7": {
+  "cfg": "sonnet55",
+  "id": "fp21",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "59d3d9cd": {
+  "cfg": "sonnet55",
+  "id": "fp22",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "3b21925b": {
+  "cfg": "sonnet55",
+  "id": "fp22",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "5990979d": {
+  "cfg": "sonnet55",
+  "id": "fp23",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "4b6a9fb4": {
+  "cfg": "sonnet55",
+  "id": "fp23",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "af00369e": {
+  "cfg": "sonnet55",
+  "id": "fp24",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "d5923834": {
+  "cfg": "sonnet55",
+  "id": "fp24",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "1f84827d": {
+  "cfg": "sonnet55",
+  "id": "fp25",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "d4ab5cdb": {
+  "cfg": "sonnet55",
+  "id": "fp25",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "56e9d858": {
+  "cfg": "sonnet55",
+  "id": "fp26",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "e01a0355": {
+  "cfg": "sonnet55",
+  "id": "fp26",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "2c3b5d1c": {
+  "cfg": "sonnet55",
+  "id": "fp27",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "3ead5475": {
+  "cfg": "sonnet55",
+  "id": "fp27",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "59c0a1a8": {
+  "cfg": "sonnet55",
+  "id": "fp28",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "df69b2a3": {
+  "cfg": "sonnet55",
+  "id": "fp28",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "55b7e5df": {
+  "cfg": "sonnet55",
+  "id": "fr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "7f31f9e3": {
+  "cfg": "sonnet55",
+  "id": "fr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "63662775": {
+  "cfg": "sonnet55",
+  "id": "fr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "e25b1e57": {
+  "cfg": "sonnet55",
+  "id": "fr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8b468db7": {
+  "cfg": "sonnet55",
+  "id": "fr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "ec607427": {
+  "cfg": "sonnet55",
+  "id": "fr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "edc2fc33": {
+  "cfg": "sonnet55",
+  "id": "fr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "cab63375": {
+  "cfg": "sonnet55",
+  "id": "fr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "2d91c15d": {
+  "cfg": "sonnet55",
+  "id": "fr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "82de5c2d": {
+  "cfg": "sonnet55",
+  "id": "fr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "6de33713": {
+  "cfg": "sonnet55",
+  "id": "fr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "11c6c6bb": {
+  "cfg": "sonnet55",
+  "id": "fr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "148fc410": {
+  "cfg": "sonnet55",
+  "id": "fr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "cbc769b7": {
+  "cfg": "sonnet55",
+  "id": "fr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "0dc3917b": {
+  "cfg": "sonnet55",
+  "id": "fr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "ff1bb820": {
+  "cfg": "sonnet55",
+  "id": "fr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "6d2129ea": {
+  "cfg": "sonnet55",
+  "id": "fr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f9c57bd0": {
+  "cfg": "sonnet55",
+  "id": "fr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "634742ad": {
+  "cfg": "sonnet55",
+  "id": "fr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "38bf0424": {
+  "cfg": "sonnet55",
+  "id": "fr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "2940c3b0": {
+  "cfg": "sonnet55",
+  "id": "fr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "d49650fc": {
+  "cfg": "sonnet55",
+  "id": "fr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "a3db28c4": {
+  "cfg": "sonnet55",
+  "id": "fr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "240bfca1": {
+  "cfg": "sonnet55",
+  "id": "fr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "70a933b1": {
+  "cfg": "sonnet55",
+  "id": "fr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "90cb75f9": {
+  "cfg": "sonnet55",
+  "id": "fr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "19d6ccab": {
+  "cfg": "sonnet55",
+  "id": "fr14",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "12645bea": {
+  "cfg": "sonnet55",
+  "id": "fr14",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "15be4728": {
+  "cfg": "sonnet55",
+  "id": "fr15",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "99cff54f": {
+  "cfg": "sonnet55",
+  "id": "fr15",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "fb1f1786": {
+  "cfg": "sonnet55",
+  "id": "fr16",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c3500097": {
+  "cfg": "sonnet55",
+  "id": "fr16",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5177ba63": {
+  "cfg": "sonnet55",
+  "id": "fr17",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "27b8768b": {
+  "cfg": "sonnet55",
+  "id": "fr17",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "485a5e7b": {
+  "cfg": "sonnet55",
+  "id": "fr18",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "acc65fa3": {
+  "cfg": "sonnet55",
+  "id": "fr18",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5cba7726": {
+  "cfg": "sonnet55",
+  "id": "fc01",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "92c07905": {
+  "cfg": "sonnet55",
+  "id": "fc01",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "5f3c0fbf": {
+  "cfg": "sonnet55",
+  "id": "fc02",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "93b1914f": {
+  "cfg": "sonnet55",
+  "id": "fc02",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "bef583e4": {
+  "cfg": "sonnet55",
+  "id": "fc03",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "be5d1f27": {
+  "cfg": "sonnet55",
+  "id": "fc03",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "eb9dc7e4": {
+  "cfg": "sonnet55",
+  "id": "fc04",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "e952ad04": {
+  "cfg": "sonnet55",
+  "id": "fc04",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "a83ef813": {
+  "cfg": "sonnet55",
+  "id": "fc05",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "f8173431": {
+  "cfg": "sonnet55",
+  "id": "fc05",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "5e992b00": {
+  "cfg": "sonnet55",
+  "id": "fc06",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "77fbe157": {
+  "cfg": "sonnet55",
+  "id": "fc06",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "ed2da8e7": {
+  "cfg": "sonnet55",
+  "id": "fc07",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "7211d375": {
+  "cfg": "sonnet55",
+  "id": "fc07",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "a007c30a": {
+  "cfg": "sonnet55",
+  "id": "fc08",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "9ee830a5": {
+  "cfg": "sonnet55",
+  "id": "fc08",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "75e8f38b": {
+  "cfg": "sonnet55",
+  "id": "fc09",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "85ca610b": {
+  "cfg": "sonnet55",
+  "id": "fc09",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "aa67279a": {
+  "cfg": "sonnet55",
+  "id": "fc10",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "4c056153": {
+  "cfg": "sonnet55",
+  "id": "fc10",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "60048656": {
+  "cfg": "sonnet55",
+  "id": "fc11",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "0be25d41": {
+  "cfg": "sonnet55",
+  "id": "fc11",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "0e1e25fe": {
+  "cfg": "sonnet55",
+  "id": "fc12",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "c8760d40": {
+  "cfg": "sonnet55",
+  "id": "fc12",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "05c063ee": {
+  "cfg": "sonnet55",
+  "id": "fc13",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "7e6ec55a": {
+  "cfg": "sonnet55",
+  "id": "fc13",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "1db983b0": {
+  "cfg": "sonnet55",
+  "id": "fc14",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "403398ed": {
+  "cfg": "sonnet55",
+  "id": "fc14",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "32b91684": {
+  "cfg": "sonnet55",
+  "id": "fc15",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "98bb7497": {
+  "cfg": "sonnet55",
+  "id": "fc15",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "1e9aa2b4": {
+  "cfg": "sonnet55",
+  "id": "fc16",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "4a2b411b": {
+  "cfg": "sonnet55",
+  "id": "fc16",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "9fbb7e24": {
+  "cfg": "sonnet55",
+  "id": "fc17",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "9c94d580": {
+  "cfg": "sonnet55",
+  "id": "fc17",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "8cfe7d21": {
+  "cfg": "sonnet55",
+  "id": "fc18",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "cc25003e": {
+  "cfg": "sonnet55",
+  "id": "fc18",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "f2db6d5e": {
+  "cfg": "sonnet56_med",
+  "id": "fp01",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "69a4a195": {
+  "cfg": "sonnet56_med",
+  "id": "fp01",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "c81dd69c": {
+  "cfg": "sonnet56_med",
+  "id": "fp02",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "e99d1448": {
+  "cfg": "sonnet56_med",
+  "id": "fp02",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "84f6babc": {
+  "cfg": "sonnet56_med",
+  "id": "fp03",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "0f6f812c": {
+  "cfg": "sonnet56_med",
+  "id": "fp03",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "528eb3de": {
+  "cfg": "sonnet56_med",
+  "id": "fp04",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "a520fc0c": {
+  "cfg": "sonnet56_med",
+  "id": "fp04",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "434dd032": {
+  "cfg": "sonnet56_med",
+  "id": "fp05",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "4cfa273e": {
+  "cfg": "sonnet56_med",
+  "id": "fp05",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "985ed21d": {
+  "cfg": "sonnet56_med",
+  "id": "fp06",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "652c1ce5": {
+  "cfg": "sonnet56_med",
+  "id": "fp06",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "0103bd9b": {
+  "cfg": "sonnet56_med",
+  "id": "fp07",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "dd7795c4": {
+  "cfg": "sonnet56_med",
+  "id": "fp07",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "f33eb857": {
+  "cfg": "sonnet56_med",
+  "id": "fp08",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "6ec6cb1d": {
+  "cfg": "sonnet56_med",
+  "id": "fp08",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "9e2baba1": {
+  "cfg": "sonnet56_med",
+  "id": "fp09",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "0175436d": {
+  "cfg": "sonnet56_med",
+  "id": "fp09",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "7074e0cb": {
+  "cfg": "sonnet56_med",
+  "id": "fp10",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "1bc62c9c": {
+  "cfg": "sonnet56_med",
+  "id": "fp10",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "ffe466db": {
+  "cfg": "sonnet56_med",
+  "id": "fp11",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ff9612fb": {
+  "cfg": "sonnet56_med",
+  "id": "fp11",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "ae25d16a": {
+  "cfg": "sonnet56_med",
+  "id": "fp12",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "744b5a2f": {
+  "cfg": "sonnet56_med",
+  "id": "fp12",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "d8b8a56c": {
+  "cfg": "sonnet56_med",
+  "id": "fp13",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ec17d303": {
+  "cfg": "sonnet56_med",
+  "id": "fp13",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "ad07fe64": {
+  "cfg": "sonnet56_med",
+  "id": "fp14",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "b741eb99": {
+  "cfg": "sonnet56_med",
+  "id": "fp14",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "bc12403d": {
+  "cfg": "sonnet56_med",
+  "id": "fp15",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "e09e74ae": {
+  "cfg": "sonnet56_med",
+  "id": "fp15",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "6d0265c1": {
+  "cfg": "sonnet56_med",
+  "id": "fp16",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "7f8b4a5a": {
+  "cfg": "sonnet56_med",
+  "id": "fp16",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "c50948d1": {
+  "cfg": "sonnet56_med",
+  "id": "fp17",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "729b7958": {
+  "cfg": "sonnet56_med",
+  "id": "fp17",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "68472f21": {
+  "cfg": "sonnet56_med",
+  "id": "fp18",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "c3da7615": {
+  "cfg": "sonnet56_med",
+  "id": "fp18",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "22530aeb": {
+  "cfg": "sonnet56_med",
+  "id": "fp19",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "83864ecc": {
+  "cfg": "sonnet56_med",
+  "id": "fp19",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "57a2611b": {
+  "cfg": "sonnet56_med",
+  "id": "fp20",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "d7aae952": {
+  "cfg": "sonnet56_med",
+  "id": "fp20",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "3a350d82": {
+  "cfg": "sonnet56_med",
+  "id": "fp21",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "a5069926": {
+  "cfg": "sonnet56_med",
+  "id": "fp21",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "7a440fea": {
+  "cfg": "sonnet56_med",
+  "id": "fp22",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "6a41b87f": {
+  "cfg": "sonnet56_med",
+  "id": "fp22",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "e57ea81a": {
+  "cfg": "sonnet56_med",
+  "id": "fp23",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "ba8b0fbc": {
+  "cfg": "sonnet56_med",
+  "id": "fp23",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "5091377a": {
+  "cfg": "sonnet56_med",
+  "id": "fp24",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "5d2a6fd8": {
+  "cfg": "sonnet56_med",
+  "id": "fp24",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "1609da88": {
+  "cfg": "sonnet56_med",
+  "id": "fp25",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "5daefcfe": {
+  "cfg": "sonnet56_med",
+  "id": "fp25",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "7ecec8c7": {
+  "cfg": "sonnet56_med",
+  "id": "fp26",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "348dcfac": {
+  "cfg": "sonnet56_med",
+  "id": "fp26",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "fd5a9de8": {
+  "cfg": "sonnet56_med",
+  "id": "fp27",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "7cb85760": {
+  "cfg": "sonnet56_med",
+  "id": "fp27",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "f2f33dbe": {
+  "cfg": "sonnet56_med",
+  "id": "fp28",
+  "style": "sharp",
+  "mode": "polish"
+ },
+ "9c258ae2": {
+  "cfg": "sonnet56_med",
+  "id": "fp28",
+  "style": "chill",
+  "mode": "polish"
+ },
+ "8ff82e0b": {
+  "cfg": "sonnet56_med",
+  "id": "fr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2c7de995": {
+  "cfg": "sonnet56_med",
+  "id": "fr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "80a677de": {
+  "cfg": "sonnet56_med",
+  "id": "fr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "dbb18860": {
+  "cfg": "sonnet56_med",
+  "id": "fr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "d05d5986": {
+  "cfg": "sonnet56_med",
+  "id": "fr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "575b3d0c": {
+  "cfg": "sonnet56_med",
+  "id": "fr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "9c8edf84": {
+  "cfg": "sonnet56_med",
+  "id": "fr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "4de7ae7e": {
+  "cfg": "sonnet56_med",
+  "id": "fr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "7ee3b238": {
+  "cfg": "sonnet56_med",
+  "id": "fr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "0652f53f": {
+  "cfg": "sonnet56_med",
+  "id": "fr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "03d2ffb6": {
+  "cfg": "sonnet56_med",
+  "id": "fr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "02fa95fa": {
+  "cfg": "sonnet56_med",
+  "id": "fr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e4e92b72": {
+  "cfg": "sonnet56_med",
+  "id": "fr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "81f260ae": {
+  "cfg": "sonnet56_med",
+  "id": "fr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f148447b": {
+  "cfg": "sonnet56_med",
+  "id": "fr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "b5da84d2": {
+  "cfg": "sonnet56_med",
+  "id": "fr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e4f2d0c7": {
+  "cfg": "sonnet56_med",
+  "id": "fr15",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1d843936": {
+  "cfg": "sonnet56_med",
+  "id": "fr15",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ee2ee2f6": {
+  "cfg": "sonnet56_med",
+  "id": "fr16",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "465614c5": {
+  "cfg": "sonnet56_med",
+  "id": "fr16",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ca5c11bf": {
+  "cfg": "sonnet56_med",
+  "id": "fr17",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1c03d3d8": {
+  "cfg": "sonnet56_med",
+  "id": "fr17",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f9b5afa5": {
+  "cfg": "sonnet56_med",
+  "id": "fr18",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c6210b2a": {
+  "cfg": "sonnet56_med",
+  "id": "fr18",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "996949c6": {
+  "cfg": "sonnet56_med",
+  "id": "fc01",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "285f4261": {
+  "cfg": "sonnet56_med",
+  "id": "fc01",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "6193c10d": {
+  "cfg": "sonnet56_med",
+  "id": "fc02",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "8df7c4fb": {
+  "cfg": "sonnet56_med",
+  "id": "fc02",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "344e98c1": {
+  "cfg": "sonnet56_med",
+  "id": "fc03",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "f41d7675": {
+  "cfg": "sonnet56_med",
+  "id": "fc03",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "31d6edbb": {
+  "cfg": "sonnet56_med",
+  "id": "fc04",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "39360b16": {
+  "cfg": "sonnet56_med",
+  "id": "fc04",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "dbcb0d07": {
+  "cfg": "sonnet56_med",
+  "id": "fc05",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "7e906473": {
+  "cfg": "sonnet56_med",
+  "id": "fc05",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "ed965f17": {
+  "cfg": "sonnet56_med",
+  "id": "fr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2b591ee0": {
+  "cfg": "sonnet56_med",
+  "id": "fr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "aa59cf63": {
+  "cfg": "sonnet56_med",
+  "id": "fr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "03879be4": {
+  "cfg": "sonnet56_med",
+  "id": "fr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "315f29d0": {
+  "cfg": "sonnet56_med",
+  "id": "fr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c2945f79": {
+  "cfg": "sonnet56_med",
+  "id": "fr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "62e55a91": {
+  "cfg": "sonnet56_med",
+  "id": "fr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "26ce94f0": {
+  "cfg": "sonnet56_med",
+  "id": "fr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "523326c9": {
+  "cfg": "sonnet56_med",
+  "id": "fr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "4aad5264": {
+  "cfg": "sonnet56_med",
+  "id": "fr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "bdc4116f": {
+  "cfg": "sonnet56_med",
+  "id": "fr14",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1f8671cf": {
+  "cfg": "sonnet56_med",
+  "id": "fr14",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ac517805": {
+  "cfg": "sonnet56_med",
+  "id": "fc06",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "7ec14f49": {
+  "cfg": "sonnet56_med",
+  "id": "fc06",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "19052c97": {
+  "cfg": "sonnet56_med",
+  "id": "fc07",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "c3d45c04": {
+  "cfg": "sonnet56_med",
+  "id": "fc07",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "f1448d2e": {
+  "cfg": "sonnet56_med",
+  "id": "fc08",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "a292b519": {
+  "cfg": "sonnet56_med",
+  "id": "fc08",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "aefa4fbf": {
+  "cfg": "sonnet56_med",
+  "id": "fc16",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "27da05ac": {
+  "cfg": "sonnet56_med",
+  "id": "fc17",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "45659f01": {
+  "cfg": "sonnet56_med",
+  "id": "fc17",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "b536c52d": {
+  "cfg": "sonnet56_med",
+  "id": "fc18",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "06980197": {
+  "cfg": "sonnet56_med",
+  "id": "fc18",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "ab33d676": {
+  "cfg": "sonnet56_med",
+  "id": "fc09",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "4cd6b844": {
+  "cfg": "sonnet56_med",
+  "id": "fc09",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "e5d2b568": {
+  "cfg": "sonnet56_med",
+  "id": "fc10",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "9e6bded0": {
+  "cfg": "sonnet56_med",
+  "id": "fc10",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "7291594d": {
+  "cfg": "sonnet56_med",
+  "id": "fc11",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "f2693466": {
+  "cfg": "sonnet56_med",
+  "id": "fc11",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "db0d06a7": {
+  "cfg": "sonnet56_med",
+  "id": "fc12",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "495e5039": {
+  "cfg": "sonnet56_med",
+  "id": "fc12",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "66abfd40": {
+  "cfg": "sonnet56_med",
+  "id": "fc13",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "86dbe206": {
+  "cfg": "sonnet56_med",
+  "id": "fc13",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "a97db980": {
+  "cfg": "sonnet56_med",
+  "id": "fc14",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "4648dd80": {
+  "cfg": "sonnet56_med",
+  "id": "fc14",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "ee50b8d6": {
+  "cfg": "sonnet56_med",
+  "id": "fc15",
+  "style": "sharp",
+  "mode": "zh"
+ },
+ "465cc0e2": {
+  "cfg": "sonnet56_med",
+  "id": "fc15",
+  "style": "chill",
+  "mode": "zh"
+ },
+ "6f2ef846": {
+  "cfg": "sonnet56_med",
+  "id": "fc16",
+  "style": "sharp",
+  "mode": "zh"
+ }
+}

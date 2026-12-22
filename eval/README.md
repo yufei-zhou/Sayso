@@ -151,6 +151,39 @@ date) and `[Name]` placeholders in emails (4); formal scenes passed only 75%. Op
 leaks. Both are 7–8% below Sol, outside the 5% rule, even though the judges are Claude models. **Default stays
 gpt-6.1-sol.** Claude stays supported with Sonnet (thinking off) as its model.
 
+## Round 9: Claude 5.6 (2026-12-22)
+Sonnet 5.5 → 5.6 for Claude keys. 5.6 rejects `between_tools` (thinking can't be turned off), so the round 8 setup had
+to change. Same sets as round 8, plus French, which Claude had not been tested on. Judges: Claude subagents, blind.
+
+Leaked drafts (a second version, "Hmm…", a note about the answer) decide the settings, English and French together:
+
+| claude-sonnet-5-6 | leaked | total p50 English / French |
+|---|---|---|
+| low | 4 of 384 French, 0 of 290 English | 1.0 s / 1.4 s |
+| low + `prompts/_claude.md` | 3 of 418 | 0.9 s / 1.3 s |
+| **medium + `prompts/_claude.md`** (shipped) | **0 of 546** | 1.3 s / 2.2 s |
+
+`_claude.md` alone looked perfect in its first 384 French runs and then leaked: rates near 1% need several hundred runs.
+
+Shipped setup vs Sonnet 5.5 (low, thinking off), same batch (`results/round9`, `results/fr/round4`):
+
+| | gate | native | learn | voice | score | difference (95% CI) |
+|---|---|---|---|---|---|---|
+| English 5.5 | 91% | 4.50 | 3.75 | 4.13 | 0.763 | |
+| **English 5.6** | 98% | 4.48 | 4.15 | 4.33 | **0.851** | +0.088 (+0.046…+0.133) |
+| French 5.5 | 88% | 4.34 | 4.05 | 4.38 | 0.741 | |
+| **French 5.6** | 98% | 4.58 | 4.31 | 4.58 | **0.884** | +0.142 (+0.088…+0.202) |
+
+By mode, English Polish +0.111, Reply +0.148, 中→En −0.004 (−0.060…+0.054, no change); French Polish +0.083, Reply
++0.274, 中→Fr +0.103. Grammar P / R: English 0.88 / 0.93 → 0.94 / 0.97, French 0.78 / 1.00 → 0.90 / 0.90 (one of the two
+French misses is only a boundary mismatch). A2 fit 4.52 → 4.43. Sol was not in this batch, so its 0.855 from round 8 is
+not directly comparable.
+
+Opus 5.6 (low, English only, no `_claude.md`): 0.819 against 0.826 for Sonnet 5.6 at the same setup (`round9/first`),
+and one leaked "Correction:" in 290. Not offered.
+
+The second-route timer waits 4 s for Claude (2 s for OpenAI): about 45% of French answers start after 2 s.
+
 ## French (2026-12-16)
 
 `SAYSO_EVAL_LANG=fr` points run.py, score.py, make_judge.py and aggregate_native.py at the French prompts

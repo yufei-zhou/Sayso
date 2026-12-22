@@ -65,7 +65,9 @@ enum Prompts {
             guard let match = line.wholeMatch(of: tag) else { return line }
             return match.output.1 == voice.rawValue ? String(match.output.2) : nil
         }.joined(separator: "\n")
-        return task + "\n\n" + read("_\(voice.rawValue).md", language) + "\n\n" + read("_format.md", language)
+        let prompt = task + "\n\n" + read("_\(voice.rawValue).md", language) + "\n\n" + read("_format.md", language)
+        // Claude always thinks, and now and then drafts out loud in the answer unless told not to (eval/README.md, round 9).
+        return Provider.current == .anthropic ? prompt + "\n\n" + read("_claude.md", .en) : prompt
     }
 
     /// Reply mode sends the received message and the user's optional note in a labelled form the prompt describes.
