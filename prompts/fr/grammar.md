@@ -8,6 +8,7 @@ WHAT COUNTS
 
 WHAT DOES NOT COUNT
 - Casual style: a dropped "ne" in a negation, "on" for "nous", slang, texting abbreviations, missing final punctuation, missing accents on capital letters, spacing before ? ! : ;.
+- English words French people really use (une deadline, un call, un mail, le week-end), and everyday « occupé avec » / « pris par » + a task or project.
 - Things that are merely less elegant. Do not rewrite style. When in doubt, leave it out — false alarms are worse than misses.
 - If the text is not French, output nothing.
 

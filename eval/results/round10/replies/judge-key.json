@@ -1,0 +1,1334 @@
+{
+ "f0d85d8c": {
+  "cfg": "sol61",
+  "id": "sr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "d26e8e0c": {
+  "cfg": "sol61",
+  "id": "sr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "61dca3a9": {
+  "cfg": "sol61",
+  "id": "sr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "81ff6055": {
+  "cfg": "sol61",
+  "id": "sr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ddf3a7d0": {
+  "cfg": "sol61",
+  "id": "sr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2e3fde83": {
+  "cfg": "sol61",
+  "id": "sr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "92c2a797": {
+  "cfg": "sol61",
+  "id": "sr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "5f222905": {
+  "cfg": "sol61",
+  "id": "sr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c04ce899": {
+  "cfg": "sol61",
+  "id": "sr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2741b7d4": {
+  "cfg": "sol61",
+  "id": "sr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "40af5c07": {
+  "cfg": "sol61",
+  "id": "sr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "dd0d1757": {
+  "cfg": "sol61",
+  "id": "sr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "639bc842": {
+  "cfg": "sol61",
+  "id": "sr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "d4130f89": {
+  "cfg": "sol61",
+  "id": "sr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "236ccba4": {
+  "cfg": "sol61",
+  "id": "sr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2afde0c1": {
+  "cfg": "sol61",
+  "id": "sr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c8050d24": {
+  "cfg": "sol61",
+  "id": "sr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a5a84092": {
+  "cfg": "sol61",
+  "id": "sr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "cb4a7519": {
+  "cfg": "sol61",
+  "id": "sr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "644d8a0c": {
+  "cfg": "sol61",
+  "id": "sr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "9d31879b": {
+  "cfg": "sol61",
+  "id": "sr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "97545e90": {
+  "cfg": "sol61",
+  "id": "sr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "26aa720b": {
+  "cfg": "sol61",
+  "id": "sr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "5ef580a4": {
+  "cfg": "sol61",
+  "id": "sr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b456242d": {
+  "cfg": "sol61",
+  "id": "sr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f5b20ab8": {
+  "cfg": "sol61",
+  "id": "sr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f4395bf9": {
+  "cfg": "sol61",
+  "id": "sr14",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "e72857e4": {
+  "cfg": "sol61",
+  "id": "sr14",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "0f4a0d58": {
+  "cfg": "sol61",
+  "id": "sr15",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "341c979d": {
+  "cfg": "sol61",
+  "id": "sr15",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8568e30c": {
+  "cfg": "sol61",
+  "id": "sr16",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "b523dbd5": {
+  "cfg": "sol61",
+  "id": "sr16",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "43c9d028": {
+  "cfg": "sol61",
+  "id": "sr17",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "b1d48f0e": {
+  "cfg": "sol61",
+  "id": "sr17",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b15ffc03": {
+  "cfg": "sol61",
+  "id": "sr18",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1fb01cf3": {
+  "cfg": "sol61",
+  "id": "sr18",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "fdc5bb3c": {
+  "cfg": "sol61",
+  "id": "sr19",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "ffd5e3a4": {
+  "cfg": "sol61",
+  "id": "sr19",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "690ada0c": {
+  "cfg": "sol61",
+  "id": "sr20",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "2d55fb02": {
+  "cfg": "sol61",
+  "id": "sr20",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "1c44795b": {
+  "cfg": "sol61",
+  "id": "sr21",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "553e2c80": {
+  "cfg": "sol61",
+  "id": "sr21",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e4f4aa6a": {
+  "cfg": "sol61",
+  "id": "sr22",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a70acb0e": {
+  "cfg": "sol61",
+  "id": "sr22",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "de6f6d19": {
+  "cfg": "sol61",
+  "id": "sr23",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "66c0646c": {
+  "cfg": "sol61",
+  "id": "sr23",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e89bfa4b": {
+  "cfg": "sol61",
+  "id": "sr24",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "06938497": {
+  "cfg": "sol61",
+  "id": "sr24",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "fb1f330d": {
+  "cfg": "sol61",
+  "id": "hr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8c5d189b": {
+  "cfg": "sol61",
+  "id": "hr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "910bd471": {
+  "cfg": "sol61",
+  "id": "hr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "4636a281": {
+  "cfg": "sol61",
+  "id": "hr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b05be6a4": {
+  "cfg": "sol61",
+  "id": "hr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "cd8d8451": {
+  "cfg": "sol61",
+  "id": "hr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8e23bb2b": {
+  "cfg": "sol61",
+  "id": "hr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "27389a88": {
+  "cfg": "sol61",
+  "id": "hr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "bf2bc440": {
+  "cfg": "sol61",
+  "id": "hr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "9a83d144": {
+  "cfg": "sol61",
+  "id": "hr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "0f0dbed4": {
+  "cfg": "sol61",
+  "id": "hr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "62aa31b0": {
+  "cfg": "sol61",
+  "id": "hr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "afadf76a": {
+  "cfg": "sol61",
+  "id": "hr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a9c15fe9": {
+  "cfg": "sol61",
+  "id": "hr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "cbd50ad0": {
+  "cfg": "sol61",
+  "id": "hr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "4e251e95": {
+  "cfg": "sol61",
+  "id": "hr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c2862555": {
+  "cfg": "sol61",
+  "id": "hr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f633df03": {
+  "cfg": "sol61",
+  "id": "hr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "933f668c": {
+  "cfg": "sol61",
+  "id": "hr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "cfb728fd": {
+  "cfg": "sol61",
+  "id": "hr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "7250743c": {
+  "cfg": "sol61",
+  "id": "hr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "027de912": {
+  "cfg": "sol61",
+  "id": "hr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8ac6a33d": {
+  "cfg": "sol61",
+  "id": "hr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "815996e8": {
+  "cfg": "sol61",
+  "id": "hr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "a3b0dadb": {
+  "cfg": "sol61",
+  "id": "hr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "e22ee9ab": {
+  "cfg": "sol61",
+  "id": "hr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5e86e53a": {
+  "cfg": "sol62",
+  "id": "sr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1b1ab85e": {
+  "cfg": "sol62",
+  "id": "sr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ddaae4e2": {
+  "cfg": "sol62",
+  "id": "sr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "06c1b544": {
+  "cfg": "sol62",
+  "id": "sr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "1f018ebb": {
+  "cfg": "sol62",
+  "id": "sr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f0f06fa5": {
+  "cfg": "sol62",
+  "id": "sr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c47ad9c6": {
+  "cfg": "sol62",
+  "id": "sr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "fbe98a00": {
+  "cfg": "sol62",
+  "id": "sr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "57964a2e": {
+  "cfg": "sol62",
+  "id": "sr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "82edfc5f": {
+  "cfg": "sol62",
+  "id": "sr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "0bb9ea03": {
+  "cfg": "sol62",
+  "id": "sr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f82f07aa": {
+  "cfg": "sol62",
+  "id": "sr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "3061b4fd": {
+  "cfg": "sol62",
+  "id": "sr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c6114665": {
+  "cfg": "sol62",
+  "id": "sr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "117de130": {
+  "cfg": "sol62",
+  "id": "sr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "93318051": {
+  "cfg": "sol62",
+  "id": "sr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "d047b9fb": {
+  "cfg": "sol62",
+  "id": "sr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f73db34b": {
+  "cfg": "sol62",
+  "id": "sr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f5c04708": {
+  "cfg": "sol62",
+  "id": "sr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "313b0e5b": {
+  "cfg": "sol62",
+  "id": "sr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c8df4213": {
+  "cfg": "sol62",
+  "id": "sr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "09136533": {
+  "cfg": "sol62",
+  "id": "sr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f9bcf3b0": {
+  "cfg": "sol62",
+  "id": "sr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "719ecf4a": {
+  "cfg": "sol62",
+  "id": "sr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b05ca76a": {
+  "cfg": "sol62",
+  "id": "sr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "b08a309f": {
+  "cfg": "sol62",
+  "id": "sr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "6cc281e6": {
+  "cfg": "sol62",
+  "id": "sr14",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "aa9d8ce5": {
+  "cfg": "sol62",
+  "id": "sr14",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5198afd0": {
+  "cfg": "sol62",
+  "id": "sr15",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "04aaa69e": {
+  "cfg": "sol62",
+  "id": "sr15",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f0d8604d": {
+  "cfg": "sol62",
+  "id": "sr16",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "396d87b0": {
+  "cfg": "sol62",
+  "id": "sr16",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "fbf9d2aa": {
+  "cfg": "sol62",
+  "id": "sr17",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "5ccea026": {
+  "cfg": "sol62",
+  "id": "sr17",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "24102a19": {
+  "cfg": "sol62",
+  "id": "sr18",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "fe46cb55": {
+  "cfg": "sol62",
+  "id": "sr18",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f41f2ac9": {
+  "cfg": "sol62",
+  "id": "sr19",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "16a98a45": {
+  "cfg": "sol62",
+  "id": "sr19",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "752de8a7": {
+  "cfg": "sol62",
+  "id": "sr20",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8961dc06": {
+  "cfg": "sol62",
+  "id": "sr20",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "dd2ff989": {
+  "cfg": "sol62",
+  "id": "sr21",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "25587b00": {
+  "cfg": "sol62",
+  "id": "sr21",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "43ccb2f3": {
+  "cfg": "sol62",
+  "id": "sr22",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "67bd1e45": {
+  "cfg": "sol62",
+  "id": "sr22",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "3d47de76": {
+  "cfg": "sol62",
+  "id": "sr23",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "fa8f3508": {
+  "cfg": "sol62",
+  "id": "sr23",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "3223a37a": {
+  "cfg": "sol62",
+  "id": "sr24",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "bebbca1f": {
+  "cfg": "sol62",
+  "id": "sr24",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "537ffffd": {
+  "cfg": "sol62",
+  "id": "hr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8dd6b340": {
+  "cfg": "sol62",
+  "id": "hr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c7200e9f": {
+  "cfg": "sol62",
+  "id": "hr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "786670c2": {
+  "cfg": "sol62",
+  "id": "hr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "4de0ccb3": {
+  "cfg": "sol62",
+  "id": "hr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "ccb512bc": {
+  "cfg": "sol62",
+  "id": "hr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "13a87668": {
+  "cfg": "sol62",
+  "id": "hr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "41a54239": {
+  "cfg": "sol62",
+  "id": "hr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "07127417": {
+  "cfg": "sol62",
+  "id": "hr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "fcc75144": {
+  "cfg": "sol62",
+  "id": "hr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "d0ea4388": {
+  "cfg": "sol62",
+  "id": "hr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "9dd77c4b": {
+  "cfg": "sol62",
+  "id": "hr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "65ed1336": {
+  "cfg": "sol62",
+  "id": "hr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "73312300": {
+  "cfg": "sol62",
+  "id": "hr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b7b86a2e": {
+  "cfg": "sol62",
+  "id": "hr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "3f7313d5": {
+  "cfg": "sol62",
+  "id": "hr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "9f90ac5c": {
+  "cfg": "sol62",
+  "id": "hr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "01326d98": {
+  "cfg": "sol62",
+  "id": "hr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c4eba5f5": {
+  "cfg": "sol62",
+  "id": "hr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "841d4b11": {
+  "cfg": "sol62",
+  "id": "hr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "eb3eea12": {
+  "cfg": "sol62",
+  "id": "hr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c8f1cda5": {
+  "cfg": "sol62",
+  "id": "hr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "49da4475": {
+  "cfg": "sol62",
+  "id": "hr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a1d5a588": {
+  "cfg": "sol62",
+  "id": "hr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "cca971f1": {
+  "cfg": "sol62",
+  "id": "hr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "539b7f08": {
+  "cfg": "sol62",
+  "id": "hr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "17b8725b": {
+  "cfg": "sol62med",
+  "id": "sr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "77e50749": {
+  "cfg": "sol62med",
+  "id": "sr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b883e8cc": {
+  "cfg": "sol62med",
+  "id": "sr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "05ec82dc": {
+  "cfg": "sol62med",
+  "id": "sr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "1a4b3423": {
+  "cfg": "sol62med",
+  "id": "sr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "99af78a5": {
+  "cfg": "sol62med",
+  "id": "sr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "211df451": {
+  "cfg": "sol62med",
+  "id": "sr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "da8cc657": {
+  "cfg": "sol62med",
+  "id": "sr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e488ee2b": {
+  "cfg": "sol62med",
+  "id": "sr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f6d41f0a": {
+  "cfg": "sol62med",
+  "id": "sr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "aa6980e9": {
+  "cfg": "sol62med",
+  "id": "sr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "96abbeb7": {
+  "cfg": "sol62med",
+  "id": "sr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "6af59f4b": {
+  "cfg": "sol62med",
+  "id": "sr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "bc2fe31c": {
+  "cfg": "sol62med",
+  "id": "sr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "23df457c": {
+  "cfg": "sol62med",
+  "id": "sr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "5a996e6d": {
+  "cfg": "sol62med",
+  "id": "sr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "26196db5": {
+  "cfg": "sol62med",
+  "id": "sr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "b5d014e4": {
+  "cfg": "sol62med",
+  "id": "sr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "4bf60349": {
+  "cfg": "sol62med",
+  "id": "sr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "9fdf7e5d": {
+  "cfg": "sol62med",
+  "id": "sr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8894aa10": {
+  "cfg": "sol62med",
+  "id": "sr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8e0d89b2": {
+  "cfg": "sol62med",
+  "id": "sr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "103d4c01": {
+  "cfg": "sol62med",
+  "id": "sr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "03f7f4c0": {
+  "cfg": "sol62med",
+  "id": "sr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "32a18693": {
+  "cfg": "sol62med",
+  "id": "sr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "f1e52ad7": {
+  "cfg": "sol62med",
+  "id": "sr13",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "b0e41734": {
+  "cfg": "sol62med",
+  "id": "sr14",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "42635101": {
+  "cfg": "sol62med",
+  "id": "sr14",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e2fc5075": {
+  "cfg": "sol62med",
+  "id": "sr15",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "17a6d786": {
+  "cfg": "sol62med",
+  "id": "sr15",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "170ae5b0": {
+  "cfg": "sol62med",
+  "id": "sr16",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8161b81f": {
+  "cfg": "sol62med",
+  "id": "sr16",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "55feb05a": {
+  "cfg": "sol62med",
+  "id": "sr17",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "3ca16b9e": {
+  "cfg": "sol62med",
+  "id": "sr17",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "4ca9bc0f": {
+  "cfg": "sol62med",
+  "id": "sr18",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "9839c41c": {
+  "cfg": "sol62med",
+  "id": "sr18",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e432bc47": {
+  "cfg": "sol62med",
+  "id": "sr19",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "0f7e1cf6": {
+  "cfg": "sol62med",
+  "id": "sr19",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "f37901a0": {
+  "cfg": "sol62med",
+  "id": "sr20",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a45e5774": {
+  "cfg": "sol62med",
+  "id": "sr20",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "defa54f2": {
+  "cfg": "sol62med",
+  "id": "sr21",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "8e9c961f": {
+  "cfg": "sol62med",
+  "id": "sr21",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "1ab27b6a": {
+  "cfg": "sol62med",
+  "id": "sr22",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "d4e3eecf": {
+  "cfg": "sol62med",
+  "id": "sr22",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "7ca40625": {
+  "cfg": "sol62med",
+  "id": "sr23",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "a4537915": {
+  "cfg": "sol62med",
+  "id": "sr23",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "d65d9f7a": {
+  "cfg": "sol62med",
+  "id": "sr24",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "dc9a095a": {
+  "cfg": "sol62med",
+  "id": "sr24",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e0faeae5": {
+  "cfg": "sol62med",
+  "id": "hr01",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "076572f3": {
+  "cfg": "sol62med",
+  "id": "hr01",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "e424f1c1": {
+  "cfg": "sol62med",
+  "id": "hr02",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "e13afea4": {
+  "cfg": "sol62med",
+  "id": "hr02",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "c0658cdf": {
+  "cfg": "sol62med",
+  "id": "hr03",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "69b9f5f9": {
+  "cfg": "sol62med",
+  "id": "hr03",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5e5c82c5": {
+  "cfg": "sol62med",
+  "id": "hr04",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "03c31c6a": {
+  "cfg": "sol62med",
+  "id": "hr04",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "61b10380": {
+  "cfg": "sol62med",
+  "id": "hr05",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "1ca8f23c": {
+  "cfg": "sol62med",
+  "id": "hr05",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "88f6c3c3": {
+  "cfg": "sol62med",
+  "id": "hr06",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "c4d864e6": {
+  "cfg": "sol62med",
+  "id": "hr06",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "039f4e52": {
+  "cfg": "sol62med",
+  "id": "hr07",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "ed991e9c": {
+  "cfg": "sol62med",
+  "id": "hr07",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "5256e329": {
+  "cfg": "sol62med",
+  "id": "hr08",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "45f35b3b": {
+  "cfg": "sol62med",
+  "id": "hr08",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "6af0bf96": {
+  "cfg": "sol62med",
+  "id": "hr09",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "86cdaa1a": {
+  "cfg": "sol62med",
+  "id": "hr09",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "8ca7185e": {
+  "cfg": "sol62med",
+  "id": "hr10",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "9ddd0799": {
+  "cfg": "sol62med",
+  "id": "hr10",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "804d3957": {
+  "cfg": "sol62med",
+  "id": "hr11",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "79a6cdaa": {
+  "cfg": "sol62med",
+  "id": "hr11",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "ed6c21a0": {
+  "cfg": "sol62med",
+  "id": "hr12",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "5ddae442": {
+  "cfg": "sol62med",
+  "id": "hr12",
+  "style": "chill",
+  "mode": "reply"
+ },
+ "213c81b7": {
+  "cfg": "sol62med",
+  "id": "hr13",
+  "style": "sharp",
+  "mode": "reply"
+ },
+ "59b9272c": {
+  "cfg": "sol62med",
+  "id": "hr13",
+  "style": "chill",
+  "mode": "reply"
+ }
+}

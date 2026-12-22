@@ -104,7 +104,7 @@ struct ModelOption: Identifiable, Hashable {
     let effort: String
 
     static let openai = [
-        ModelOption(id: "gpt-6.1-sol", name: "Sol", effort: "low"),
+        ModelOption(id: "gpt-6.2-sol", name: "Sol", effort: "low"),
         ModelOption(id: "gpt-6.1-terra", name: "Terra", effort: "low"),
         ModelOption(id: "gpt-6-luna", name: "Luna", effort: "none"),
     ]

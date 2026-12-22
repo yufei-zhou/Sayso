@@ -74,7 +74,7 @@ def api_key():
                           capture_output=True, text=True, check=True).stdout.strip()
 
 
-MIN_EFFORT = {"gpt-6.1-sol": "low", "gpt-6.1-terra": "low"}  # these reject 'none'
+MIN_EFFORT = {"gpt-6.2-sol": "low", "gpt-6.1-sol": "low", "gpt-6.1-terra": "low"}  # these reject 'none'
 
 
 def stream_claude(key, spec, system, user):

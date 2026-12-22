@@ -1,0 +1,478 @@
+[
+ {
+  "item": "fp15/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je serai en retard de 10 minutes, commencez sans moi s'il vous plaît.",
+  "candidates": [
+   {
+    "cid": "da143460",
+    "text": "Je vais avoir 10 minutes de retard. Vous pouvez commencer sans moi.\n---\n10 minutes de retard\nVous pouvez commencer"
+   },
+   {
+    "cid": "d089179c",
+    "text": "Je vais avoir 10 minutes de retard. Commencez sans moi, s'il vous plaît.\n---\navoir 10 minutes de retard"
+   }
+  ],
+  "scene": "message to the team before a meeting"
+ },
+ {
+  "item": "fp15/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je serai en retard de 10 minutes, commencez sans moi s'il vous plaît.",
+  "candidates": [
+   {
+    "cid": "9cf043a3",
+    "text": "Je vais avoir 10 minutes de retard. Vous pouvez commencer sans moi, s’il vous plaît ?\n---\n10 minutes de retard"
+   },
+   {
+    "cid": "d9d1d85f",
+    "text": "Je vais avoir 10 minutes de retard. Commencez sans moi, s’il vous plaît.\n---\navoir 10 minutes de retard"
+   }
+  ],
+  "scene": "message to the team before a meeting"
+ },
+ {
+  "item": "fp16/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Si j'aurais su, je serais venu plus tôt.",
+  "candidates": [
+   {
+    "cid": "51b01008",
+    "text": "Si j'avais su, je serais venu plus tôt.\n---\nSi j'avais su"
+   },
+   {
+    "cid": "26f1988a",
+    "text": "Si j'avais su, je serais venu plus tôt.\n---\nSi j'avais su"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp16/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Si j'aurais su, je serais venu plus tôt.",
+  "candidates": [
+   {
+    "cid": "63acf889",
+    "text": "Si j’avais su, je serais venu plus tôt.\n---\nSi j’avais su"
+   },
+   {
+    "cid": "81fb0daf",
+    "text": "Si j'avais su, je serais venu plus tôt.\n---\nSi j'avais su"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp17/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Ma sœur est venu me voir le weekend dernier, on a passé un bon temps.",
+  "candidates": [
+   {
+    "cid": "734d5c3f",
+    "text": "Ma sœur est venue me voir le week-end dernier. On a passé un super moment.\n---\npassé un super moment"
+   },
+   {
+    "cid": "e2b5e642",
+    "text": "Ma sœur est venue me voir le week-end dernier, on a passé un bon moment.\n---\non a passé un bon moment"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp17/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Ma sœur est venu me voir le weekend dernier, on a passé un bon temps.",
+  "candidates": [
+   {
+    "cid": "f6c8fffc",
+    "text": "Ma sœur est venue me voir le week-end dernier. On a passé un bon moment.\n---\npassé un bon moment"
+   },
+   {
+    "cid": "6d979645",
+    "text": "Ma sœur est venue me voir le week-end dernier, on a passé un bon moment.\n---\non a passé un bon moment"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp18/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Merci pour ton aide hier, ça m'a sauvé beaucoup de temps.",
+  "candidates": [
+   {
+    "cid": "ad9fbc59",
+    "text": "Merci pour ton aide hier, ça m'a fait gagner beaucoup de temps.\n---\nfait gagner du temps"
+   },
+   {
+    "cid": "f19b662d",
+    "text": "Merci pour ton aide hier, ça m’a fait gagner pas mal de temps !\n---\nfait gagner\npas mal de temps"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp18/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Merci pour ton aide hier, ça m'a sauvé beaucoup de temps.",
+  "candidates": [
+   {
+    "cid": "d8cf9118",
+    "text": "Merci pour ton aide hier, ça m’a fait gagner beaucoup de temps.\n---\nfait gagner beaucoup de temps"
+   },
+   {
+    "cid": "85d49acd",
+    "text": "Merci pour ton aide hier, tu m'as fait gagner beaucoup de temps.\n---\nfait gagner beaucoup de temps"
+   }
+  ],
+  "scene": "work chat with a colleague"
+ },
+ {
+  "item": "fp19/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Cher Professeur, je vous écris pour demander une extension pour mon devoir, parce que j'ai été malade la semaine dernière.",
+  "candidates": [
+   {
+    "cid": "f9f3c7eb",
+    "text": "Bonjour Monsieur,\n\nJ’ai été malade la semaine dernière. Serait-il possible d’avoir un peu plus de temps pour rendre mon devoir ?\n\nBien cordialement,\n---\nSerait-il possible d’avoir\nrendre mon devoir"
+   },
+   {
+    "cid": "86eadee9",
+    "text": "Bonjour,\n\nJe voulais savoir si je pouvais avoir un délai supplémentaire pour rendre mon devoir, parce que j'ai été malade la semaine dernière.\n\nBien cordialement,\n---\nJe voulais savoir si\navoir un délai supplémentaire"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fp19/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Cher Professeur, je vous écris pour demander une extension pour mon devoir, parce que j'ai été malade la semaine dernière.",
+  "candidates": [
+   {
+    "cid": "25e606d8",
+    "text": "Bonjour Monsieur,\n\nSerait-il possible d’avoir un peu plus de temps pour rendre mon devoir ? J’ai été malade la semaine dernière.\n\nBien cordialement,\n---\nSerait-il possible\nrendre mon devoir"
+   },
+   {
+    "cid": "6ee3085b",
+    "text": "Bonjour,\n\nJe voulais savoir si je pouvais avoir un délai supplémentaire pour rendre mon devoir, car j'ai été malade la semaine dernière.\n\nBien cordialement,\n---\navoir un délai supplémentaire\nrendre mon devoir"
+   }
+  ],
+  "scene": "email to a professor"
+ },
+ {
+  "item": "fp20/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je me sens un peu fatigué aujourd'hui, je pense je vais rester à la maison.",
+  "candidates": [
+   {
+    "cid": "8b91da29",
+    "text": "Je suis un peu fatigué aujourd’hui. Du coup, je pense que je vais rester à la maison.\n---\nDu coup\nje pense que"
+   },
+   {
+    "cid": "e01ff856",
+    "text": "Je suis un peu fatigué aujourd'hui, du coup je pense que je vais rester chez moi.\n---\ndu coup\nrester chez moi"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp20/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je me sens un peu fatigué aujourd'hui, je pense je vais rester à la maison.",
+  "candidates": [
+   {
+    "cid": "78e6dd01",
+    "text": "Je me sens un peu fatigué aujourd'hui, je crois que je vais rester chez moi.\n---\nrester chez moi"
+   },
+   {
+    "cid": "ff5bb7a4",
+    "text": "Je suis un peu fatigué aujourd’hui. Je pense que je vais rester à la maison.\n---\nJe pense que je vais"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp21/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Tu as vu le nouveau film de Miyazaki ? Je l'ai regardé hier, c'était vraiment beau.",
+  "candidates": [
+   {
+    "cid": "db0d1bcc",
+    "text": "T'as vu le nouveau film de Miyazaki ? Je l'ai regardé hier, c'était trop beau.\n---\nT'as vu"
+   },
+   {
+    "cid": "261d73d1",
+    "text": "T'as vu le nouveau film de Miyazaki ? Je l'ai vu hier, c'était trop beau.\n---\nT'as vu\nJe l'ai vu hier"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp21/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Tu as vu le nouveau film de Miyazaki ? Je l'ai regardé hier, c'était vraiment beau.",
+  "candidates": [
+   {
+    "cid": "ed426ffa",
+    "text": "Tu as vu le nouveau film de Miyazaki ? Je l'ai vu hier, j'ai trouvé ça vraiment beau.\n---\nj'ai trouvé ça"
+   },
+   {
+    "cid": "bf6ef480",
+    "text": "Tu as vu le nouveau Miyazaki ? Je l’ai vu hier. C’était vraiment beau.\n---\nle nouveau Miyazaki\nJe l’ai vu"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp22/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je suis sorti, je reviens dans une heure. N'oublie pas de fermer la porte quand tu pars.",
+  "candidates": [
+   {
+    "cid": "edc00d14",
+    "text": "Je suis sorti, je reviens dans une heure. Pense à fermer la porte quand tu pars.\n---\nPense à"
+   },
+   {
+    "cid": "037675a5",
+    "text": "Je suis sorti, je serai de retour dans une heure. Pense à fermer la porte en partant.\n---\nde retour\nPense à fermer\n"
+   }
+  ],
+  "scene": "note to a roommate"
+ },
+ {
+  "item": "fp22/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je suis sorti, je reviens dans une heure. N'oublie pas de fermer la porte quand tu pars.",
+  "candidates": [
+   {
+    "cid": "9e216e2b",
+    "text": "Je suis sorti, je serai de retour dans une heure. Pense à fermer la porte quand tu pars.\n---\nde retour dans une heure\nPense à"
+   },
+   {
+    "cid": "441732e4",
+    "text": "Je suis sorti. Je serai de retour dans une heure. Pense à fermer la porte en partant.\n---\nde retour dans une heure\nPense à fermer la porte"
+   }
+  ],
+  "scene": "note to a roommate"
+ },
+ {
+  "item": "fp23/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je ne suis pas d'accord avec cette approche, parce qu'elle va rendre le code plus compliqué et difficile à maintenir.",
+  "candidates": [
+   {
+    "cid": "96b7852c",
+    "text": "Je suis pas d'accord avec cette approche, parce que ça va compliquer le code et le rendre plus dur à maintenir.\n---\nplus dur à maintenir"
+   },
+   {
+    "cid": "5be28a39",
+    "text": "Je suis pas d’accord avec cette approche. Ça va compliquer le code et le rendre plus dur à maintenir.\n---\nplus dur à maintenir"
+   }
+  ],
+  "scene": "disagreeing in a team discussion"
+ },
+ {
+  "item": "fp23/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je ne suis pas d'accord avec cette approche, parce qu'elle va rendre le code plus compliqué et difficile à maintenir.",
+  "candidates": [
+   {
+    "cid": "7f5d0607",
+    "text": "Je ne suis pas d'accord avec cette approche : elle va compliquer le code et le rendre plus dur à maintenir.\n---\nplus dur à maintenir"
+   },
+   {
+    "cid": "2f9fdb4f",
+    "text": "Je ne suis pas pour cette approche : ça va compliquer le code et le rendre plus difficile à maintenir.\n---\nJe ne suis pas pour"
+   }
+  ],
+  "scene": "disagreeing in a team discussion"
+ },
+ {
+  "item": "fp24/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je suis désolé, je ne peux pas venir ce soir parce que je dois finir mon travail avant demain. On se voit la semaine prochaine ?",
+  "candidates": [
+   {
+    "cid": "07115d13",
+    "text": "Désolé, je vais pas pouvoir venir ce soir. Il faut que je finisse mon boulot avant demain. On se voit la semaine prochaine ?\n---\nje vais pas pouvoir venir\nIl faut que"
+   },
+   {
+    "cid": "f5f7d539",
+    "text": "Désolé, je peux pas venir ce soir, je dois finir mon boulot pour demain. On se voit la semaine prochaine ?\n---\nfinir mon boulot\npour demain"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp24/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je suis désolé, je ne peux pas venir ce soir parce que je dois finir mon travail avant demain. On se voit la semaine prochaine ?",
+  "candidates": [
+   {
+    "cid": "014df67b",
+    "text": "Désolé, je vais pas pouvoir venir ce soir. Je dois finir mon boulot avant demain. On se voit la semaine prochaine ?\n---\nje vais pas pouvoir venir"
+   },
+   {
+    "cid": "20083bb4",
+    "text": "Désolé, je peux pas venir ce soir, je dois finir mon travail pour demain. On se voit la semaine prochaine ?\n---\npour demain"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp25/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Je l'ai dit à elle mais elle ne m'a pas écouté.",
+  "candidates": [
+   {
+    "cid": "1905e03e",
+    "text": "Je le lui ai dit, mais elle m'a pas écouté.\n---\nJe le lui ai dit"
+   },
+   {
+    "cid": "15b1f902",
+    "text": "Je lui ai dit, mais elle m'a pas écouté.\n---\nJe lui ai dit"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp25/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Je l'ai dit à elle mais elle ne m'a pas écouté.",
+  "candidates": [
+   {
+    "cid": "783de834",
+    "text": "Je lui ai dit, mais elle m'a pas écouté.\n---\nJe lui ai dit"
+   },
+   {
+    "cid": "1efa085c",
+    "text": "Je lui ai dit, mais elle m’a pas écouté.\n---\nJe lui ai dit"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp26/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Bonjour Monsieur, je vous écris pour vous informer que je vais quitter l'appartement à la fin de juin. Je voudrais savoir quand nous pouvons faire l'état des lieux.",
+  "candidates": [
+   {
+    "cid": "d5bb2478",
+    "text": "Bonjour Monsieur,\n\nJe vous écris pour vous prévenir que je vais quitter l'appartement fin juin. Je voulais savoir quand on pourrait faire l'état des lieux.\n\nBien cordialement,\n---\nvous prévenir\nJe voulais savoir quand"
+   },
+   {
+    "cid": "232219d3",
+    "text": "Bonjour Monsieur,\n\nJe vous écris pour vous informer que je vais quitter l’appartement fin juin. Je voulais savoir quand on pourrait faire l’état des lieux de sortie.\n\nBien cordialement,\n---\nJe voulais savoir\nl’état des lieux de sortie"
+   }
+  ],
+  "scene": "email to the landlord"
+ },
+ {
+  "item": "fp26/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Bonjour Monsieur, je vous écris pour vous informer que je vais quitter l'appartement à la fin de juin. Je voudrais savoir quand nous pouvons faire l'état des lieux.",
+  "candidates": [
+   {
+    "cid": "80cb61c1",
+    "text": "Bonjour Monsieur,\n\nJe vous écris pour vous prévenir que je vais quitter l’appartement fin juin. Je voulais savoir quand nous pourrions faire l’état des lieux.\n\nBien cordialement,\n---\nvous prévenir\nJe voulais savoir quand"
+   },
+   {
+    "cid": "f597655d",
+    "text": "Bonjour Monsieur,\n\nJe vous écris pour vous informer que je vais quitter l’appartement fin juin. Quand pourrions-nous prévoir l’état des lieux de sortie ?\n\nBien cordialement,\n---\nl’état des lieux de sortie"
+   }
+  ],
+  "scene": "email to the landlord"
+ },
+ {
+  "item": "fp27/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "C'est le meilleur restaurant que j'ai jamais mangé.",
+  "candidates": [
+   {
+    "cid": "3d0c0309",
+    "text": "C'est le meilleur resto où j'ai mangé de ma vie.\n---\nde ma vie"
+   },
+   {
+    "cid": "56ae24e0",
+    "text": "C'est le meilleur resto où j'ai mangé de ma vie.\n---\noù j'ai mangé\nde ma vie"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp27/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "C'est le meilleur restaurant que j'ai jamais mangé.",
+  "candidates": [
+   {
+    "cid": "dff56bc8",
+    "text": "C'est le meilleur restaurant où j'ai mangé.\n---"
+   },
+   {
+    "cid": "c697282d",
+    "text": "C’est le meilleur resto où j’ai mangé de ma vie.\n---\noù j’ai mangé\nde ma vie"
+   }
+  ],
+  "scene": "texting a friend"
+ },
+ {
+  "item": "fp28/chill",
+  "mode": "polish",
+  "style": "chill",
+  "input": "Pouvez-vous me dire quand est-ce que la réunion commence ?",
+  "candidates": [
+   {
+    "cid": "62f811cd",
+    "text": "Pouvez-vous me dire à quelle heure commence la réunion ?\n---\nà quelle heure"
+   },
+   {
+    "cid": "000159be",
+    "text": "Pouvez-vous me dire à quelle heure commence la réunion ?\n---\nà quelle heure"
+   }
+  ],
+  "scene": "email to a manager"
+ },
+ {
+  "item": "fp28/sharp",
+  "mode": "polish",
+  "style": "sharp",
+  "input": "Pouvez-vous me dire quand est-ce que la réunion commence ?",
+  "candidates": [
+   {
+    "cid": "24e8cad1",
+    "text": "Pouvez-vous me dire à quelle heure commence la réunion ?\n---\nà quelle heure"
+   },
+   {
+    "cid": "fcd84bc0",
+    "text": "Pouvez-vous me dire à quelle heure commence la réunion ?\n---\nà quelle heure"
+   }
+  ],
+  "scene": "email to a manager"
+ }
+]

@@ -184,6 +184,25 @@ and one leaked "Correction:" in 290. Not offered.
 
 The second-route timer waits 4 s for Claude (2 s for OpenAI): about 45% of French answers start after 2 s.
 
+## Round 10: Sol 6.2 vs 6.1 (2026-12-22)
+Both at effort low, all outputs fresh and run at the same time (`q10-*`, `g10-*`, `fr10-*`), judged blind by Claude
+subagents (`results/round10`, `results/fr/round5`).
+
+| | gate | native | learn | voice | score | difference (95% CI) | total p50 / p90 |
+|---|---|---|---|---|---|---|---|
+| English 6.1 | 100% | 4.55 | 4.17 | 4.41 | 0.877 | | 1.8 s / 2.8 s |
+| **English 6.2** | 99% | 4.49 | 4.20 | 4.37 | 0.868 | −0.009 (−0.030…+0.011) | **1.1 s / 1.4 s** |
+| French 6.1 | 99% | 4.46 | 4.23 | 4.27 | 0.862 | | 1.9 s / 3.3 s |
+| **French 6.2** | 99% | 4.48 | 4.22 | 4.35 | 0.868 | +0.006 (−0.022…+0.034) | **1.1 s / 1.3 s** |
+
+Same quality, about 40% faster. English Reply came out lower at first (−0.040, −0.088…+0.002), so it was run and judged
+again (`r10-*`, `results/round10/replies`): 0.876 against 0.860 (+0.016, −0.011…+0.042). The first gap was sampling. 6.2 at
+medium effort scored the same as at low (0.874).
+
+Grammar check: English unchanged (P 1.00 / R 0.93). In French 6.2 flagged « occupé avec une deadline » every time, so
+`fr/grammar.md` now lists English words French people use as correct: P 1.00 / R 0.96 over 8 repeats of items + holdout,
+the same as 6.1 had with the old prompt (Terra and Luna were not rerun). **Sol is now gpt-6.2-sol.**
+
 ## French (2026-12-16)
 
 `SAYSO_EVAL_LANG=fr` points run.py, score.py, make_judge.py and aggregate_native.py at the French prompts
